@@ -4,15 +4,15 @@ import { mkdir, writeFile } from 'node:fs/promises';
 // One browser worker in playwright.config.ts prevents cross-test contention.
 // Trace collection is disabled because tracing changes the measured workload.
 test.use({ trace: 'off' });
-for (const graph of ['real', '80']) for (const rate of [1, 4]) for (const activity of ['rotation', 'drag', 'monitor']) {
+for (const graph of ['real', '80']) for (const rate of [1, 4]) for (const activity of graph === 'real' ? ['rotation', 'drag', 'monitor'] : ['rotation', 'drag']) {
   test(`${graph} ${activity} at ${rate}x CPU`, async ({ page, context, browser }, info) => {
     test.skip(info.project.name === 'phone' && activity !== 'monitor', 'The phone design hides the sphere.');
     await page.emulateMedia({ reducedMotion: 'no-preference' });
-    await page.goto(graph === 'real' ? '/' : 'http://127.0.0.1:4322/__fixtures/graph-80/');
+    await page.goto(activity === 'monitor' ? '/research/specola/' : graph === 'real' ? '/' : 'http://127.0.0.1:4322/__fixtures/graph-80/');
     await page.evaluate(() => document.fonts.ready);
     const sphere = page.locator('.sphere');
-    await expect(page.locator('.s-node')).toHaveCount(graph === '80' ? 80 : 33);
-    if (info.project.name !== 'phone') await expect(sphere).toHaveAttribute('data-mounted', 'true');
+    await expect(page.locator('.s-node')).toHaveCount(activity === 'monitor' ? 0 : graph === '80' ? 80 : 33);
+    if (activity !== 'monitor' && info.project.name !== 'phone') await expect(sphere).toHaveAttribute('data-mounted', 'true');
     const monitor = page.locator('[data-monitor]');
     if (activity === 'monitor') {
       await monitor.scrollIntoViewIfNeeded();
@@ -33,7 +33,7 @@ for (const graph of ['real', '80']) for (const rate of [1, 4]) for (const activi
       await page.mouse.move(start.x + 10, start.y);
       await expect(sphere).toHaveClass(/dragging/);
     } else await page.mouse.move(0, 0);
-    const initial = { yaw: await sphere.getAttribute('data-yaw'), monitor: await monitor.locator('.m-sig').getAttribute('points') };
+    const initial = activity === 'monitor' ? await monitor.locator('.m-sig').getAttribute('points') : await sphere.getAttribute('data-yaw');
     // Sampling does no layout reads. The independent driver sends real CDP
     // mouse moves for the entire five-second sample, not a burst beforehand.
     const recording = page.evaluate(() => new Promise<number[]>(resolve => {
@@ -62,15 +62,15 @@ for (const graph of ['real', '80']) for (const rate of [1, 4]) for (const activi
     await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
     const sorted = [...intervals].sort((a, b) => a - b);
     const stats = { median: (sorted[Math.floor((sorted.length - 1) / 2)] + sorted[Math.floor(sorted.length / 2)]) / 2, p95: sorted[Math.ceil(sorted.length * .95) - 1], max: sorted.at(-1)! };
-    const result = { graph, nodes: graph === '80' ? 80 : 33, activity, rate, project: info.project.name, viewport: page.viewportSize(), browser: browser.version(), duration: intervals.reduce((a, b) => a + b, 0), ...stats, intervals };
+    const result = { graph, nodes: activity === 'monitor' ? 0 : graph === '80' ? 80 : 33, activity, rate, project: info.project.name, viewport: page.viewportSize(), browser: browser.version(), duration: intervals.reduce((a, b) => a + b, 0), ...stats, intervals };
     await mkdir('test-results', { recursive: true });
     const file = `test-results/frames-${info.project.name}-${graph}-${activity}-${rate}x.json`;
     await writeFile(file, JSON.stringify(result, null, 2) + '\n');
     await info.attach('frames', { path: file, contentType: 'application/json' });
     console.log(`${info.project.name} ${graph} ${activity} ${rate}x: median=${stats.median.toFixed(2)} p95=${stats.p95.toFixed(2)} max=${stats.max.toFixed(2)} ms (n=${intervals.length})`);
     expect(result.duration).toBeGreaterThanOrEqual(5000);
-    if (activity !== 'monitor') expect(await sphere.getAttribute('data-yaw')).not.toBe(initial.yaw);
-    else expect(await monitor.locator('.m-sig').getAttribute('points')).not.toBe(initial.monitor);
+    if (activity !== 'monitor') expect(await sphere.getAttribute('data-yaw')).not.toBe(initial);
+    else expect(await monitor.locator('.m-sig').getAttribute('points')).not.toBe(initial);
     if (rate === 1) {
       expect.soft(stats.median).toBeLessThanOrEqual(17.5);
       expect.soft(stats.p95).toBeLessThanOrEqual(25);

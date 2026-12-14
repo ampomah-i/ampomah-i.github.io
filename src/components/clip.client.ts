@@ -1,3 +1,10 @@
+// Chromium halves the page frame rate while two videos play, which shows in the
+// sphere's rotation, so only the topmost visible clip plays.
+const visibleClips = new Set<HTMLElement>();
+const syncs: (() => void)[] = [];
+const cards = [...document.querySelectorAll<HTMLElement>('[data-clip]')];
+const active = () => cards.find(card => visibleClips.has(card));
+
 function mountClip(card: HTMLElement) {
   const video = card.querySelector('video')!;
   const button = card.querySelector<HTMLButtonElement>('.clip-play')!;
@@ -12,7 +19,7 @@ function mountClip(card: HTMLElement) {
     void video.play().catch(() => {});
   }
   function sync() {
-    if (!visible || document.hidden || reduced.matches) video.pause();
+    if (!visible || active() !== card || document.hidden || reduced.matches) video.pause();
     else play(false);
   }
   function state() {
@@ -28,10 +35,12 @@ function mountClip(card: HTMLElement) {
   video.addEventListener('ended', state);
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting && entry.intersectionRatio >= .5;
-    sync();
+    if (visible) visibleClips.add(card); else visibleClips.delete(card);
+    syncs.forEach(run => run());
   }, { threshold: .5 }).observe(card);
+  syncs.push(sync);
   reduced.addEventListener('change', sync);
   document.addEventListener('visibilitychange', sync);
 }
 
-document.querySelectorAll<HTMLElement>('[data-clip]').forEach(mountClip);
+cards.forEach(mountClip);

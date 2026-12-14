@@ -39,7 +39,7 @@ for (const width of [320, 360]) test(`S15 every page fits ${width}px with and wi
 
 for (const width of [360, 768, 800]) test(`B3 full monitor verdict and readout fit at ${width}px`, async ({ page }) => {
   await page.setViewportSize({ width, height: 1024 });
-  for (const route of ['/', '/research/', '/research/specola/']) {
+  for (const route of ['/research/specola/']) {
     await page.goto(route);
     await page.evaluate(() => document.fonts.ready);
     const card = page.locator('[data-monitor]');
@@ -91,17 +91,29 @@ test('S6 introduction actions precede sphere nodes in Tab order', async ({ page 
 test('S7 graph fallback appears only in the project aside', async ({ page }) => {
   for (const id of ['rtamt4ros2', 'soft-origami-robots']) {
     await page.goto(`/research/${id}/`);
-    await expect(page.locator('.cols > div .media, .cols > div .graph-tile')).toHaveCount(0);
+    await expect(page.locator('.cols > div .graph-tile')).toHaveCount(0);
+    await expect(page.locator('.cols > div .media')).toHaveCount(id === 'soft-origami-robots' ? 1 : 0);
+    if (id === 'soft-origami-robots') await expect(page.locator('.cols > div video')).toHaveAttribute('src', '/clips/origami.mp4');
     await expect(page.locator('aside .local')).toHaveCount(1);
   }
 });
 
-test('S8 index graph tiles use 320px columns and retain descriptions', async ({ page }, info) => {
+test('S8 index graph tiles use 320px columns, clips use lead rows and both retain descriptions', async ({ page }, info) => {
   test.skip(info.project.name === 'phone');
   await page.goto('/research/');
   for (const id of ['rtamt4ros2', 'soft-origami-robots']) {
     const row = page.locator(`.thread[data-node="${id}"]`);
-    expect((await row.locator('.graph-tile').boundingBox())!.width).toBeCloseTo(320, 0);
+    if (id === 'rtamt4ros2') {
+      expect((await row.locator('.graph-tile').boundingBox())!.width).toBeCloseTo(320, 0);
+    } else {
+      await expect(row).toHaveClass(/lead/);
+      await expect(row.locator('video')).toHaveAttribute('src', '/clips/origami.mp4');
+      const columns = await row.evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').map(parseFloat));
+      expect(columns[0] / columns[1]).toBeCloseTo(page.viewportSize()!.width <= 1099 ? .8 : 1.05, 2);
+      const clip = (await row.locator('[data-clip]').boundingBox())!;
+      expect(clip.width).toBeCloseTo(columns[0], 0);
+      expect(clip.width / clip.height).toBeCloseTo(16 / 9, 2);
+    }
     await expect(row.locator('.desc')).toBeVisible();
   }
 });

@@ -1,11 +1,11 @@
 # Copy follows design spec 5.1 and mockups/src/p-other.html; Specola copy is owner supplied.
 - id: specola
   figure: monitor
-  title: "Specola: specification-driven robot evaluation"
+  title: "Specola: a tool for specification-driven robot evaluation"
   tier: research
   year: 2026
-  claim: Success rate hides by what margin a robot succeeded. Specola monitors Signal Temporal Logic
-    specifications inside the simulator while a policy runs.
+  claim: A tool that monitors Signal Temporal Logic specifications inside the simulator while a
+    policy runs, because success rate hides by what margin a robot succeeded.
   body: Specola is a tool for evaluating robot behaviors in simulation with respect to Signal Temporal
     Logic specifications. It provides an interface for writing specifications over simulator
     signals, and creates and manages the relevant monitors while a policy executes, through a Python
@@ -19,6 +19,10 @@
       href: https://github.com/specola-eval/specola
   summary: Specola is a tool for evaluating robot behaviors in simulation with respect to Signal
     Temporal Logic specifications.
+  video:
+    src: /clips/specola-dashboard.mp4
+    poster: /clips/specola-dashboard.jpg
+    cleared: true
 - id: rtamt4ros2
   title: "rtamt4ros2: online STL monitoring for ROS 2"
   tier: research
@@ -47,6 +51,10 @@
   result: Position error under 3 mm up to 10 mm contraction on one unit; 1.7 mm and 6.1° on the
     two-unit robot.
   summary: Origami-inspired actuators and arms with capacitive sensors patterned onto their folds.
+  video:
+    src: /clips/origami.mp4
+    poster: /clips/origami.jpg
+    cleared: true
 - id: measurement-selection
   title: Measurement selection by eigenvalue optimization
   tier: research
@@ -69,6 +77,10 @@
   image:
     src: /images/projects/mapd.jpg
     alt: Grid world with coloured pickup and drop-off cells
+  video:
+    src: /clips/mapd.mp4
+    poster: /clips/mapd.jpg
+    cleared: true
 - id: drone-racing
   title: Autonomous drone racing
   tier: other
@@ -84,6 +96,10 @@
   image:
     src: /images/projects/drone.jpg
     alt: Small drone on a netted course marked with AR tags
+  video:
+    src: /clips/drone.mp4
+    poster: /clips/drone.jpg
+    cleared: true
 - id: inverse-kinematics-origami-trunk
   title: Path planning for a continuum origami robot
   tier: other
@@ -112,3 +128,7 @@
   image:
     src: /images/projects/car.jpg
     alt: Top-down plot of cars on an oval track
+  video:
+    src: /clips/car.mp4
+    poster: /clips/car.jpg
+    cleared: true

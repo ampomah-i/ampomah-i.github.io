@@ -55,7 +55,22 @@ for (const [url, heading, current] of pages) test(`${url} reads without errors o
   else await expect(page.locator('.nav [aria-current]')).toHaveCount(0);
   await page.evaluate(() => document.fonts.ready);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-  expect(await page.locator('video, iframe').count()).toBe(0);
+  await expect(page.locator('iframe')).toHaveCount(0);
+  await expect(page.locator('[data-monitor]')).toHaveCount(url === '/research/specola/' ? 1 : 0);
+  const shownProjects = url === '/' ? projects.filter(p => p.tier === 'research').slice(0, 4)
+    : url === '/research/' ? projects.filter(p => p.tier === 'research')
+    : projects.filter(p => url === `/research/${p.id}/`);
+  await expect(page.locator('video')).toHaveCount(shownProjects.filter(p => p.video?.cleared).length);
+  for (const video of await page.locator('video').all()) {
+    await expect(video).toHaveAttribute('preload', 'none');
+    await expect(video).toHaveAttribute('muted', '');
+    await expect(video).toHaveAttribute('playsinline', '');
+    await expect(video).toHaveJSProperty('muted', true);
+    for (const attribute of ['src', 'poster']) {
+      await expect(video).toHaveAttribute(attribute, /\S/);
+      expect(new URL((await video.getAttribute(attribute))!, page.url()).origin).toBe(new URL(page.url()).origin);
+    }
+  }
   expect(await page.locator('body').innerText()).not.toMatch(/—|\b(very|clearly|significantly|obviously)\b/i);
   expect(errors).toEqual([]); expect(external).toEqual([]);
   for (const img of await page.locator('img').all()) {

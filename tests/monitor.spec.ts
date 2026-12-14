@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-const routes = ['/', '/research/specola/'];
+const routes = ['/research/specola/'];
 for (const route of routes) {
   for (const mode of ['no script', 'reduced motion']) test(`${route} monitor stays on the final frame with ${mode}`, async ({ browser }, info) => {
     const context = await browser.newContext({
@@ -49,10 +49,9 @@ for (const route of routes) {
       expect(s.text).toBe(s.verdict);
       if (s.episode === 'a') expect(s.sign).toBe('pos');
     }
-    // The short desktop project page cannot scroll this card out of a 900 px
-    // viewport. A shorter viewport exercises the real observer without
-    // changing the DOM or mocking intersection events.
-    if (route !== '/' && page.viewportSize()!.height > 500) {
+    // A shorter viewport exercises the real observer even on short pages,
+    // without changing the DOM or mocking intersection events.
+    if (page.viewportSize()!.height > 500) {
       await page.setViewportSize({ ...page.viewportSize()!, height: 400 });
     }
     await page.evaluate(() => window.scrollTo({ top: document.body.scrollHeight, behavior: 'instant' }));
@@ -94,18 +93,29 @@ test('four threads use compact rows, a text-only final row and teaching context'
   const rows = page.locator('#research .thread');
   expect(await rows.evaluateAll(els => els.map(el => el.getAttribute('data-node')))).toEqual(['specola', 'rtamt4ros2', 'soft-origami-robots', 'measurement-selection']);
   await expect(rows.first().locator('.desc')).toHaveCount(0);
-  await expect(rows.first().locator('[data-monitor]')).toHaveCount(1);
+  await expect(page.locator('[data-monitor]')).toHaveCount(0);
+  await expect(rows.first().locator('video')).toHaveAttribute('src', '/clips/specola-dashboard.mp4');
+  await expect(rows.nth(2).locator('video')).toHaveAttribute('src', '/clips/origami.mp4');
   await expect(rows.last().locator('.media, svg, img, video')).toHaveCount(0);
   await expect(rows.last().locator('.status')).toHaveText('Manuscript in preparation');
   await expect(rows.nth(2).locator('.result .meta')).toHaveCSS('display', 'inline');
   if (info.project.name !== 'phone') {
-    expect(await rows.nth(1).evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ')[0])).toBe('208px');
+    for (const row of [rows.nth(1), rows.nth(2)]) {
+      expect(await row.evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ')[0])).toBe('208px');
+    }
   }
   if (info.project.name === 'desktop') {
     const last = await rows.last().boundingBox();
     expect(last!.y + last!.height).toBeLessThanOrEqual(900);
   }
-  for (const row of [rows.nth(1), rows.nth(2)]) {
+  for (const row of [rows.first(), rows.nth(2)]) {
+    const clip = (await row.locator('[data-clip]').boundingBox())!;
+    const bounds = (await row.boundingBox())!;
+    expect(clip.width / clip.height).toBeCloseTo(16 / 9, 2);
+    expect(clip.x).toBeGreaterThanOrEqual(bounds.x);
+    expect(clip.x + clip.width).toBeLessThanOrEqual(bounds.x + bounds.width);
+  }
+  for (const row of [rows.nth(1)]) {
     await expect(row.locator('.graph-tile svg')).toHaveAttribute('viewBox', '0 0 240 135');
     expect(await row.locator('.graph-tile [data-neighbour]').count()).toBeLessThanOrEqual(4);
     await expect(row.locator('.graph-tile a')).toHaveCount(0);
@@ -121,12 +131,18 @@ test('four threads use compact rows, a text-only final row and teaching context'
   await expect(page.locator('aside .figcap')).toContainText('Fig. 1.');
   await page.goto('/research/specola/');
   await expect(page.locator('aside .figcap')).toContainText('Fig. 2.');
-  await expect(page.locator('.clip-cap')).toHaveText('Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.');
+  await expect(page.locator('.media > .clip-cap')).toHaveText('Specola is a tool for evaluating robot behaviors in simulation with respect to Signal Temporal Logic specifications.');
+  await expect(page.locator('.monitor-wrap .clip-cap')).toHaveText('Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.');
+  await expect(page.locator('[data-monitor] .m-foot')).toContainText('Fig. 1');
+  expect((await page.locator('[data-monitor]').boundingBox())!.y).toBeGreaterThanOrEqual(
+    await page.locator('.media').evaluate(el => el.getBoundingClientRect().bottom));
 });
 
 test('visibility threshold and changing reduced-motion preference stop and resume playback', async ({ page }) => {
+  // Leave enough scroll room to cross the observer threshold on the project page.
+  await page.setViewportSize({ ...page.viewportSize()!, height: 400 });
   await page.emulateMedia({ reducedMotion: 'no-preference' });
-  await page.goto('/');
+  await page.goto('/research/specola/');
   const card = page.locator('[data-monitor]');
   await card.scrollIntoViewIfNeeded();
   await expect(card).toHaveAttribute('data-state', 'running');
