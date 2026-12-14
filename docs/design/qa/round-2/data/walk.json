@@ -1,0 +1,6713 @@
+{
+ "gpu": " |  | ",
+ "pages": {
+  "1440x900 home": {
+   "title": "Immanuel Ampomah Mensah",
+   "sw": 1425,
+   "iw": 1440,
+   "sh": 2574,
+   "h1": "Immanuel\nAmpomah Mensah",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "pane": {
+     "x": 0,
+     "y": 0,
+     "w": 533,
+     "h": 900,
+     "b": 900
+    },
+    "panePos": "sticky",
+    "ballR": "217.25583441466392",
+    "ballC": [
+     "266.3984375",
+     "584.28125"
+    ],
+    "sphereDisplay": "block",
+    "mounted": "true",
+    "intro": {
+     "x": 0,
+     "y": 0,
+     "w": 533,
+     "h": 337,
+     "b": 337
+    },
+    "figcap": {
+     "x": 40,
+     "y": 828,
+     "w": 453,
+     "h": 50,
+     "b": 878
+    },
+    "bar": {
+     "x": 533,
+     "y": 0,
+     "w": 892,
+     "h": 72,
+     "b": 72
+    },
+    "scroll": {
+     "x": 533,
+     "y": 72,
+     "w": 892,
+     "h": 2502,
+     "b": 2574
+    },
+    "research": {
+     "x": 589,
+     "y": 72,
+     "w": 780,
+     "h": 855,
+     "b": 927
+    },
+    "threadsEnd": 871,
+    "threads": [
+     {
+      "x": 577,
+      "y": 143,
+      "w": 804,
+      "h": 242,
+      "b": 385,
+      "cols": "387.312px 368.891px",
+      "media": {
+       "x": 589,
+       "y": 155,
+       "w": 387,
+       "h": 218,
+       "b": 373
+      }
+     },
+     {
+      "x": 577,
+      "y": 397,
+      "w": 804,
+      "h": 141,
+      "b": 538,
+      "cols": "208px 548.203px",
+      "media": {
+       "x": 589,
+       "y": 409,
+       "w": 208,
+       "h": 117,
+       "b": 526
+      }
+     },
+     {
+      "x": 577,
+      "y": 550,
+      "w": 804,
+      "h": 182,
+      "b": 732,
+      "cols": "208px 548.203px",
+      "media": {
+       "x": 589,
+       "y": 582,
+       "w": 208,
+       "h": 117,
+       "b": 699
+      }
+     },
+     {
+      "x": 577,
+      "y": 744,
+      "w": 804,
+      "h": 127,
+      "b": 871,
+      "cols": "780.203px",
+      "media": null
+     }
+    ],
+    "monitor": {
+     "x": 589,
+     "y": 155,
+     "w": 387,
+     "h": 218,
+     "b": 373
+    },
+    "other": {
+     "x": 589,
+     "y": 927,
+     "w": 780,
+     "h": 433,
+     "b": 1359
+    },
+    "otherCols": "376.094px 376.109px",
+    "gutter": "56px",
+    "paneVar": "clamp(400px, 37vw, 540px)",
+    "fonts": {
+     "name": "500 48.96px / 49.9392px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "statement": "18px / 26.1px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "claimLead": "25.92px / 30.0672px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "claim": "21px / 24.78px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "h2": "500 13px / 18.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "meta": "11.5px / 16.675px \"IBM Plex Mono\", ui-monospace, \"SF Mono\", Menlo, monospace",
+     "nav": "14px / 21.7px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "label": "13px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+    },
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "nodeCount": 33,
+    "dust": 96,
+    "fontsLoaded": [
+     "Inter 100 900",
+     "Newsreader 200 800",
+     "IBM Plex Mono 400"
+    ]
+   }
+  },
+  "1440x900 research": {
+   "title": "Research | Immanuel Ampomah Mensah",
+   "sw": 1425,
+   "iw": 1440,
+   "sh": 1981,
+   "h1": "Research",
+   "wide": [],
+   "status": 200
+  },
+  "1440x900 p-specola": {
+   "title": "Specola: specification-driven robot evaluation | Immanuel Ampomah Mensah",
+   "sw": 1425,
+   "iw": 1440,
+   "sh": 1417,
+   "h1": "Specola: specification-driven robot evaluation",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Success rate hides by what margin a robot succeeded. Specola monitors Signal Temporal Logic specifications inside the simulator while a policy runs.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 153,
+     "y": 388,
+     "w": 724,
+     "h": 407
+    },
+    "aside": {
+     "x": 933,
+     "y": 388,
+     "w": 340,
+     "h": 396
+    },
+    "asideText": "LINKS\nPaper (arXiv)\nCode\nRuntime verification\nSignal Temporal Logic\nRobot learning evaluation\nSpecola (arXiv 2026)\nPython\nIsaac Lab\nMuJoCo\nFig. 2. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1 · illustration, synthetic data\nρ = +0.020",
+     "Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.",
+     "Fig. 2. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 226",
+    "localN": 8,
+    "prose": {
+     "x": 153,
+     "y": 874,
+     "w": 680,
+     "h": 163
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 1
+   }
+  },
+  "1440x900 p-rtamt4ros2": {
+   "title": "rtamt4ros2: online STL monitoring for ROS 2 | Immanuel Ampomah Mensah",
+   "sw": 1440,
+   "iw": 1440,
+   "sh": 900,
+   "h1": "rtamt4ros2: online STL monitoring for ROS 2",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Temporal-logic specifications, checked online against live ROS 2 topics.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 940,
+     "y": 426,
+     "w": 340,
+     "h": 209
+    },
+    "aside": {
+     "x": 940,
+     "y": 357,
+     "w": 340,
+     "h": 279
+    },
+    "asideText": "LINKS\nCode\nRuntime verification\nSignal Temporal Logic\nPython\nROS 2\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 160,
+     "y": 357,
+     "w": 680,
+     "h": 54
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "1440x900 p-soft-origami-robots": {
+   "title": "Soft origami robots | Immanuel Ampomah Mensah",
+   "sw": 1425,
+   "iw": 1440,
+   "sh": 922,
+   "h1": "Soft origami robots",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SOFT ROBOTICS · 2026",
+    "lede": "A soft origami robot that senses its own folds and holds position without a camera.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 933,
+     "y": 503,
+     "w": 340,
+     "h": 270
+    },
+    "aside": {
+     "x": 933,
+     "y": 302,
+     "w": 340,
+     "h": 471
+    },
+    "asideText": "RESULT\nPosition error under 3 mm up to 10 mm contraction on one unit; 1.7 mm and 6.1° on the two-unit robot.\n\nLINKS\nnpj Robotics 2026\nFrontiers in Robotics and AI 2024\nPlanning and control\nProprioceptive sensing\nSoft robotics\nFrontiers in Robotics and AI 2024\nnpj Robotics 2026\nME 7374 Safe Control and Estimation\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 196",
+    "localN": 7,
+    "prose": {
+     "x": 153,
+     "y": 302,
+     "w": 680,
+     "h": 82
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 2
+   }
+  },
+  "1440x900 p-measurement-selection": {
+   "title": "Measurement selection by eigenvalue optimization | Immanuel Ampomah Mensah",
+   "sw": 1440,
+   "iw": 1440,
+   "sh": 900,
+   "h1": "Measurement selection by eigenvalue optimization",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / OPTIMIZATION",
+    "lede": "Eigenvalue optimization for measurement selection on problems with more than 100,000 variables.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 940,
+     "y": 421,
+     "w": 340,
+     "h": 117
+    },
+    "aside": {
+     "x": 940,
+     "y": 421,
+     "w": 340,
+     "h": 117
+    },
+    "asideText": "Optimization\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 46",
+    "localN": 2,
+    "prose": {
+     "x": 160,
+     "y": 421,
+     "w": 680,
+     "h": 163
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "1440x900 p-formal-methods": {
+   "title": "Multi-agent pickup and delivery with temporal logic | Immanuel Ampomah Mensah",
+   "sw": 1425,
+   "iw": 1440,
+   "sh": 941,
+   "h1": "Multi-agent pickup and delivery with temporal logic",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "A modular simulator with (SC)LTL specifications compiled to Büchi automata.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 153,
+     "y": 357,
+     "w": 724,
+     "h": 435
+    },
+    "aside": {
+     "x": 933,
+     "y": 357,
+     "w": 340,
+     "h": 248
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nFormal methods\nFormal methods (Northeastern)\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Grid world with coloured pickup and drop-off cells.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 106",
+    "localN": 4,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "1440x900 p-drone-racing": {
+   "title": "Autonomous drone racing | Immanuel Ampomah Mensah",
+   "sw": 1425,
+   "iw": 1440,
+   "sh": 973,
+   "h1": "Autonomous drone racing",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / TEACHING · MIT BWSI · 2024 TO PRESENT",
+    "lede": "Path following, AR tag detection and position estimation with ROS 2 and PX4.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 153,
+     "y": 302,
+     "w": 724,
+     "h": 435
+    },
+    "aside": {
+     "x": 933,
+     "y": 302,
+     "w": 340,
+     "h": 279
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nROS 2\nC++\nMIT BWSI Air Vehicle Racing\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Small drone on a netted course marked with AR tags.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 153,
+     "y": 769,
+     "w": 680,
+     "h": 54
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "1440x900 p-inverse-kinematics-origami-trunk": {
+   "title": "Path planning for a continuum origami robot | Immanuel Ampomah Mensah",
+   "sw": 1425,
+   "iw": 1440,
+   "sh": 941,
+   "h1": "Path planning for a continuum origami robot",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "Safe motion planning with constant-curvature modeling and inverse kinematics.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 153,
+     "y": 357,
+     "w": 724,
+     "h": 435
+    },
+    "aside": {
+     "x": 933,
+     "y": 357,
+     "w": 340,
+     "h": 46
+    },
+    "asideText": "LINKS\nCode",
+    "figcaps": [
+     "Plot of candidate arm shapes reaching around obstacles."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "1440x900 p-autonomous-car-racing": {
+   "title": "Survey of autonomous racing strategies | Immanuel Ampomah Mensah",
+   "sw": 1425,
+   "iw": 1440,
+   "sh": 941,
+   "h1": "Survey of autonomous racing strategies",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SURVEY · 2023",
+    "lede": "A critique of a control-barrier-function racing strategy in dense traffic.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 153,
+     "y": 357,
+     "w": 724,
+     "h": 435
+    },
+    "aside": {
+     "x": 933,
+     "y": 357,
+     "w": 340,
+     "h": 46
+    },
+    "asideText": "LINKS\nReport",
+    "figcaps": [
+     "Top-down plot of cars on an oval track."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "1440x900 publications": {
+   "title": "Publications | Immanuel Ampomah Mensah",
+   "sw": 1425,
+   "iw": 1440,
+   "sh": 1514,
+   "h1": "Publications",
+   "wide": [],
+   "status": 200
+  },
+  "1440x900 teaching": {
+   "title": "Teaching | Immanuel Ampomah Mensah",
+   "sw": 1425,
+   "iw": 1440,
+   "sh": 1140,
+   "h1": "Teaching",
+   "wide": [],
+   "status": 200
+  },
+  "1440x900 404": {
+   "title": "Page not found | Immanuel Ampomah Mensah",
+   "sw": 1440,
+   "iw": 1440,
+   "sh": 900,
+   "h1": "This page is not in the graph.",
+   "wide": [],
+   "status": 404
+  },
+  "1366x768 home": {
+   "title": "Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 2560,
+   "h1": "Immanuel\nAmpomah Mensah",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "pane": {
+     "x": 0,
+     "y": 0,
+     "w": 505,
+     "h": 768,
+     "b": 768
+    },
+    "panePos": "sticky",
+    "ballR": "194.1230219146639",
+    "ballC": [
+     "252.703125",
+     "492.0859375"
+    ],
+    "sphereDisplay": "block",
+    "mounted": "true",
+    "intro": {
+     "x": 0,
+     "y": 0,
+     "w": 505,
+     "h": 268,
+     "b": 268
+    },
+    "figcap": {
+     "x": 40,
+     "y": 713,
+     "w": 425,
+     "h": 33,
+     "b": 746
+    },
+    "bar": {
+     "x": 505,
+     "y": 0,
+     "w": 846,
+     "h": 72,
+     "b": 72
+    },
+    "scroll": {
+     "x": 505,
+     "y": 72,
+     "w": 846,
+     "h": 2488,
+     "b": 2560
+    },
+    "research": {
+     "x": 561,
+     "y": 72,
+     "w": 734,
+     "h": 841,
+     "b": 913
+    },
+    "threadsEnd": 857,
+    "threads": [
+     {
+      "x": 549,
+      "y": 143,
+      "w": 758,
+      "h": 228,
+      "b": 372,
+      "cols": "363.438px 346.156px",
+      "media": {
+       "x": 561,
+       "y": 155,
+       "w": 363,
+       "h": 204,
+       "b": 360
+      }
+     },
+     {
+      "x": 549,
+      "y": 384,
+      "w": 758,
+      "h": 141,
+      "b": 525,
+      "cols": "208px 501.594px",
+      "media": {
+       "x": 561,
+       "y": 396,
+       "w": 208,
+       "h": 117,
+       "b": 513
+      }
+     },
+     {
+      "x": 549,
+      "y": 537,
+      "w": 758,
+      "h": 182,
+      "b": 718,
+      "cols": "208px 501.594px",
+      "media": {
+       "x": 561,
+       "y": 569,
+       "w": 208,
+       "h": 117,
+       "b": 686
+      }
+     },
+     {
+      "x": 549,
+      "y": 730,
+      "w": 758,
+      "h": 127,
+      "b": 857,
+      "cols": "733.594px",
+      "media": null
+     }
+    ],
+    "monitor": {
+     "x": 561,
+     "y": 155,
+     "w": 363,
+     "h": 204,
+     "b": 360
+    },
+    "other": {
+     "x": 561,
+     "y": 913,
+     "w": 734,
+     "h": 433,
+     "b": 1346
+    },
+    "otherCols": "352.797px 352.797px",
+    "gutter": "56px",
+    "paneVar": "clamp(400px, 37vw, 540px)",
+    "fonts": {
+     "name": "500 40px / 40.8px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "statement": "16px / 23.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "claimLead": "24.588px / 28.5221px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "claim": "21px / 24.78px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "h2": "500 13px / 18.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "meta": "11.5px / 16.675px \"IBM Plex Mono\", ui-monospace, \"SF Mono\", Menlo, monospace",
+     "nav": "14px / 21.7px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "label": "13px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+    },
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "nodeCount": 33,
+    "dust": 96,
+    "fontsLoaded": [
+     "Inter 100 900",
+     "Newsreader 200 800",
+     "IBM Plex Mono 400"
+    ]
+   }
+  },
+  "1366x768 research": {
+   "title": "Research | Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 1971,
+   "h1": "Research",
+   "wide": [],
+   "status": 200
+  },
+  "1366x768 p-specola": {
+   "title": "Specola: specification-driven robot evaluation | Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 1409,
+   "h1": "Specola: specification-driven robot evaluation",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Success rate hides by what margin a robot succeeded. Specola monitors Signal Temporal Logic specifications inside the simulator while a policy runs.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 116,
+     "y": 380,
+     "w": 724,
+     "h": 407
+    },
+    "aside": {
+     "x": 896,
+     "y": 380,
+     "w": 340,
+     "h": 396
+    },
+    "asideText": "LINKS\nPaper (arXiv)\nCode\nRuntime verification\nSignal Temporal Logic\nRobot learning evaluation\nSpecola (arXiv 2026)\nPython\nIsaac Lab\nMuJoCo\nFig. 2. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1 · illustration, synthetic data\nρ = +0.020",
+     "Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.",
+     "Fig. 2. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 226",
+    "localN": 8,
+    "prose": {
+     "x": 116,
+     "y": 867,
+     "w": 680,
+     "h": 163
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 1
+   }
+  },
+  "1366x768 p-rtamt4ros2": {
+   "title": "rtamt4ros2: online STL monitoring for ROS 2 | Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 778,
+   "h1": "rtamt4ros2: online STL monitoring for ROS 2",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Temporal-logic specifications, checked online against live ROS 2 topics.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 896,
+     "y": 420,
+     "w": 340,
+     "h": 209
+    },
+    "aside": {
+     "x": 896,
+     "y": 350,
+     "w": 340,
+     "h": 279
+    },
+    "asideText": "LINKS\nCode\nRuntime verification\nSignal Temporal Logic\nPython\nROS 2\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 116,
+     "y": 350,
+     "w": 680,
+     "h": 54
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "1366x768 p-soft-origami-robots": {
+   "title": "Soft origami robots | Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 918,
+   "h1": "Soft origami robots",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SOFT ROBOTICS · 2026",
+    "lede": "A soft origami robot that senses its own folds and holds position without a camera.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 896,
+     "y": 499,
+     "w": 340,
+     "h": 270
+    },
+    "aside": {
+     "x": 896,
+     "y": 298,
+     "w": 340,
+     "h": 471
+    },
+    "asideText": "RESULT\nPosition error under 3 mm up to 10 mm contraction on one unit; 1.7 mm and 6.1° on the two-unit robot.\n\nLINKS\nnpj Robotics 2026\nFrontiers in Robotics and AI 2024\nPlanning and control\nProprioceptive sensing\nSoft robotics\nFrontiers in Robotics and AI 2024\nnpj Robotics 2026\nME 7374 Safe Control and Estimation\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 196",
+    "localN": 7,
+    "prose": {
+     "x": 116,
+     "y": 298,
+     "w": 680,
+     "h": 82
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 2
+   }
+  },
+  "1366x768 p-measurement-selection": {
+   "title": "Measurement selection by eigenvalue optimization | Immanuel Ampomah Mensah",
+   "sw": 1366,
+   "iw": 1366,
+   "sh": 768,
+   "h1": "Measurement selection by eigenvalue optimization",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / OPTIMIZATION",
+    "lede": "Eigenvalue optimization for measurement selection on problems with more than 100,000 variables.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 903,
+     "y": 413,
+     "w": 340,
+     "h": 117
+    },
+    "aside": {
+     "x": 903,
+     "y": 413,
+     "w": 340,
+     "h": 117
+    },
+    "asideText": "Optimization\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 46",
+    "localN": 2,
+    "prose": {
+     "x": 123,
+     "y": 413,
+     "w": 680,
+     "h": 163
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "1366x768 p-formal-methods": {
+   "title": "Multi-agent pickup and delivery with temporal logic | Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 934,
+   "h1": "Multi-agent pickup and delivery with temporal logic",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "A modular simulator with (SC)LTL specifications compiled to Büchi automata.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 116,
+     "y": 350,
+     "w": 724,
+     "h": 435
+    },
+    "aside": {
+     "x": 896,
+     "y": 350,
+     "w": 340,
+     "h": 248
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nFormal methods\nFormal methods (Northeastern)\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Grid world with coloured pickup and drop-off cells.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 106",
+    "localN": 4,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "1366x768 p-drone-racing": {
+   "title": "Autonomous drone racing | Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 969,
+   "h1": "Autonomous drone racing",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / TEACHING · MIT BWSI · 2024 TO PRESENT",
+    "lede": "Path following, AR tag detection and position estimation with ROS 2 and PX4.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 116,
+     "y": 298,
+     "w": 724,
+     "h": 435
+    },
+    "aside": {
+     "x": 896,
+     "y": 298,
+     "w": 340,
+     "h": 279
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nROS 2\nC++\nMIT BWSI Air Vehicle Racing\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Small drone on a netted course marked with AR tags.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 116,
+     "y": 765,
+     "w": 680,
+     "h": 54
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "1366x768 p-inverse-kinematics-origami-trunk": {
+   "title": "Path planning for a continuum origami robot | Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 934,
+   "h1": "Path planning for a continuum origami robot",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "Safe motion planning with constant-curvature modeling and inverse kinematics.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 116,
+     "y": 350,
+     "w": 724,
+     "h": 435
+    },
+    "aside": {
+     "x": 896,
+     "y": 350,
+     "w": 340,
+     "h": 46
+    },
+    "asideText": "LINKS\nCode",
+    "figcaps": [
+     "Plot of candidate arm shapes reaching around obstacles."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "1366x768 p-autonomous-car-racing": {
+   "title": "Survey of autonomous racing strategies | Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 934,
+   "h1": "Survey of autonomous racing strategies",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SURVEY · 2023",
+    "lede": "A critique of a control-barrier-function racing strategy in dense traffic.",
+    "cols": "724px 340px",
+    "media": {
+     "x": 116,
+     "y": 350,
+     "w": 724,
+     "h": 435
+    },
+    "aside": {
+     "x": 896,
+     "y": 350,
+     "w": 340,
+     "h": 46
+    },
+    "asideText": "LINKS\nReport",
+    "figcaps": [
+     "Top-down plot of cars on an oval track."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "1366x768 publications": {
+   "title": "Publications | Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 1510,
+   "h1": "Publications",
+   "wide": [],
+   "status": 200
+  },
+  "1366x768 teaching": {
+   "title": "Teaching | Immanuel Ampomah Mensah",
+   "sw": 1351,
+   "iw": 1366,
+   "sh": 1135,
+   "h1": "Teaching",
+   "wide": [],
+   "status": 200
+  },
+  "1366x768 404": {
+   "title": "Page not found | Immanuel Ampomah Mensah",
+   "sw": 1366,
+   "iw": 1366,
+   "sh": 768,
+   "h1": "This page is not in the graph.",
+   "wide": [],
+   "status": 404
+  },
+  "1024x768 home": {
+   "title": "Immanuel Ampomah Mensah",
+   "sw": 1009,
+   "iw": 1024,
+   "sh": 3030,
+   "h1": "Immanuel\nAmpomah Mensah",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "pane": {
+     "x": 0,
+     "y": 0,
+     "w": 400,
+     "h": 768,
+     "b": 768
+    },
+    "panePos": "sticky",
+    "ballR": "172",
+    "ballC": [
+     "200",
+     "501.6328125"
+    ],
+    "sphereDisplay": "block",
+    "mounted": "true",
+    "intro": {
+     "x": 0,
+     "y": 0,
+     "w": 400,
+     "h": 287,
+     "b": 287
+    },
+    "figcap": {
+     "x": 28,
+     "y": 713,
+     "w": 344,
+     "h": 33,
+     "b": 746
+    },
+    "bar": {
+     "x": 400,
+     "y": 0,
+     "w": 609,
+     "h": 72,
+     "b": 72
+    },
+    "scroll": {
+     "x": 400,
+     "y": 72,
+     "w": 609,
+     "h": 2958,
+     "b": 3030
+    },
+    "research": {
+     "x": 432,
+     "y": 72,
+     "w": 545,
+     "h": 929,
+     "b": 1001
+    },
+    "threadsEnd": 945,
+    "threads": [
+     {
+      "x": 420,
+      "y": 143,
+      "w": 569,
+      "h": 233,
+      "b": 376,
+      "cols": "235.109px 293.891px",
+      "media": {
+       "x": 432,
+       "y": 185,
+       "w": 235,
+       "h": 150,
+       "b": 335
+      }
+     },
+     {
+      "x": 420,
+      "y": 388,
+      "w": 569,
+      "h": 154,
+      "b": 543,
+      "cols": "208px 313px",
+      "media": {
+       "x": 432,
+       "y": 407,
+       "w": 208,
+       "h": 117,
+       "b": 524
+      }
+     },
+     {
+      "x": 420,
+      "y": 555,
+      "w": 569,
+      "h": 251,
+      "b": 806,
+      "cols": "208px 313px",
+      "media": {
+       "x": 432,
+       "y": 622,
+       "w": 208,
+       "h": 117,
+       "b": 739
+      }
+     },
+     {
+      "x": 420,
+      "y": 818,
+      "w": 569,
+      "h": 127,
+      "b": 945,
+      "cols": "545px",
+      "media": null
+     }
+    ],
+    "monitor": {
+     "x": 432,
+     "y": 185,
+     "w": 235,
+     "h": 150,
+     "b": 335
+    },
+    "other": {
+     "x": 432,
+     "y": 1001,
+     "w": 545,
+     "h": 580,
+     "b": 1581
+    },
+    "otherCols": "545px",
+    "gutter": "32px",
+    "paneVar": "clamp(400px, 37vw, 540px)",
+    "fonts": {
+     "name": "500 38px / 38.76px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "statement": "16px / 23.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "claimLead": "22px / 25.52px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "claim": "21px / 24.78px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "h2": "500 13px / 18.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "meta": "11.5px / 16.675px \"IBM Plex Mono\", ui-monospace, \"SF Mono\", Menlo, monospace",
+     "nav": "14px / 21.7px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "label": "13px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+    },
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "nodeCount": 33,
+    "dust": 96,
+    "fontsLoaded": [
+     "Inter 100 900",
+     "Newsreader 200 800",
+     "IBM Plex Mono 400"
+    ]
+   }
+  },
+  "1024x768 research": {
+   "title": "Research | Immanuel Ampomah Mensah",
+   "sw": 1009,
+   "iw": 1024,
+   "sh": 2391,
+   "h1": "Research",
+   "wide": [],
+   "status": 200
+  },
+  "1024x768 p-specola": {
+   "title": "Specola: specification-driven robot evaluation | Immanuel Ampomah Mensah",
+   "sw": 1009,
+   "iw": 1024,
+   "sh": 1311,
+   "h1": "Specola: specification-driven robot evaluation",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Success rate hides by what margin a robot succeeded. Specola monitors Signal Temporal Logic specifications inside the simulator while a policy runs.",
+    "cols": "549px 340px",
+    "media": {
+     "x": 32,
+     "y": 307,
+     "w": 549,
+     "h": 309
+    },
+    "aside": {
+     "x": 637,
+     "y": 307,
+     "w": 340,
+     "h": 396
+    },
+    "asideText": "LINKS\nPaper (arXiv)\nCode\nRuntime verification\nSignal Temporal Logic\nRobot learning evaluation\nSpecola (arXiv 2026)\nPython\nIsaac Lab\nMuJoCo\nFig. 2. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1 · illustration, synthetic data\nρ = +0.020",
+     "Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.",
+     "Fig. 2. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 226",
+    "localN": 8,
+    "prose": {
+     "x": 32,
+     "y": 715,
+     "w": 549,
+     "h": 218
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 1
+   }
+  },
+  "1024x768 p-rtamt4ros2": {
+   "title": "rtamt4ros2: online STL monitoring for ROS 2 | Immanuel Ampomah Mensah",
+   "sw": 1024,
+   "iw": 1024,
+   "sh": 768,
+   "h1": "rtamt4ros2: online STL monitoring for ROS 2",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Temporal-logic specifications, checked online against live ROS 2 topics.",
+    "cols": "564px 340px",
+    "media": {
+     "x": 652,
+     "y": 351,
+     "w": 340,
+     "h": 209
+    },
+    "aside": {
+     "x": 652,
+     "y": 281,
+     "w": 340,
+     "h": 279
+    },
+    "asideText": "LINKS\nCode\nRuntime verification\nSignal Temporal Logic\nPython\nROS 2\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 32,
+     "y": 281,
+     "w": 564,
+     "h": 54
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "1024x768 p-soft-origami-robots": {
+   "title": "Soft origami robots | Immanuel Ampomah Mensah",
+   "sw": 1009,
+   "iw": 1024,
+   "sh": 969,
+   "h1": "Soft origami robots",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SOFT ROBOTICS · 2026",
+    "lede": "A soft origami robot that senses its own folds and holds position without a camera.",
+    "cols": "549px 340px",
+    "media": {
+     "x": 637,
+     "y": 482,
+     "w": 340,
+     "h": 270
+    },
+    "aside": {
+     "x": 637,
+     "y": 281,
+     "w": 340,
+     "h": 471
+    },
+    "asideText": "RESULT\nPosition error under 3 mm up to 10 mm contraction on one unit; 1.7 mm and 6.1° on the two-unit robot.\n\nLINKS\nnpj Robotics 2026\nFrontiers in Robotics and AI 2024\nPlanning and control\nProprioceptive sensing\nSoft robotics\nFrontiers in Robotics and AI 2024\nnpj Robotics 2026\nME 7374 Safe Control and Estimation\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 196",
+    "localN": 7,
+    "prose": {
+     "x": 32,
+     "y": 281,
+     "w": 549,
+     "h": 109
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 2
+   }
+  },
+  "1024x768 p-measurement-selection": {
+   "title": "Measurement selection by eigenvalue optimization | Immanuel Ampomah Mensah",
+   "sw": 1024,
+   "iw": 1024,
+   "sh": 768,
+   "h1": "Measurement selection by eigenvalue optimization",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / OPTIMIZATION",
+    "lede": "Eigenvalue optimization for measurement selection on problems with more than 100,000 variables.",
+    "cols": "564px 340px",
+    "media": {
+     "x": 652,
+     "y": 314,
+     "w": 340,
+     "h": 117
+    },
+    "aside": {
+     "x": 652,
+     "y": 314,
+     "w": 340,
+     "h": 117
+    },
+    "asideText": "Optimization\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 46",
+    "localN": 2,
+    "prose": {
+     "x": 32,
+     "y": 314,
+     "w": 564,
+     "h": 218
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "1024x768 p-formal-methods": {
+   "title": "Multi-agent pickup and delivery with temporal logic | Immanuel Ampomah Mensah",
+   "sw": 1009,
+   "iw": 1024,
+   "sh": 768,
+   "h1": "Multi-agent pickup and delivery with temporal logic",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "A modular simulator with (SC)LTL specifications compiled to Büchi automata.",
+    "cols": "549px 340px",
+    "media": {
+     "x": 32,
+     "y": 281,
+     "w": 549,
+     "h": 336
+    },
+    "aside": {
+     "x": 637,
+     "y": 281,
+     "w": 340,
+     "h": 248
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nFormal methods\nFormal methods (Northeastern)\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Grid world with coloured pickup and drop-off cells.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 106",
+    "localN": 4,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "1024x768 p-drone-racing": {
+   "title": "Autonomous drone racing | Immanuel Ampomah Mensah",
+   "sw": 1009,
+   "iw": 1024,
+   "sh": 853,
+   "h1": "Autonomous drone racing",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / TEACHING · MIT BWSI · 2024 TO PRESENT",
+    "lede": "Path following, AR tag detection and position estimation with ROS 2 and PX4.",
+    "cols": "549px 340px",
+    "media": {
+     "x": 32,
+     "y": 281,
+     "w": 549,
+     "h": 336
+    },
+    "aside": {
+     "x": 637,
+     "y": 281,
+     "w": 340,
+     "h": 279
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nROS 2\nC++\nMIT BWSI Air Vehicle Racing\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Small drone on a netted course marked with AR tags.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 32,
+     "y": 650,
+     "w": 549,
+     "h": 54
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "1024x768 p-inverse-kinematics-origami-trunk": {
+   "title": "Path planning for a continuum origami robot | Immanuel Ampomah Mensah",
+   "sw": 1009,
+   "iw": 1024,
+   "sh": 768,
+   "h1": "Path planning for a continuum origami robot",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "Safe motion planning with constant-curvature modeling and inverse kinematics.",
+    "cols": "549px 340px",
+    "media": {
+     "x": 32,
+     "y": 281,
+     "w": 549,
+     "h": 336
+    },
+    "aside": {
+     "x": 637,
+     "y": 281,
+     "w": 340,
+     "h": 46
+    },
+    "asideText": "LINKS\nCode",
+    "figcaps": [
+     "Plot of candidate arm shapes reaching around obstacles."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "1024x768 p-autonomous-car-racing": {
+   "title": "Survey of autonomous racing strategies | Immanuel Ampomah Mensah",
+   "sw": 1009,
+   "iw": 1024,
+   "sh": 768,
+   "h1": "Survey of autonomous racing strategies",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SURVEY · 2023",
+    "lede": "A critique of a control-barrier-function racing strategy in dense traffic.",
+    "cols": "549px 340px",
+    "media": {
+     "x": 32,
+     "y": 281,
+     "w": 549,
+     "h": 336
+    },
+    "aside": {
+     "x": 637,
+     "y": 281,
+     "w": 340,
+     "h": 46
+    },
+    "asideText": "LINKS\nReport",
+    "figcaps": [
+     "Top-down plot of cars on an oval track."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "1024x768 publications": {
+   "title": "Publications | Immanuel Ampomah Mensah",
+   "sw": 1009,
+   "iw": 1024,
+   "sh": 1637,
+   "h1": "Publications",
+   "wide": [],
+   "status": 200
+  },
+  "1024x768 teaching": {
+   "title": "Teaching | Immanuel Ampomah Mensah",
+   "sw": 1009,
+   "iw": 1024,
+   "sh": 1114,
+   "h1": "Teaching",
+   "wide": [],
+   "status": 200
+  },
+  "1024x768 404": {
+   "title": "Page not found | Immanuel Ampomah Mensah",
+   "sw": 1024,
+   "iw": 1024,
+   "sh": 768,
+   "h1": "This page is not in the graph.",
+   "wide": [],
+   "status": 404
+  },
+  "768x1024 home": {
+   "title": "Immanuel Ampomah Mensah",
+   "sw": 753,
+   "iw": 768,
+   "sh": 3050,
+   "h1": "Immanuel\nAmpomah Mensah",
+   "wide": [
+    "g.[object SVGAnimatedString]",
+    "text.[object SVGAnimatedString]",
+    "text.[object SVGAnimatedString]",
+    "text.[object SVGAnimatedString]",
+    "text.[object SVGAnimatedString]"
+   ],
+   "status": 200,
+   "m": {
+    "pane": {
+     "x": 0,
+     "y": 56,
+     "w": 753,
+     "h": 406,
+     "b": 462
+    },
+    "panePos": "relative",
+    "ballR": "157.7425232122606",
+    "ballC": [
+     "180.7265625",
+     "203.21875"
+    ],
+    "sphereDisplay": "block",
+    "mounted": "true",
+    "intro": {
+     "x": 0,
+     "y": 56,
+     "w": 392,
+     "h": 300,
+     "b": 356
+    },
+    "figcap": {
+     "x": 32,
+     "y": 376,
+     "w": 360,
+     "h": 50,
+     "b": 426
+    },
+    "bar": {
+     "x": 0,
+     "y": 0,
+     "w": 753,
+     "h": 56,
+     "b": 56
+    },
+    "scroll": {
+     "x": 0,
+     "y": 462,
+     "w": 753,
+     "h": 2588,
+     "b": 3050
+    },
+    "research": {
+     "x": 32,
+     "y": 494,
+     "w": 689,
+     "h": 805,
+     "b": 1299
+    },
+    "threadsEnd": 1243,
+    "threads": [
+     {
+      "x": 20,
+      "y": 566,
+      "w": 713,
+      "h": 192,
+      "b": 758,
+      "cols": "299.109px 373.891px",
+      "media": {
+       "x": 32,
+       "y": 578,
+       "w": 299,
+       "h": 168,
+       "b": 746
+      }
+     },
+     {
+      "x": 20,
+      "y": 770,
+      "w": 713,
+      "h": 141,
+      "b": 911,
+      "cols": "208px 457px",
+      "media": {
+       "x": 32,
+       "y": 782,
+       "w": 208,
+       "h": 117,
+       "b": 899
+      }
+     },
+     {
+      "x": 20,
+      "y": 923,
+      "w": 713,
+      "h": 182,
+      "b": 1105,
+      "cols": "208px 457px",
+      "media": {
+       "x": 32,
+       "y": 955,
+       "w": 208,
+       "h": 117,
+       "b": 1072
+      }
+     },
+     {
+      "x": 20,
+      "y": 1117,
+      "w": 713,
+      "h": 127,
+      "b": 1243,
+      "cols": "689px",
+      "media": null
+     }
+    ],
+    "monitor": {
+     "x": 32,
+     "y": 578,
+     "w": 299,
+     "h": 168,
+     "b": 746
+    },
+    "other": {
+     "x": 32,
+     "y": 1299,
+     "w": 689,
+     "h": 496,
+     "b": 1795
+    },
+    "otherCols": "689px",
+    "gutter": "32px",
+    "paneVar": "clamp(400px, 37vw, 540px)",
+    "fonts": {
+     "name": "500 38px / 38.76px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "statement": "17px / 24.65px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "claimLead": "22px / 25.52px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "claim": "21px / 24.78px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "h2": "500 13px / 18.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "meta": "11.5px / 16.675px \"IBM Plex Mono\", ui-monospace, \"SF Mono\", Menlo, monospace",
+     "nav": "14px / 21.7px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "label": "13px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+    },
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "nodeCount": 33,
+    "dust": 96,
+    "fontsLoaded": [
+     "Inter 100 900",
+     "Newsreader 200 800",
+     "IBM Plex Mono 400"
+    ]
+   }
+  },
+  "768x1024 research": {
+   "title": "Research | Immanuel Ampomah Mensah",
+   "sw": 753,
+   "iw": 768,
+   "sh": 2278,
+   "h1": "Research",
+   "wide": [],
+   "status": 200
+  },
+  "768x1024 p-specola": {
+   "title": "Specola: specification-driven robot evaluation | Immanuel Ampomah Mensah",
+   "sw": 753,
+   "iw": 768,
+   "sh": 1989,
+   "h1": "Specola: specification-driven robot evaluation",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Success rate hides by what margin a robot succeeded. Specola monitors Signal Temporal Logic specifications inside the simulator while a policy runs.",
+    "cols": "689px",
+    "media": {
+     "x": 32,
+     "y": 304,
+     "w": 689,
+     "h": 388
+    },
+    "aside": {
+     "x": 32,
+     "y": 1204,
+     "w": 689,
+     "h": 635
+    },
+    "asideText": "LINKS\nPaper (arXiv)\nCode\nRuntime verification\nSignal Temporal Logic\nRobot learning evaluation\nSpecola (arXiv 2026)\nPython\nIsaac Lab\nMuJoCo\nFig. 2. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1 · illustration, synthetic data\nρ = +0.020",
+     "Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.",
+     "Fig. 2. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 226",
+    "localN": 8,
+    "prose": {
+     "x": 32,
+     "y": 771,
+     "w": 680,
+     "h": 163
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 1
+   }
+  },
+  "768x1024 p-rtamt4ros2": {
+   "title": "rtamt4ros2: online STL monitoring for ROS 2 | Immanuel Ampomah Mensah",
+   "sw": 768,
+   "iw": 768,
+   "sh": 1024,
+   "h1": "rtamt4ros2: online STL monitoring for ROS 2",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Temporal-logic specifications, checked online against live ROS 2 topics.",
+    "cols": "704px",
+    "media": {
+     "x": 32,
+     "y": 442,
+     "w": 704,
+     "h": 353
+    },
+    "aside": {
+     "x": 32,
+     "y": 373,
+     "w": 704,
+     "h": 423
+    },
+    "asideText": "LINKS\nCode\nRuntime verification\nSignal Temporal Logic\nPython\nROS 2\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 32,
+     "y": 278,
+     "w": 680,
+     "h": 54
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "768x1024 p-soft-origami-robots": {
+   "title": "Soft origami robots | Immanuel Ampomah Mensah",
+   "sw": 753,
+   "iw": 768,
+   "sh": 1572,
+   "h1": "Soft origami robots",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SOFT ROBOTICS · 2026",
+    "lede": "A soft origami robot that senses its own folds and holds position without a camera.",
+    "cols": "689px",
+    "media": {
+     "x": 32,
+     "y": 947,
+     "w": 689,
+     "h": 476
+    },
+    "aside": {
+     "x": 32,
+     "y": 788,
+     "w": 689,
+     "h": 634
+    },
+    "asideText": "RESULT\nPosition error under 3 mm up to 10 mm contraction on one unit; 1.7 mm and 6.1° on the two-unit robot.\n\nLINKS\nnpj Robotics 2026\nFrontiers in Robotics and AI 2024\nPlanning and control\nProprioceptive sensing\nSoft robotics\nFrontiers in Robotics and AI 2024\nnpj Robotics 2026\nME 7374 Safe Control and Estimation\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 196",
+    "localN": 7,
+    "prose": {
+     "x": 32,
+     "y": 278,
+     "w": 680,
+     "h": 82
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 2
+   }
+  },
+  "768x1024 p-measurement-selection": {
+   "title": "Measurement selection by eigenvalue optimization | Immanuel Ampomah Mensah",
+   "sw": 768,
+   "iw": 768,
+   "sh": 1024,
+   "h1": "Measurement selection by eigenvalue optimization",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / OPTIMIZATION",
+    "lede": "Eigenvalue optimization for measurement selection on problems with more than 100,000 variables.",
+    "cols": "704px",
+    "media": {
+     "x": 32,
+     "y": 576,
+     "w": 704,
+     "h": 154
+    },
+    "aside": {
+     "x": 32,
+     "y": 576,
+     "w": 704,
+     "h": 154
+    },
+    "asideText": "Optimization\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 46",
+    "localN": 2,
+    "prose": {
+     "x": 32,
+     "y": 373,
+     "w": 680,
+     "h": 163
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "768x1024 p-formal-methods": {
+   "title": "Multi-agent pickup and delivery with temporal logic | Immanuel Ampomah Mensah",
+   "sw": 753,
+   "iw": 768,
+   "sh": 1269,
+   "h1": "Multi-agent pickup and delivery with temporal logic",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "A modular simulator with (SC)LTL specifications compiled to Büchi automata.",
+    "cols": "689px",
+    "media": {
+     "x": 32,
+     "y": 314,
+     "w": 689,
+     "h": 415
+    },
+    "aside": {
+     "x": 32,
+     "y": 769,
+     "w": 689,
+     "h": 351
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nFormal methods\nFormal methods (Northeastern)\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Grid world with coloured pickup and drop-off cells.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 106",
+    "localN": 4,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "768x1024 p-drone-racing": {
+   "title": "Autonomous drone racing | Immanuel Ampomah Mensah",
+   "sw": 753,
+   "iw": 768,
+   "sh": 1385,
+   "h1": "Autonomous drone racing",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / TEACHING · MIT BWSI · 2024 TO PRESENT",
+    "lede": "Path following, AR tag detection and position estimation with ROS 2 and PX4.",
+    "cols": "689px",
+    "media": {
+     "x": 32,
+     "y": 278,
+     "w": 689,
+     "h": 415
+    },
+    "aside": {
+     "x": 32,
+     "y": 820,
+     "w": 689,
+     "h": 416
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nROS 2\nC++\nMIT BWSI Air Vehicle Racing\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Small drone on a netted course marked with AR tags.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 32,
+     "y": 725,
+     "w": 680,
+     "h": 54
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "768x1024 p-inverse-kinematics-origami-trunk": {
+   "title": "Path planning for a continuum origami robot | Immanuel Ampomah Mensah",
+   "sw": 768,
+   "iw": 768,
+   "sh": 1024,
+   "h1": "Path planning for a continuum origami robot",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "Safe motion planning with constant-curvature modeling and inverse kinematics.",
+    "cols": "704px",
+    "media": {
+     "x": 32,
+     "y": 278,
+     "w": 704,
+     "h": 424
+    },
+    "aside": {
+     "x": 32,
+     "y": 742,
+     "w": 704,
+     "h": 46
+    },
+    "asideText": "LINKS\nCode",
+    "figcaps": [
+     "Plot of candidate arm shapes reaching around obstacles."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "768x1024 p-autonomous-car-racing": {
+   "title": "Survey of autonomous racing strategies | Immanuel Ampomah Mensah",
+   "sw": 768,
+   "iw": 768,
+   "sh": 1024,
+   "h1": "Survey of autonomous racing strategies",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SURVEY · 2023",
+    "lede": "A critique of a control-barrier-function racing strategy in dense traffic.",
+    "cols": "704px",
+    "media": {
+     "x": 32,
+     "y": 278,
+     "w": 704,
+     "h": 424
+    },
+    "aside": {
+     "x": 32,
+     "y": 742,
+     "w": 704,
+     "h": 46
+    },
+    "asideText": "LINKS\nReport",
+    "figcaps": [
+     "Top-down plot of cars on an oval track."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "768x1024 publications": {
+   "title": "Publications | Immanuel Ampomah Mensah",
+   "sw": 753,
+   "iw": 768,
+   "sh": 1774,
+   "h1": "Publications",
+   "wide": [],
+   "status": 200
+  },
+  "768x1024 teaching": {
+   "title": "Teaching | Immanuel Ampomah Mensah",
+   "sw": 753,
+   "iw": 768,
+   "sh": 1153,
+   "h1": "Teaching",
+   "wide": [],
+   "status": 200
+  },
+  "768x1024 404": {
+   "title": "Page not found | Immanuel Ampomah Mensah",
+   "sw": 768,
+   "iw": 768,
+   "sh": 1024,
+   "h1": "This page is not in the graph.",
+   "wide": [],
+   "status": 404
+  },
+  "390x844 home": {
+   "title": "Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 4613,
+   "h1": "Immanuel\nAmpomah Mensah",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "pane": {
+     "x": 0,
+     "y": 56,
+     "w": 390,
+     "h": 324,
+     "b": 380
+    },
+    "panePos": "relative",
+    "ballR": "208.94581170672174",
+    "ballC": [
+     "240",
+     "240"
+    ],
+    "sphereDisplay": "none",
+    "intro": {
+     "x": 0,
+     "y": 56,
+     "w": 390,
+     "h": 292,
+     "b": 348
+    },
+    "figcap": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "b": 0
+    },
+    "bar": {
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 56,
+     "b": 56
+    },
+    "scroll": {
+     "x": 0,
+     "y": 380,
+     "w": 390,
+     "h": 4233,
+     "b": 4613
+    },
+    "research": {
+     "x": 20,
+     "y": 412,
+     "w": 350,
+     "h": 1473,
+     "b": 1885
+    },
+    "threadsEnd": 1829,
+    "threads": [
+     {
+      "x": 20,
+      "y": 470,
+      "w": 350,
+      "h": 369,
+      "b": 839,
+      "cols": "350px",
+      "media": {
+       "x": 20,
+       "y": 470,
+       "w": 350,
+       "h": 197,
+       "b": 666
+      }
+     },
+     {
+      "x": 20,
+      "y": 875,
+      "w": 350,
+      "h": 317,
+      "b": 1191,
+      "cols": "350px",
+      "media": {
+       "x": 20,
+       "y": 875,
+       "w": 350,
+       "h": 197,
+       "b": 1072
+      }
+     },
+     {
+      "x": 20,
+      "y": 1227,
+      "w": 350,
+      "h": 414,
+      "b": 1642,
+      "cols": "350px",
+      "media": {
+       "x": 20,
+       "y": 1227,
+       "w": 350,
+       "h": 197,
+       "b": 1424
+      }
+     },
+     {
+      "x": 20,
+      "y": 1678,
+      "w": 350,
+      "h": 128,
+      "b": 1805,
+      "cols": "350px",
+      "media": null
+     }
+    ],
+    "monitor": {
+     "x": 20,
+     "y": 470,
+     "w": 350,
+     "h": 197,
+     "b": 666
+    },
+    "other": {
+     "x": 20,
+     "y": 1885,
+     "w": 350,
+     "h": 762,
+     "b": 2647
+    },
+    "otherCols": "350px",
+    "gutter": "20px",
+    "paneVar": "clamp(400px, 37vw, 540px)",
+    "fonts": {
+     "name": "500 38px / 38.76px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "statement": "17px / 24.65px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "claimLead": "22px / 25.52px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "claim": "21px / 24.78px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "h2": "500 13px / 18.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "meta": "11.5px / 16.675px \"IBM Plex Mono\", ui-monospace, \"SF Mono\", Menlo, monospace",
+     "nav": "13px / 20.15px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "label": "13px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+    },
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "nodeCount": 33,
+    "dust": 96,
+    "fontsLoaded": [
+     "Inter 100 900",
+     "Newsreader 200 800",
+     "IBM Plex Mono 400"
+    ]
+   }
+  },
+  "390x844 research": {
+   "title": "Research | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 2932,
+   "h1": "Research",
+   "wide": [],
+   "status": 200
+  },
+  "390x844 p-specola": {
+   "title": "Specola: specification-driven robot evaluation | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 1960,
+   "h1": "Specola: specification-driven robot evaluation",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Success rate hides by what margin a robot succeeded. Specola monitors Signal Temporal Logic specifications inside the simulator while a policy runs.",
+    "cols": "350px",
+    "media": {
+     "x": 20,
+     "y": 380,
+     "w": 350,
+     "h": 197
+    },
+    "aside": {
+     "x": 20,
+     "y": 1381,
+     "w": 350,
+     "h": 403
+    },
+    "asideText": "LINKS\nPaper (arXiv)\nCode\nRuntime verification\nSignal Temporal Logic\nRobot learning evaluation\nSpecola (arXiv 2026)\nPython\nIsaac Lab\nMuJoCo\nFig. 2. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1 · illustration, synthetic data\nρ = +0.020",
+     "Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.",
+     "Fig. 2. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 226",
+    "localN": 8,
+    "prose": {
+     "x": 20,
+     "y": 695,
+     "w": 350,
+     "h": 353
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 1
+   }
+  },
+  "390x844 p-rtamt4ros2": {
+   "title": "rtamt4ros2: online STL monitoring for ROS 2 | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 908,
+   "h1": "rtamt4ros2: online STL monitoring for ROS 2",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Temporal-logic specifications, checked online against live ROS 2 topics.",
+    "cols": "350px",
+    "media": {
+     "x": 20,
+     "y": 519,
+     "w": 350,
+     "h": 213
+    },
+    "aside": {
+     "x": 20,
+     "y": 450,
+     "w": 350,
+     "h": 283
+    },
+    "asideText": "LINKS\nCode\nRuntime verification\nSignal Temporal Logic\nPython\nROS 2\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 20,
+     "y": 328,
+     "w": 350,
+     "h": 82
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "390x844 p-soft-origami-robots": {
+   "title": "Soft origami robots | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 1649,
+   "h1": "Soft origami robots",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SOFT ROBOTICS · 2026",
+    "lede": "A soft origami robot that senses its own folds and holds position without a camera.",
+    "cols": "350px",
+    "media": {
+     "x": 20,
+     "y": 1196,
+     "w": 350,
+     "h": 277
+    },
+    "aside": {
+     "x": 20,
+     "y": 1017,
+     "w": 350,
+     "h": 456
+    },
+    "asideText": "RESULT\nPosition error under 3 mm up to 10 mm contraction on one unit; 1.7 mm and 6.1° on the two-unit robot.\n\nLINKS\nnpj Robotics 2026\nFrontiers in Robotics and AI 2024\nPlanning and control\nProprioceptive sensing\nSoft robotics\nFrontiers in Robotics and AI 2024\nnpj Robotics 2026\nME 7374 Safe Control and Estimation\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 196",
+    "localN": 7,
+    "prose": {
+     "x": 20,
+     "y": 293,
+     "w": 350,
+     "h": 163
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 2
+   }
+  },
+  "390x844 p-measurement-selection": {
+   "title": "Measurement selection by eigenvalue optimization | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 1082,
+   "h1": "Measurement selection by eigenvalue optimization",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / OPTIMIZATION",
+    "lede": "Eigenvalue optimization for measurement selection on problems with more than 100,000 variables.",
+    "cols": "350px",
+    "media": {
+     "x": 20,
+     "y": 789,
+     "w": 350,
+     "h": 118
+    },
+    "aside": {
+     "x": 20,
+     "y": 789,
+     "w": 350,
+     "h": 118
+    },
+    "asideText": "Optimization\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 46",
+    "localN": 2,
+    "prose": {
+     "x": 20,
+     "y": 423,
+     "w": 350,
+     "h": 326
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "390x844 p-formal-methods": {
+   "title": "Multi-agent pickup and delivery with temporal logic | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 1055,
+   "h1": "Multi-agent pickup and delivery with temporal logic",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "A modular simulator with (SC)LTL specifications compiled to Büchi automata.",
+    "cols": "350px",
+    "media": {
+     "x": 20,
+     "y": 364,
+     "w": 350,
+     "h": 224
+    },
+    "aside": {
+     "x": 20,
+     "y": 628,
+     "w": 350,
+     "h": 251
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nFormal methods\nFormal methods (Northeastern)\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Grid world with coloured pickup and drop-off cells.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 106",
+    "localN": 4,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "390x844 p-drone-racing": {
+   "title": "Autonomous drone racing | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 1208,
+   "h1": "Autonomous drone racing",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / TEACHING · MIT BWSI · 2024 TO PRESENT",
+    "lede": "Path following, AR tag detection and position estimation with ROS 2 and PX4.",
+    "cols": "350px",
+    "media": {
+     "x": 20,
+     "y": 345,
+     "w": 350,
+     "h": 224
+    },
+    "aside": {
+     "x": 20,
+     "y": 750,
+     "w": 350,
+     "h": 283
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nROS 2\nC++\nMIT BWSI Air Vehicle Racing\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Small drone on a netted course marked with AR tags.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 20,
+     "y": 601,
+     "w": 350,
+     "h": 109
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "390x844 p-inverse-kinematics-origami-trunk": {
+   "title": "Path planning for a continuum origami robot | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 895,
+   "h1": "Path planning for a continuum origami robot",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "Safe motion planning with constant-curvature modeling and inverse kinematics.",
+    "cols": "350px",
+    "media": {
+     "x": 20,
+     "y": 390,
+     "w": 350,
+     "h": 244
+    },
+    "aside": {
+     "x": 20,
+     "y": 674,
+     "w": 350,
+     "h": 46
+    },
+    "asideText": "LINKS\nCode",
+    "figcaps": [
+     "Plot of candidate arm shapes reaching around obstacles."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "390x844 p-autonomous-car-racing": {
+   "title": "Survey of autonomous racing strategies | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 844,
+   "h1": "Survey of autonomous racing strategies",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SURVEY · 2023",
+    "lede": "A critique of a control-barrier-function racing strategy in dense traffic.",
+    "cols": "350px",
+    "media": {
+     "x": 20,
+     "y": 328,
+     "w": 350,
+     "h": 224
+    },
+    "aside": {
+     "x": 20,
+     "y": 593,
+     "w": 350,
+     "h": 46
+    },
+    "asideText": "LINKS\nReport",
+    "figcaps": [
+     "Top-down plot of cars on an oval track."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "390x844 publications": {
+   "title": "Publications | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 2416,
+   "h1": "Publications",
+   "wide": [],
+   "status": 200
+  },
+  "390x844 teaching": {
+   "title": "Teaching | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 1496,
+   "h1": "Teaching",
+   "wide": [],
+   "status": 200
+  },
+  "390x844 404": {
+   "title": "Page not found | Immanuel Ampomah Mensah",
+   "sw": 390,
+   "iw": 390,
+   "sh": 844,
+   "h1": "This page is not in the graph.",
+   "wide": [],
+   "status": 404
+  },
+  "360x800 home": {
+   "title": "Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 4816,
+   "h1": "Immanuel\nAmpomah Mensah",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "pane": {
+     "x": 0,
+     "y": 56,
+     "w": 360,
+     "h": 397,
+     "b": 453
+    },
+    "panePos": "relative",
+    "ballR": "208.94581170672174",
+    "ballC": [
+     "240",
+     "240"
+    ],
+    "sphereDisplay": "none",
+    "intro": {
+     "x": 0,
+     "y": 56,
+     "w": 360,
+     "h": 365,
+     "b": 421
+    },
+    "figcap": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "b": 0
+    },
+    "bar": {
+     "x": 0,
+     "y": 0,
+     "w": 360,
+     "h": 56,
+     "b": 56
+    },
+    "scroll": {
+     "x": 0,
+     "y": 453,
+     "w": 360,
+     "h": 4363,
+     "b": 4816
+    },
+    "research": {
+     "x": 20,
+     "y": 485,
+     "w": 320,
+     "h": 1496,
+     "b": 1981
+    },
+    "threadsEnd": 1925,
+    "threads": [
+     {
+      "x": 20,
+      "y": 543,
+      "w": 320,
+      "h": 378,
+      "b": 920,
+      "cols": "320px",
+      "media": {
+       "x": 20,
+       "y": 543,
+       "w": 320,
+       "h": 180,
+       "b": 723
+      }
+     },
+     {
+      "x": 20,
+      "y": 956,
+      "w": 320,
+      "h": 324,
+      "b": 1281,
+      "cols": "320px",
+      "media": {
+       "x": 20,
+       "y": 956,
+       "w": 320,
+       "h": 180,
+       "b": 1136
+      }
+     },
+     {
+      "x": 20,
+      "y": 1317,
+      "w": 320,
+      "h": 421,
+      "b": 1738,
+      "cols": "320px",
+      "media": {
+       "x": 20,
+       "y": 1317,
+       "w": 320,
+       "h": 180,
+       "b": 1497
+      }
+     },
+     {
+      "x": 20,
+      "y": 1774,
+      "w": 320,
+      "h": 128,
+      "b": 1901,
+      "cols": "320px",
+      "media": null
+     }
+    ],
+    "monitor": {
+     "x": 20,
+     "y": 543,
+     "w": 320,
+     "h": 180,
+     "b": 723
+    },
+    "other": {
+     "x": 20,
+     "y": 1981,
+     "w": 320,
+     "h": 783,
+     "b": 2765
+    },
+    "otherCols": "320px",
+    "gutter": "20px",
+    "paneVar": "clamp(400px, 37vw, 540px)",
+    "fonts": {
+     "name": "500 38px / 38.76px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "statement": "17px / 24.65px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "claimLead": "22px / 25.52px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "claim": "21px / 24.78px Newsreader, \"Iowan Old Style\", Georgia, serif",
+     "h2": "500 13px / 18.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "meta": "11.5px / 16.675px \"IBM Plex Mono\", ui-monospace, \"SF Mono\", Menlo, monospace",
+     "nav": "13px / 20.15px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+     "label": "13px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+    },
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "nodeCount": 33,
+    "dust": 96,
+    "fontsLoaded": [
+     "Inter 100 900",
+     "Newsreader 200 800",
+     "IBM Plex Mono 400"
+    ]
+   }
+  },
+  "360x800 research": {
+   "title": "Research | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 3024,
+   "h1": "Research",
+   "wide": [],
+   "status": 200
+  },
+  "360x800 p-specola": {
+   "title": "Specola: specification-driven robot evaluation | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 1957,
+   "h1": "Specola: specification-driven robot evaluation",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Success rate hides by what margin a robot succeeded. Specola monitors Signal Temporal Logic specifications inside the simulator while a policy runs.",
+    "cols": "320px",
+    "media": {
+     "x": 20,
+     "y": 416,
+     "w": 320,
+     "h": 180
+    },
+    "aside": {
+     "x": 20,
+     "y": 1400,
+     "w": 320,
+     "h": 381
+    },
+    "asideText": "LINKS\nPaper (arXiv)\nCode\nRuntime verification\nSignal Temporal Logic\nRobot learning evaluation\nSpecola (arXiv 2026)\nPython\nIsaac Lab\nMuJoCo\nFig. 2. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1 · synthetic\nρ = +0.020",
+     "Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.",
+     "Fig. 2. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 226",
+    "localN": 8,
+    "prose": {
+     "x": 20,
+     "y": 714,
+     "w": 320,
+     "h": 353
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 1
+   }
+  },
+  "360x800 p-rtamt4ros2": {
+   "title": "rtamt4ros2: online STL monitoring for ROS 2 | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 930,
+   "h1": "rtamt4ros2: online STL monitoring for ROS 2",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+    "lede": "Temporal-logic specifications, checked online against live ROS 2 topics.",
+    "cols": "320px",
+    "media": {
+     "x": 20,
+     "y": 555,
+     "w": 320,
+     "h": 200
+    },
+    "aside": {
+     "x": 20,
+     "y": 485,
+     "w": 320,
+     "h": 270
+    },
+    "asideText": "LINKS\nCode\nRuntime verification\nSignal Temporal Logic\nPython\nROS 2\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 20,
+     "y": 364,
+     "w": 320,
+     "h": 82
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "360x800 p-soft-origami-robots": {
+   "title": "Soft origami robots | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 1744,
+   "h1": "Soft origami robots",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SOFT ROBOTICS · 2026",
+    "lede": "A soft origami robot that senses its own folds and holds position without a camera.",
+    "cols": "320px",
+    "media": {
+     "x": 20,
+     "y": 1311,
+     "w": 320,
+     "h": 258
+    },
+    "aside": {
+     "x": 20,
+     "y": 1111,
+     "w": 320,
+     "h": 458
+    },
+    "asideText": "RESULT\nPosition error under 3 mm up to 10 mm contraction on one unit; 1.7 mm and 6.1° on the two-unit robot.\n\nLINKS\nnpj Robotics 2026\nFrontiers in Robotics and AI 2024\nPlanning and control\nProprioceptive sensing\nSoft robotics\nFrontiers in Robotics and AI 2024\nnpj Robotics 2026\nME 7374 Safe Control and Estimation\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 196",
+    "localN": 7,
+    "prose": {
+     "x": 20,
+     "y": 319,
+     "w": 320,
+     "h": 190
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 2
+   }
+  },
+  "360x800 p-measurement-selection": {
+   "title": "Measurement selection by eigenvalue optimization | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 1105,
+   "h1": "Measurement selection by eigenvalue optimization",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / OPTIMIZATION",
+    "lede": "Eigenvalue optimization for measurement selection on problems with more than 100,000 variables.",
+    "cols": "320px",
+    "media": {
+     "x": 20,
+     "y": 816,
+     "w": 320,
+     "h": 114
+    },
+    "aside": {
+     "x": 20,
+     "y": 816,
+     "w": 320,
+     "h": 114
+    },
+    "asideText": "Optimization\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 46",
+    "localN": 2,
+    "prose": {
+     "x": 20,
+     "y": 423,
+     "w": 320,
+     "h": 353
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "360x800 p-formal-methods": {
+   "title": "Multi-agent pickup and delivery with temporal logic | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 1054,
+   "h1": "Multi-agent pickup and delivery with temporal logic",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "A modular simulator with (SC)LTL specifications compiled to Büchi automata.",
+    "cols": "320px",
+    "media": {
+     "x": 20,
+     "y": 390,
+     "w": 320,
+     "h": 208
+    },
+    "aside": {
+     "x": 20,
+     "y": 637,
+     "w": 320,
+     "h": 241
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nFormal methods\nFormal methods (Northeastern)\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Grid world with coloured pickup and drop-off cells.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 106",
+    "localN": 4,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "360x800 p-drone-racing": {
+   "title": "Autonomous drone racing | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 1224,
+   "h1": "Autonomous drone racing",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / TEACHING · MIT BWSI · 2024 TO PRESENT",
+    "lede": "Path following, AR tag detection and position estimation with ROS 2 and PX4.",
+    "cols": "320px",
+    "media": {
+     "x": 20,
+     "y": 371,
+     "w": 320,
+     "h": 227
+    },
+    "aside": {
+     "x": 20,
+     "y": 779,
+     "w": 320,
+     "h": 270
+    },
+    "asideText": "LINKS\nCode\nPlanning and control\nROS 2\nC++\nMIT BWSI Air Vehicle Racing\nFig. 1. What this page links to. Dot size is the number of links.",
+    "figcaps": [
+     "Small drone on a netted course marked with AR tags.",
+     "Fig. 1. What this page links to. Dot size is the number of links."
+    ],
+    "localVB": "0 0 308 136",
+    "localN": 5,
+    "prose": {
+     "x": 20,
+     "y": 630,
+     "w": 320,
+     "h": 109
+    },
+    "proseFont": "17px / 27.2px Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "pubs": 0
+   }
+  },
+  "360x800 p-inverse-kinematics-origami-trunk": {
+   "title": "Path planning for a continuum origami robot | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 878,
+   "h1": "Path planning for a continuum origami robot",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / CLASS PROJECT · 2024",
+    "lede": "Safe motion planning with constant-curvature modeling and inverse kinematics.",
+    "cols": "320px",
+    "media": {
+     "x": 20,
+     "y": 390,
+     "w": 320,
+     "h": 227
+    },
+    "aside": {
+     "x": 20,
+     "y": 657,
+     "w": 320,
+     "h": 46
+    },
+    "asideText": "LINKS\nCode",
+    "figcaps": [
+     "Plot of candidate arm shapes reaching around obstacles."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "360x800 p-autonomous-car-racing": {
+   "title": "Survey of autonomous racing strategies | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 800,
+   "h1": "Survey of autonomous racing strategies",
+   "wide": [],
+   "status": 200,
+   "m": {
+    "crumb": "RESEARCH / SURVEY · 2023",
+    "lede": "A critique of a control-barrier-function racing strategy in dense traffic.",
+    "cols": "320px",
+    "media": {
+     "x": 20,
+     "y": 328,
+     "w": 320,
+     "h": 208
+    },
+    "aside": {
+     "x": 20,
+     "y": 576,
+     "w": 320,
+     "h": 46
+    },
+    "asideText": "LINKS\nReport",
+    "figcaps": [
+     "Top-down plot of cars on an oval track."
+    ],
+    "localN": 0,
+    "prose": null,
+    "proseFont": null,
+    "pubs": 0
+   }
+  },
+  "360x800 publications": {
+   "title": "Publications | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 2559,
+   "h1": "Publications",
+   "wide": [],
+   "status": 200
+  },
+  "360x800 teaching": {
+   "title": "Teaching | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 1538,
+   "h1": "Teaching",
+   "wide": [],
+   "status": 200
+  },
+  "360x800 404": {
+   "title": "Page not found | Immanuel Ampomah Mensah",
+   "sw": 360,
+   "iw": 360,
+   "sh": 800,
+   "h1": "This page is not in the graph.",
+   "wide": [],
+   "status": 404
+  }
+ },
+ "nav": [
+  "1440x900 home > About: /#about scrollY=1673 current= [target 39x34]",
+  "1440x900 home > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1440x900 home > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1440x900 home > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1440x900 home > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1440x900 research > About: /#about scrollY=1674 current= [target 39x34]",
+  "1440x900 research > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1440x900 research > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1440x900 research > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1440x900 research > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1440x900 research > name: /",
+  "1440x900 p-specola > About: /#about scrollY=1674 current= [target 39x34]",
+  "1440x900 p-specola > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1440x900 p-specola > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1440x900 p-specola > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1440x900 p-specola > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1440x900 p-specola > name: /",
+  "1440x900 publications > About: /#about scrollY=1674 current= [target 39x34]",
+  "1440x900 publications > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1440x900 publications > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1440x900 publications > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1440x900 publications > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1440x900 publications > name: /",
+  "1440x900 teaching > About: /#about scrollY=1674 current= [target 39x34]",
+  "1440x900 teaching > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1440x900 teaching > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1440x900 teaching > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1440x900 teaching > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1440x900 teaching > name: /",
+  "1440x900 404 > About: /#about scrollY=1674 current= [target 39x34]",
+  "1440x900 404 > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1440x900 404 > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1440x900 404 > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1440x900 404 > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1440x900 404 > name: /",
+  "1366x768 home > About: /#about scrollY=1788 current= [target 39x34]",
+  "1366x768 home > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1366x768 home > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1366x768 home > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1366x768 home > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1366x768 research > About: /#about scrollY=1790 current= [target 39x34]",
+  "1366x768 research > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1366x768 research > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1366x768 research > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1366x768 research > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1366x768 research > name: /",
+  "1366x768 p-specola > About: /#about scrollY=1790 current= [target 39x34]",
+  "1366x768 p-specola > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1366x768 p-specola > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1366x768 p-specola > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1366x768 p-specola > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1366x768 p-specola > name: /",
+  "1366x768 publications > About: /#about scrollY=1790 current= [target 39x34]",
+  "1366x768 publications > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1366x768 publications > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1366x768 publications > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1366x768 publications > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1366x768 publications > name: /",
+  "1366x768 teaching > About: /#about scrollY=1790 current= [target 39x34]",
+  "1366x768 teaching > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1366x768 teaching > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1366x768 teaching > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1366x768 teaching > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1366x768 teaching > name: /",
+  "1366x768 404 > About: /#about scrollY=1790 current= [target 39x34]",
+  "1366x768 404 > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1366x768 404 > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1366x768 404 > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1366x768 404 > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1366x768 404 > name: /",
+  "1024x768 home > About: /#about scrollY=2241 current= [target 39x34]",
+  "1024x768 home > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1024x768 home > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1024x768 home > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1024x768 home > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1024x768 research > About: /#about scrollY=2246 current= [target 39x34]",
+  "1024x768 research > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1024x768 research > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1024x768 research > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1024x768 research > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1024x768 research > name: /",
+  "1024x768 p-specola > About: /#about scrollY=2246 current= [target 39x34]",
+  "1024x768 p-specola > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1024x768 p-specola > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1024x768 p-specola > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1024x768 p-specola > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1024x768 p-specola > name: /",
+  "1024x768 publications > About: /#about scrollY=2241 current= [target 39x34]",
+  "1024x768 publications > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1024x768 publications > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1024x768 publications > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1024x768 publications > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1024x768 publications > name: /",
+  "1024x768 teaching > About: /#about scrollY=2241 current= [target 39x34]",
+  "1024x768 teaching > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1024x768 teaching > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1024x768 teaching > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1024x768 teaching > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1024x768 teaching > name: /",
+  "1024x768 404 > About: /#about scrollY=2241 current= [target 39x34]",
+  "1024x768 404 > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "1024x768 404 > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "1024x768 404 > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "1024x768 404 > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "1024x768 404 > name: /",
+  "768x1024 home > About: /#about scrollY=2013 current= [target 39x34]",
+  "768x1024 home > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "768x1024 home > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "768x1024 home > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "768x1024 home > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "768x1024 research > About: /#about scrollY=2020 current= [target 39x34]",
+  "768x1024 research > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "768x1024 research > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "768x1024 research > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "768x1024 research > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "768x1024 research > name: /",
+  "768x1024 p-specola > About: /#about scrollY=2017 current= [target 39x34]",
+  "768x1024 p-specola > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "768x1024 p-specola > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "768x1024 p-specola > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "768x1024 p-specola > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "768x1024 p-specola > name: /",
+  "768x1024 publications > About: /#about scrollY=2017 current= [target 39x34]",
+  "768x1024 publications > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "768x1024 publications > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "768x1024 publications > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "768x1024 publications > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "768x1024 publications > name: /",
+  "768x1024 teaching > About: /#about scrollY=2017 current= [target 39x34]",
+  "768x1024 teaching > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "768x1024 teaching > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "768x1024 teaching > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "768x1024 teaching > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "768x1024 teaching > name: /",
+  "768x1024 404 > About: /#about scrollY=2017 current= [target 39x34]",
+  "768x1024 404 > Research: /research/ scrollY=0 current=Research [target 62x34]",
+  "768x1024 404 > Publications: /publications/ scrollY=0 current=Publications [target 81x34]",
+  "768x1024 404 > Teaching: /teaching/ scrollY=0 current=Teaching [target 61x34]",
+  "768x1024 404 > CV: /cv.pdf 200 application/pdf [target 50x32]",
+  "768x1024 404 > name: /",
+  "390x844 home > About: /#about scrollY=3513 current= [target 37x32]",
+  "390x844 home > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "390x844 home > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "390x844 home > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "390x844 home > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "390x844 research > About: /#about scrollY=3513 current= [target 37x32]",
+  "390x844 research > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "390x844 research > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "390x844 research > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "390x844 research > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "390x844 research > name: /",
+  "390x844 p-specola > About: /#about scrollY=3491 current= [target 37x32]",
+  "390x844 p-specola > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "390x844 p-specola > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "390x844 p-specola > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "390x844 p-specola > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "390x844 p-specola > name: /",
+  "390x844 publications > About: /#about scrollY=3491 current= [target 37x32]",
+  "390x844 publications > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "390x844 publications > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "390x844 publications > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "390x844 publications > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "390x844 publications > name: /",
+  "390x844 teaching > About: /#about scrollY=3513 current= [target 37x32]",
+  "390x844 teaching > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "390x844 teaching > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "390x844 teaching > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "390x844 teaching > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "390x844 teaching > name: /",
+  "390x844 404 > About: /#about scrollY=3491 current= [target 37x32]",
+  "390x844 404 > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "390x844 404 > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "390x844 404 > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "390x844 404 > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "390x844 404 > name: /",
+  "360x800 home > About: /#about scrollY=3661 current= [target 37x32]",
+  "360x800 home > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "360x800 home > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "360x800 home > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "360x800 home > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "360x800 research > About: /#about scrollY=3661 current= [target 37x32]",
+  "360x800 research > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "360x800 research > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "360x800 research > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "360x800 research > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "360x800 research > name: /",
+  "360x800 p-specola > About: /#about scrollY=3661 current= [target 37x32]",
+  "360x800 p-specola > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "360x800 p-specola > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "360x800 p-specola > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "360x800 p-specola > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "360x800 p-specola > name: /",
+  "360x800 publications > About: /#about scrollY=3661 current= [target 37x32]",
+  "360x800 publications > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "360x800 publications > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "360x800 publications > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "360x800 publications > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "360x800 publications > name: /",
+  "360x800 teaching > About: /#about scrollY=3661 current= [target 37x32]",
+  "360x800 teaching > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "360x800 teaching > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "360x800 teaching > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "360x800 teaching > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "360x800 teaching > name: /",
+  "360x800 404 > About: /#about scrollY=3661 current= [target 37x32]",
+  "360x800 404 > Research: /research/ scrollY=0 current=Research [target 57x32]",
+  "360x800 404 > Publications: /publications/ scrollY=0 current=Publications [target 75x32]",
+  "360x800 404 > Teaching: /teaching/ scrollY=0 current=Teaching [target 56x32]",
+  "360x800 404 > CV: /cv.pdf 200 application/pdf [target 40x28]",
+  "360x800 404 > name: /"
+ ],
+ "rows": [
+  "1440x900 / row 0: want /research/specola/ got /research/specola/ OK",
+  "1440x900 / row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "1440x900 / row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "1440x900 / row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "1440x900 / row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "1440x900 / row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "1440x900 / row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "1440x900 / row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "1440x900 / secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "1440x900 /research/ row 0: want /research/specola/ got /research/specola/ OK",
+  "1440x900 /research/ row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "1440x900 /research/ row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "1440x900 /research/ row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "1440x900 /research/ row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "1440x900 /research/ row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "1440x900 /research/ row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "1440x900 /research/ row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "1440x900 /research/ secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "1366x768 / row 0: want /research/specola/ got /research/specola/ OK",
+  "1366x768 / row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "1366x768 / row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "1366x768 / row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "1366x768 / row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "1366x768 / row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "1366x768 / row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "1366x768 / row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "1366x768 / secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "1366x768 /research/ row 0: want /research/specola/ got /research/specola/ OK",
+  "1366x768 /research/ row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "1366x768 /research/ row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "1366x768 /research/ row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "1366x768 /research/ row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "1366x768 /research/ row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "1366x768 /research/ row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "1366x768 /research/ row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "1366x768 /research/ secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "1024x768 / row 0: want /research/specola/ got /research/specola/ OK",
+  "1024x768 / row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "1024x768 / row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "1024x768 / row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "1024x768 / row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "1024x768 / row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "1024x768 / row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "1024x768 / row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "1024x768 / secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "1024x768 /research/ row 0: want /research/specola/ got /research/specola/ OK",
+  "1024x768 /research/ row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "1024x768 /research/ row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "1024x768 /research/ row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "1024x768 /research/ row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "1024x768 /research/ row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "1024x768 /research/ row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "1024x768 /research/ row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "1024x768 /research/ secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "768x1024 / row 0: want /research/specola/ got /research/specola/ OK",
+  "768x1024 / row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "768x1024 / row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "768x1024 / row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "768x1024 / row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "768x1024 / row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "768x1024 / row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "768x1024 / row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "768x1024 / secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "768x1024 /research/ row 0: want /research/specola/ got /research/specola/ OK",
+  "768x1024 /research/ row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "768x1024 /research/ row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "768x1024 /research/ row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "768x1024 /research/ row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "768x1024 /research/ row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "768x1024 /research/ row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "768x1024 /research/ row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "768x1024 /research/ secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "390x844 / row 0: want /research/specola/ got /research/specola/ OK",
+  "390x844 / row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "390x844 / row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "390x844 / row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "390x844 / row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "390x844 / row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "390x844 / row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "390x844 / row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "390x844 / secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "390x844 /research/ row 0: want /research/specola/ got /research/specola/ OK",
+  "390x844 /research/ row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "390x844 /research/ row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "390x844 /research/ row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "390x844 /research/ row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "390x844 /research/ row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "390x844 /research/ row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "390x844 /research/ row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "390x844 /research/ secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "360x800 / row 0: want /research/specola/ got /research/specola/ OK",
+  "360x800 / row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "360x800 / row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "360x800 / row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "360x800 / row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "360x800 / row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "360x800 / row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "360x800 / row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "360x800 / secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint",
+  "360x800 /research/ row 0: want /research/specola/ got /research/specola/ OK",
+  "360x800 /research/ row 1: want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK",
+  "360x800 /research/ row 2: want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK",
+  "360x800 /research/ row 3: want /research/measurement-selection/ got /research/measurement-selection/ OK",
+  "360x800 /research/ row 4: want /research/formal-methods/ got /research/formal-methods/ OK",
+  "360x800 /research/ row 5: want /research/drone-racing/ got /research/drone-racing/ OK",
+  "360x800 /research/ row 6: want /research/inverse-kinematics-origami-trunk/ got /research/inverse-kinematics-origami-trunk/ OK",
+  "360x800 /research/ row 7: want /research/autonomous-car-racing/ got /research/autonomous-car-racing/ OK",
+  "360x800 /research/ secondary: https://arxiv.org/abs/2610.35730 , https://github.com/specola-eval/specola , https://github.com/ampomah-i/rtamt4ros2 , /publications/#npj-robotics-2026 , /publications/#preprint"
+ ],
+ "nodes": [
+  "1440x900 local specola: 7 labels [Runtime verification; Signal Temporal Logic; Robot learning evaluation; Specola (arXiv 2026); Python; Isaac Lab; MuJoCo] links [/publications/#specola-2026=Specola (arXiv 2026)] clipped []",
+  "1440x900 local specola click first: want /publications/#specola-2026 got /publications/#specola-2026",
+  "1440x900 local rtamt4ros2: 4 labels [Runtime verification; Signal Temporal Logic; Python; ROS 2] links [] clipped []",
+  "1440x900 local soft-origami-robots: 6 labels [Planning and control; Proprioceptive sensing; Soft robotics; Frontiers in Robotics and AI 2024; npj Robotics 2026; ME 7374 Safe Control and Estimation] links [/publications/#preprint=Frontiers in Robotics and AI 2024; /publications/#npj-robotics-2026=npj Robotics 2026] clipped []",
+  "1440x900 local soft-origami-robots click first: want /publications/#preprint got /publications/#preprint",
+  "1440x900 local measurement-selection: 1 labels [Optimization] links [] clipped []",
+  "1440x900 local formal-methods: 3 labels [Planning and control; Formal methods; Formal methods (Northeastern)] links [] clipped []",
+  "1440x900 local drone-racing: 4 labels [Planning and control; ROS 2; C++; MIT BWSI Air Vehicle Racing] links [] clipped []",
+  "1440x900 local inverse-kinematics-origami-trunk: 0 labels [] links [] clipped [null]",
+  "1440x900 local autonomous-car-racing: 0 labels [] links [] clipped [null]",
+  "1440x900 node soft-origami-robots (Soft origami robots): want /research/soft-origami-robots/ got /research/soft-origami-robots/ OK ",
+  "1440x900 node npj-robotics-2026 (npj Robotics 2026): want /publications/#npj-robotics-2026 got /publications/#npj-robotics-2026 OK target ok bg=rgb(236, 232, 251) top=24",
+  "1440x900 node preprint (Frontiers in Robotics and AI 2024): want /publications/#preprint got /publications/#preprint OK target ok bg=rgb(236, 232, 251) top=424",
+  "1440x900 node transducers-2025 (Transducers 2025): want /publications/#transducers-2025 got /publications/#transducers-2025 OK target ok bg=rgb(236, 232, 251) top=286",
+  "1440x900 node robosoft-2025 (RoboSoft 2025): want /publications/#robosoft-2025 got /publications/#robosoft-2025 OK target ok bg=rgb(236, 232, 251) top=168",
+  "1440x900 node sensors-2024 (IEEE SENSORS 2024): want /publications/#sensors-2024 got /publications/#sensors-2024 OK target ok bg=rgb(236, 232, 251) top=542",
+  "1440x900 node drone-racing (Autonomous drone racing): want /research/drone-racing/ got /research/drone-racing/ OK ",
+  "1440x900 node thri-vla-failures (THRI): want /publications/#thri-vla-failures got /publications/#thri-vla-failures OK target ok bg=rgb(236, 232, 251) top=24",
+  "1440x900 node hri2027-vla-interventions (HRI 2027): want /publications/#hri2027-vla-interventions got /publications/#hri2027-vla-interventions OK target ok bg=rgb(236, 232, 251) top=24",
+  "1440x900 node measurement-selection (Measurement selection): want /research/measurement-selection/ got /research/measurement-selection/ OK ",
+  "1440x900 node formal-methods (Formal methods game): want /research/formal-methods/ got /research/formal-methods/ OK ",
+  "1440x900 node specola-2026 (Specola (arXiv 2026)): want /publications/#specola-2026 got /publications/#specola-2026 OK target ok bg=rgb(236, 232, 251) top=50",
+  "1440x900 node rtamt4ros2 (rtamt4ros2): want /research/rtamt4ros2/ got /research/rtamt4ros2/ OK ",
+  "1440x900 node specola (Specola): want /research/specola/ got /research/specola/ OK ",
+  "1440x900 hover specola: {\"nodes\":8,\"rows\":[\"specola\"],\"labels\":[\"Runtime verification\",\"Signal Temporal Logic\",\"Robot learning evaluation\",\"Specola\",\"Python\",\"MuJoCo\",\"Isaac Lab\",\"Specola (arXiv 2026)\"],\"cursor\":\"grab\"}",
+  "1440x900 click front node specola: want /research/specola/ got /research/specola/",
+  "1366x768 hover specola: {\"nodes\":8,\"rows\":[\"specola\"],\"labels\":[\"Runtime verification\",\"Signal Temporal Logic\",\"Robot learning evaluation\",\"Specola\",\"Python\",\"MuJoCo\",\"Isaac Lab\",\"Specola (arXiv 2026)\"],\"cursor\":\"grab\"}",
+  "1366x768 click front node specola: want /research/specola/ got /research/specola/",
+  "1024x768 hover specola: {\"nodes\":8,\"rows\":[\"specola\"],\"labels\":[\"Runtime verification\",\"Signal Temporal Logic\",\"Robot learning evaluation\",\"Specola\",\"Python\",\"MuJoCo\",\"Isaac Lab\"],\"cursor\":\"grab\"}",
+  "1024x768 click front node specola: want /research/specola/ got /research/specola/",
+  "768x1024 tap front node specola: want /research/specola/ got /research/specola/",
+  "390x844 local specola: 7 labels [Runtime verification; Signal Temporal Logic; Robot learning evaluation; Specola (arXiv 2026); Python; Isaac Lab; MuJoCo] links [/publications/#specola-2026=Specola (arXiv 2026)] clipped []",
+  "390x844 local rtamt4ros2: 4 labels [Runtime verification; Signal Temporal Logic; Python; ROS 2] links [] clipped []",
+  "390x844 local soft-origami-robots: 6 labels [Planning and control; Proprioceptive sensing; Soft robotics; Frontiers in Robotics and AI 2024; npj Robotics 2026; ME 7374 Safe Control and Estimation] links [/publications/#preprint=Frontiers in Robotics and AI 2024; /publications/#npj-robotics-2026=npj Robotics 2026] clipped []",
+  "390x844 local measurement-selection: 1 labels [Optimization] links [] clipped []",
+  "390x844 local formal-methods: 3 labels [Planning and control; Formal methods; Formal methods (Northeastern)] links [] clipped []",
+  "390x844 local drone-racing: 4 labels [Planning and control; ROS 2; C++; MIT BWSI Air Vehicle Racing] links [] clipped []",
+  "390x844 local inverse-kinematics-origami-trunk: 0 labels [] links [] clipped [null]",
+  "390x844 local autonomous-car-racing: 0 labels [] links [] clipped [null]"
+ ],
+ "redirects": [
+  "/event/example/ -> /#about (463 ms)  h1=Immanuel Ampomah Mensah",
+  "/event/ -> /#about (337 ms)  h1=Immanuel Ampomah Mensah",
+  "/post/data-visualization/ -> /#about (332 ms)  h1=Immanuel Ampomah Mensah",
+  "/post/get-started/ -> /#about (389 ms)  h1=Immanuel Ampomah Mensah",
+  "/post/ -> /#about (339 ms)  h1=Immanuel Ampomah Mensah",
+  "/post/project-management/ -> /#about (343 ms)  h1=Immanuel Ampomah Mensah",
+  "/post/second-brain/ -> /#about (365 ms)  h1=Immanuel Ampomah Mensah",
+  "/post/teach-courses/ -> /#about (338 ms)  h1=Immanuel Ampomah Mensah",
+  "/project/autonomous_car_racing/ -> /research/autonomous-car-racing/ (334 ms)  h1=Survey of autonomous racing strategies",
+  "/project/drone_racing/ -> /research/drone-racing/ (327 ms)  h1=Autonomous drone racing",
+  "/project/formal_methods/ -> /research/formal-methods/ (335 ms)  h1=Multi-agent pickup and delivery with temporal logic",
+  "/project/ -> /research/ (329 ms)  h1=Research",
+  "/project/inverse_kinematics_origami_trunk/ -> /research/inverse-kinematics-origami-trunk/ (365 ms)  h1=Path planning for a continuum origami robot",
+  "/project/rtamt4ros2/ -> /research/rtamt4ros2/ (327 ms)  h1=rtamt4ros2: online STL monitoring for ROS 2",
+  "/project/soft_origami_robots/ -> /research/soft-origami-robots/ (322 ms)  h1=Soft origami robots",
+  "/project/specola/ -> /research/specola/ (324 ms)  h1=Specola: specification-driven robot evaluation",
+  "/projects/ -> /research/ (339 ms)  h1=Research",
+  "/publication/hold-em-fold-em-2023/ -> /publications/#hold-em-fold-em-2023 (323 ms)  h1=Publications",
+  "/publication/hri2027-vla-interventions/ -> /publications/#hri2027-vla-interventions (325 ms)  h1=Publications",
+  "/publication/ -> /publications/ (352 ms)  h1=Publications",
+  "/publication/npj-robotics-2026/ -> /publications/#npj-robotics-2026 (347 ms)  h1=Publications",
+  "/publication/preprint/ -> /publications/#preprint (324 ms)  h1=Publications",
+  "/publication/robosoft-2025/ -> /publications/#robosoft-2025 (342 ms)  h1=Publications",
+  "/publication/sensors-2024/ -> /publications/#sensors-2024 (335 ms)  h1=Publications",
+  "/publication/thri-vla-failures/ -> /publications/#thri-vla-failures (347 ms)  h1=Publications",
+  "/publication/transducers-2025/ -> /publications/#transducers-2025 (332 ms)  h1=Publications",
+  "/teaching/python/ -> /teaching/ (333 ms)  h1=Teaching",
+  "/project/soft_origami_robots -> /research/soft-origami-robots/ status 200",
+  "/publication/npj-robotics-2026 -> /publications/#npj-robotics-2026 status 200",
+  "/research -> /research status 200",
+  "/publications -> /publications status 200",
+  "/teaching -> /teaching status 200",
+  "/research/specola -> /research/specola status 200"
+ ],
+ "history": {
+  "1440x900": {
+   "y0": 900,
+   "went": "/research/formal-methods/",
+   "back": {
+    "url": "/",
+    "y": 900,
+    "mounted": "true",
+    "yaw": "0.8762867669834589"
+   },
+   "spinningAfterBack": true,
+   "forward": "/research/formal-methods/"
+  },
+  "1366x768": {
+   "y0": 900,
+   "went": "/research/formal-methods/",
+   "back": {
+    "url": "/",
+    "y": 900,
+    "mounted": "true",
+    "yaw": "0.8762867669834586"
+   },
+   "spinningAfterBack": true,
+   "forward": "/research/formal-methods/"
+  },
+  "1024x768": {
+   "y0": 900,
+   "went": "/research/formal-methods/",
+   "back": {
+    "url": "/",
+    "y": 900,
+    "mounted": "true",
+    "yaw": "0.8762867669834586"
+   },
+   "spinningAfterBack": true,
+   "forward": "/research/formal-methods/"
+  },
+  "768x1024": {
+   "y0": 900,
+   "went": "/research/formal-methods/",
+   "back": {
+    "url": "/",
+    "y": 900,
+    "mounted": "true",
+    "yaw": "0.8745332669834588"
+   },
+   "spinningAfterBack": true,
+   "forward": "/research/formal-methods/"
+  },
+  "390x844": {
+   "y0": 900,
+   "went": "/research/formal-methods/",
+   "back": {
+    "url": "/",
+    "y": 1571
+   },
+   "spinningAfterBack": false,
+   "forward": "/research/formal-methods/"
+  },
+  "360x800": {
+   "y0": 900,
+   "went": "/research/formal-methods/",
+   "back": {
+    "url": "/",
+    "y": 1689
+   },
+   "spinningAfterBack": false,
+   "forward": "/research/formal-methods/"
+  }
+ },
+ "keyboard": {
+  "1024": {
+   "seq": [
+    {
+     "url": "/",
+     "i": 0,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/",
+     "i": 1,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 573,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/",
+     "i": 2,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 640,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/",
+     "i": 3,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 730,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/",
+     "i": 4,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 838,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/",
+     "i": 5,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 927,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/",
+     "i": 6,
+     "tag": "A",
+     "text": "CV (PDF)",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 247,
+     "x": 28,
+     "inSphere": false,
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 7,
+     "tag": "A",
+     "text": "Google Scholar",
+     "href": "https://scholar.google.com/citations?user=CM2JWYIAAAAJ&hl=en",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 256,
+     "x": 138,
+     "inSphere": false,
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 8,
+     "tag": "A",
+     "text": "GitHub",
+     "href": "https://github.com/ampomah-i",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 256,
+     "x": 255,
+     "inSphere": false,
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 9,
+     "tag": "A",
+     "text": "Email",
+     "href": "mailto:ia324@cornell.edu",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 256,
+     "x": 317,
+     "inSphere": false,
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 10,
+     "tag": "a",
+     "text": "Specola",
+     "href": "/research/specola/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 570,
+     "x": 163,
+     "inSphere": true,
+     "depth": "0.9236568446967094",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 10,
+     "afterTurn": {
+      "depth": "0.9968646734310329",
+      "lit": 8,
+      "rows": [
+       "specola"
+      ]
+     }
+    },
+    {
+     "url": "/",
+     "i": 11,
+     "tag": "a",
+     "text": "rtamt4ros2",
+     "href": "/research/rtamt4ros2/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 413,
+     "x": 314,
+     "inSphere": true,
+     "depth": "0.6948765773970735",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 12,
+     "tag": "a",
+     "text": "Soft origami robots",
+     "href": "/research/soft-origami-robots/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 494,
+     "x": 310,
+     "inSphere": true,
+     "depth": "-0.5064927770732766",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 13,
+     "tag": "a",
+     "text": "Formal methods game",
+     "href": "/research/formal-methods/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 317,
+     "x": 171,
+     "inSphere": true,
+     "depth": "0.18327066255256094",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 14,
+     "tag": "a",
+     "text": "Autonomous drone racing",
+     "href": "/research/drone-racing/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 356,
+     "x": 279,
+     "inSphere": true,
+     "depth": "-0.06831100803887",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 15,
+     "tag": "a",
+     "text": "npj Robotics 2026",
+     "href": "/publications/#npj-robotics-2026",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 481,
+     "x": 352,
+     "inSphere": true,
+     "depth": "0.026732214010983784",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 16,
+     "tag": "a",
+     "text": "Frontiers in Robotics and AI 2024",
+     "href": "/publications/#preprint",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 595,
+     "x": 295,
+     "inSphere": true,
+     "depth": "0.6586074211522155",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 17,
+     "tag": "a",
+     "text": "RoboSoft 2025",
+     "href": "/publications/#robosoft-2025",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 657,
+     "x": 214,
+     "inSphere": true,
+     "depth": "0.37763397353969497",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 18,
+     "tag": "a",
+     "text": "Transducers 2025",
+     "href": "/publications/#transducers-2025",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 579,
+     "x": 331,
+     "inSphere": true,
+     "depth": "0.3254866591029065",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 19,
+     "tag": "a",
+     "text": "IEEE SENSORS 2024",
+     "href": "/publications/#sensors-2024",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 635,
+     "x": 263,
+     "inSphere": true,
+     "depth": "0.5052316941566737",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 20,
+     "tag": "a",
+     "text": "THRI",
+     "href": "/publications/#thri-vla-failures",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 581,
+     "x": 48,
+     "inSphere": true,
+     "depth": "0.5010866822467277",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 21,
+     "tag": "a",
+     "text": "HRI 2027",
+     "href": "/publications/#hri2027-vla-interventions",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 445,
+     "x": 42,
+     "inSphere": true,
+     "depth": "0.6823035001250556",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 22,
+     "tag": "a",
+     "text": "Specola (arXiv 2026)",
+     "href": "/publications/#specola-2026",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 568,
+     "x": 305,
+     "inSphere": true,
+     "depth": "-0.304051422392905",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 23,
+     "tag": "a",
+     "text": "Measurement selection",
+     "href": "/research/measurement-selection/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 437,
+     "x": 346,
+     "inSphere": true,
+     "depth": "0.47538387773943275",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 24,
+     "tag": "A",
+     "text": "All research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 99,
+     "x": 904,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 25,
+     "tag": "A",
+     "text": "Success rate hides by what margin a robot succeede",
+     "href": "/research/specola/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": true,
+     "y": 183,
+     "x": 683,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 26,
+     "tag": "A",
+     "text": "Paper (arXiv) ↗",
+     "href": "https://arxiv.org/abs/2610.35730",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 345,
+     "x": 683,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 27,
+     "tag": "A",
+     "text": "Code ↗",
+     "href": "https://github.com/specola-eval/specola",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 345,
+     "x": 794,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 28,
+     "tag": "A",
+     "text": "Temporal-logic specifications, checked online agai",
+     "href": "/research/rtamt4ros2/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": true,
+     "y": 428,
+     "x": 664,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 29,
+     "tag": "A",
+     "text": "Code ↗",
+     "href": "https://github.com/ampomah-i/rtamt4ros2",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 511,
+     "x": 664,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 30,
+     "tag": "A",
+     "text": "A soft origami robot that senses its own folds and",
+     "href": "/research/soft-origami-robots/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": true,
+     "y": 595,
+     "x": 664,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 31,
+     "tag": "A",
+     "text": "npj Robotics 2026",
+     "href": "/publications/#npj-robotics-2026",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 749,
+     "x": 664,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 32,
+     "tag": "A",
+     "text": "Frontiers in Robotics and AI 2024",
+     "href": "/publications/#preprint",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 760,
+     "x": 664,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 33,
+     "tag": "A",
+     "text": "Eigenvalue optimization for measurement selection ",
+     "href": "/research/measurement-selection/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": false,
+     "y": 811,
+     "x": 432,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 34,
+     "tag": "A",
+     "text": "Multi-agent pickup and delivery with temporal logi",
+     "href": "/research/formal-methods/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": false,
+     "y": 1010,
+     "x": 550,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 35,
+     "tag": "A",
+     "text": "Autonomous drone racing",
+     "href": "/research/drone-racing/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": false,
+     "y": 1093,
+     "x": 550,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 36,
+     "tag": "A",
+     "text": "Path planning for a continuum origami robot",
+     "href": "/research/inverse-kinematics-origami-trunk/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": false,
+     "y": 1200,
+     "x": 550,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 37,
+     "tag": "A",
+     "text": "Survey of autonomous racing strategies",
+     "href": "/research/autonomous-car-racing/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": false,
+     "y": 1286,
+     "x": 550,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 38,
+     "tag": "A",
+     "text": "Google Scholar ↗",
+     "href": "https://scholar.google.com/citations?user=CM2JWYIAAAAJ&hl=en",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1420,
+     "x": 868,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 39,
+     "tag": "A",
+     "text": "doi:10.1038/s44182-026-00103-1",
+     "href": "https://doi.org/10.1038/s44182-026-00103-1",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1854,
+     "x": 641,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 40,
+     "tag": "A",
+     "text": "Soft origami robots",
+     "href": "/research/soft-origami-robots/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1852,
+     "x": 582,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 41,
+     "tag": "A",
+     "text": "doi:10.3389/frobt.2024.1396082",
+     "href": "https://doi.org/10.3389/frobt.2024.1396082",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1985,
+     "x": 520,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 42,
+     "tag": "A",
+     "text": "Soft origami robots",
+     "href": "/research/soft-origami-robots/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1983,
+     "x": 749,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 43,
+     "tag": "A",
+     "text": "All nine publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 2014,
+     "x": 432,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 44,
+     "tag": "A",
+     "text": "Verifiable Robotics Group",
+     "href": "https://www.verifiablerobotics.com/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 2147,
+     "x": 552,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 45,
+     "tag": "A",
+     "text": "ia324@cornell.edu",
+     "href": "mailto:ia324@cornell.edu",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 2259,
+     "x": 552,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 46,
+     "tag": "A",
+     "text": "GitHub ↗",
+     "href": "https://github.com/ampomah-i",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 2143,
+     "x": 684,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 47,
+     "tag": "A",
+     "text": "LinkedIn ↗",
+     "href": "https://www.linkedin.com/in/immanuelampomah/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1658,
+     "x": 757,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 48,
+     "tag": "A",
+     "text": "X ↗",
+     "href": "https://x.com/immanuel_io",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1079,
+     "x": 839,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 49,
+     "end": true
+    },
+    {
+     "url": "/research/specola/",
+     "i": 0,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 1,
+     "tag": "A",
+     "text": "Immanuel Ampomah Mensah",
+     "href": "/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 26,
+     "x": 32,
+     "inSphere": false,
+     "where": "home"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 2,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 573,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 3,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 640,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 4,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 730,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 5,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 838,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 6,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 927,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 7,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 128,
+     "x": 32,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 8,
+     "tag": "A",
+     "text": "doi:10.48550/arXiv.2610.35730",
+     "href": "https://doi.org/10.48550/arXiv.2610.35730",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1091,
+     "x": 349,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 9,
+     "tag": "A",
+     "text": "Paper (arXiv)",
+     "href": "https://arxiv.org/abs/2610.35730",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 94,
+     "x": 637,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 10,
+     "tag": "A",
+     "text": "Code",
+     "href": "https://github.com/specola-eval/specola",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 74,
+     "x": 637,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 11,
+     "tag": "a",
+     "text": "Specola (arXiv 2026)",
+     "href": "/publications/#specola-2026",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 240,
+     "x": 710,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 12,
+     "tag": "A",
+     "text": "All research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 748,
+     "x": 904,
+     "inSphere": false,
+     "where": "footer"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 13,
+     "end": true
+    },
+    {
+     "url": "/publications/",
+     "i": 0,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/publications/",
+     "i": 1,
+     "tag": "A",
+     "text": "Immanuel Ampomah Mensah",
+     "href": "/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 26,
+     "x": 32,
+     "inSphere": false,
+     "where": "home"
+    },
+    {
+     "url": "/publications/",
+     "i": 2,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 573,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/publications/",
+     "i": 3,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 640,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/publications/",
+     "i": 4,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 730,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/publications/",
+     "i": 5,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 838,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/publications/",
+     "i": 6,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 927,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/publications/",
+     "i": 7,
+     "tag": "A",
+     "text": "doi:10.1038/s44182-026-00103-1",
+     "href": "https://doi.org/10.1038/s44182-026-00103-1",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 603,
+     "x": 241,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 8,
+     "tag": "A",
+     "text": "Soft origami robots",
+     "href": "/research/soft-origami-robots/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 626,
+     "x": 182,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 9,
+     "tag": "A",
+     "text": "doi:10.48550/arXiv.2610.35730",
+     "href": "https://doi.org/10.48550/arXiv.2610.35730",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 721,
+     "x": 349,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 10,
+     "tag": "A",
+     "text": "Specola",
+     "href": "/research/specola/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 744,
+     "x": 182,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 11,
+     "tag": "A",
+     "text": "doi:10.3389/frobt.2024.1396082",
+     "href": "https://doi.org/10.3389/frobt.2024.1396082",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1150,
+     "x": 389,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 12,
+     "tag": "A",
+     "text": "Soft origami robots",
+     "href": "/research/soft-origami-robots/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1078,
+     "x": 349,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 13,
+     "tag": "A",
+     "text": "Google Scholar profile ↗",
+     "href": "https://scholar.google.com/citations?user=CM2JWYIAAAAJ&hl=en",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 64,
+     "x": 697,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 14,
+     "end": true
+    },
+    {
+     "url": "/teaching/",
+     "i": 0,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/teaching/",
+     "i": 1,
+     "tag": "A",
+     "text": "Immanuel Ampomah Mensah",
+     "href": "/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 26,
+     "x": 32,
+     "inSphere": false,
+     "where": "home"
+    },
+    {
+     "url": "/teaching/",
+     "i": 2,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 573,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/teaching/",
+     "i": 3,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 640,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/teaching/",
+     "i": 4,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 730,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/teaching/",
+     "i": 5,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 838,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/teaching/",
+     "i": 6,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 927,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/teaching/",
+     "i": 7,
+     "tag": "A",
+     "text": "Drone platform and course projects",
+     "href": "/research/drone-racing/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 443,
+     "x": 180,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/teaching/",
+     "i": 8,
+     "tag": "A",
+     "text": "Course syllabus",
+     "href": "https://bwsi-uav.github.io/website/Syllabus.html",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 443,
+     "x": 426,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/teaching/",
+     "i": 9,
+     "end": true
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 0,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 1,
+     "tag": "A",
+     "text": "Immanuel Ampomah Mensah",
+     "href": "/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 27,
+     "x": 32,
+     "inSphere": false,
+     "where": "home"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 2,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 588,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 3,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 655,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 4,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 745,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 5,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 853,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 6,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 942,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 7,
+     "tag": "A",
+     "text": "Home",
+     "href": "/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 296,
+     "x": 32,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 8,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 305,
+     "x": 126,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 9,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 305,
+     "x": 210,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 10,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 11,
+     "tag": "A",
+     "text": "Immanuel Ampomah Mensah",
+     "href": "/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 27,
+     "x": 32,
+     "inSphere": false,
+     "where": "home"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 12,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 588,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 13,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 655,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 14,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 745,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 15,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 853,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 16,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 942,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 17,
+     "tag": "A",
+     "text": "Home",
+     "href": "/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 296,
+     "x": 32,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 18,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 305,
+     "x": 126,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 19,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 305,
+     "x": 210,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 20,
+     "end": true
+    }
+   ],
+   "afterSkip": {
+    "hash": "#main",
+    "active": "All research",
+    "where": "main"
+   }
+  },
+  "1440": {
+   "seq": [
+    {
+     "url": "/",
+     "i": 0,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/",
+     "i": 1,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 965,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/",
+     "i": 2,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1032,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/",
+     "i": 3,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1122,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/",
+     "i": 4,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1230,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/",
+     "i": 5,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 1319,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/",
+     "i": 6,
+     "tag": "A",
+     "text": "CV (PDF)",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 297,
+     "x": 40,
+     "inSphere": false,
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 7,
+     "tag": "A",
+     "text": "Google Scholar",
+     "href": "https://scholar.google.com/citations?user=CM2JWYIAAAAJ&hl=en",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 306,
+     "x": 156,
+     "inSphere": false,
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 8,
+     "tag": "A",
+     "text": "GitHub",
+     "href": "https://github.com/ampomah-i",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 306,
+     "x": 279,
+     "inSphere": false,
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 9,
+     "tag": "A",
+     "text": "Email",
+     "href": "mailto:ia324@cornell.edu",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 306,
+     "x": 347,
+     "inSphere": false,
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 10,
+     "tag": "a",
+     "text": "Specola",
+     "href": "/research/specola/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 674,
+     "x": 224,
+     "inSphere": true,
+     "depth": "0.9240944045243005",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 10,
+     "afterTurn": {
+      "depth": "0.9970758225692318",
+      "lit": 8,
+      "rows": [
+       "specola"
+      ]
+     }
+    },
+    {
+     "url": "/",
+     "i": 11,
+     "tag": "a",
+     "text": "rtamt4ros2",
+     "href": "/research/rtamt4ros2/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 476,
+     "x": 414,
+     "inSphere": true,
+     "depth": "0.6944062417184963",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 12,
+     "tag": "a",
+     "text": "Soft origami robots",
+     "href": "/research/soft-origami-robots/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 578,
+     "x": 409,
+     "inSphere": true,
+     "depth": "-0.5065346683474939",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 13,
+     "tag": "a",
+     "text": "Formal methods game",
+     "href": "/research/formal-methods/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 355,
+     "x": 233,
+     "inSphere": true,
+     "depth": "0.18273174458494618",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 14,
+     "tag": "a",
+     "text": "Autonomous drone racing",
+     "href": "/research/drone-racing/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 404,
+     "x": 370,
+     "inSphere": true,
+     "depth": "-0.06935733165680055",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 15,
+     "tag": "a",
+     "text": "npj Robotics 2026",
+     "href": "/publications/#npj-robotics-2026",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 561,
+     "x": 462,
+     "inSphere": true,
+     "depth": "0.025971341316348526",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 16,
+     "tag": "a",
+     "text": "Frontiers in Robotics and AI 2024",
+     "href": "/publications/#preprint",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 705,
+     "x": 391,
+     "inSphere": true,
+     "depth": "0.6587524743170231",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 17,
+     "tag": "a",
+     "text": "RoboSoft 2025",
+     "href": "/publications/#robosoft-2025",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 784,
+     "x": 288,
+     "inSphere": true,
+     "depth": "0.37793314628816005",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 18,
+     "tag": "a",
+     "text": "Transducers 2025",
+     "href": "/publications/#transducers-2025",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 686,
+     "x": 436,
+     "inSphere": true,
+     "depth": "0.3255294781554317",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 19,
+     "tag": "a",
+     "text": "IEEE SENSORS 2024",
+     "href": "/publications/#sensors-2024",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 757,
+     "x": 349,
+     "inSphere": true,
+     "depth": "0.5053408903823947",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 20,
+     "tag": "a",
+     "text": "THRI",
+     "href": "/publications/#thri-vla-failures",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 688,
+     "x": 78,
+     "inSphere": true,
+     "depth": "0.5007637484351286",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 21,
+     "tag": "a",
+     "text": "HRI 2027",
+     "href": "/publications/#hri2027-vla-interventions",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 517,
+     "x": 71,
+     "inSphere": true,
+     "depth": "0.6820319849717843",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 22,
+     "tag": "a",
+     "text": "Specola (arXiv 2026)",
+     "href": "/publications/#specola-2026",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 672,
+     "x": 403,
+     "inSphere": true,
+     "depth": "-0.30382172350627057",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 23,
+     "tag": "a",
+     "text": "Measurement selection",
+     "href": "/research/measurement-selection/",
+     "outline": "none 3px rgb(242, 242, 242) off 3px",
+     "dotStroke": "rgb(255, 255, 255) 2px",
+     "inView": true,
+     "y": 507,
+     "x": 455,
+     "inSphere": true,
+     "depth": "0.47600203372628136",
+     "where": "pane"
+    },
+    {
+     "url": "/",
+     "i": 24,
+     "tag": "A",
+     "text": "All research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 99,
+     "x": 1296,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 25,
+     "tag": "A",
+     "text": "Success rate hides by what margin a robot succeede",
+     "href": "/research/specola/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": true,
+     "y": 190,
+     "x": 1000,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 26,
+     "tag": "A",
+     "text": "Paper (arXiv) ↗",
+     "href": "https://arxiv.org/abs/2610.35730",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 348,
+     "x": 1000,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 27,
+     "tag": "A",
+     "text": "Code ↗",
+     "href": "https://github.com/specola-eval/specola",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 348,
+     "x": 1111,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 28,
+     "tag": "A",
+     "text": "Temporal-logic specifications, checked online agai",
+     "href": "/research/rtamt4ros2/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": true,
+     "y": 442,
+     "x": 821,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 29,
+     "tag": "A",
+     "text": "Code ↗",
+     "href": "https://github.com/ampomah-i/rtamt4ros2",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 501,
+     "x": 821,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 30,
+     "tag": "A",
+     "text": "A soft origami robot that senses its own folds and",
+     "href": "/research/soft-origami-robots/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": true,
+     "y": 590,
+     "x": 821,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 31,
+     "tag": "A",
+     "text": "npj Robotics 2026",
+     "href": "/publications/#npj-robotics-2026",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 700,
+     "x": 821,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 32,
+     "tag": "A",
+     "text": "Frontiers in Robotics and AI 2024",
+     "href": "/publications/#preprint",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 700,
+     "x": 948,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 33,
+     "tag": "A",
+     "text": "Eigenvalue optimization for measurement selection ",
+     "href": "/research/measurement-selection/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": true,
+     "y": 783,
+     "x": 589,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 34,
+     "tag": "A",
+     "text": "Multi-agent pickup and delivery with temporal logi",
+     "href": "/research/formal-methods/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": false,
+     "y": 1003,
+     "x": 707,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 35,
+     "tag": "A",
+     "text": "Autonomous drone racing",
+     "href": "/research/drone-racing/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": false,
+     "y": 991,
+     "x": 1111,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 36,
+     "tag": "A",
+     "text": "Path planning for a continuum origami robot",
+     "href": "/research/inverse-kinematics-origami-trunk/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": false,
+     "y": 1116,
+     "x": 707,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 37,
+     "tag": "A",
+     "text": "Survey of autonomous racing strategies",
+     "href": "/research/autonomous-car-racing/",
+     "outline": "none 3px rgb(27, 26, 25) off 3px",
+     "inView": false,
+     "y": 910,
+     "x": 1111,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 38,
+     "tag": "A",
+     "text": "Google Scholar ↗",
+     "href": "https://scholar.google.com/citations?user=CM2JWYIAAAAJ&hl=en",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 991,
+     "x": 1260,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 39,
+     "tag": "A",
+     "text": "doi:10.1038/s44182-026-00103-1",
+     "href": "https://doi.org/10.1038/s44182-026-00103-1",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1341,
+     "x": 797,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 40,
+     "tag": "A",
+     "text": "Soft origami robots",
+     "href": "/research/soft-origami-robots/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1337,
+     "x": 739,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 41,
+     "tag": "A",
+     "text": "doi:10.3389/frobt.2024.1396082",
+     "href": "https://doi.org/10.3389/frobt.2024.1396082",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1407,
+     "x": 946,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 42,
+     "tag": "A",
+     "text": "Soft origami robots",
+     "href": "/research/soft-origami-robots/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1403,
+     "x": 906,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 43,
+     "tag": "A",
+     "text": "All nine publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1432,
+     "x": 589,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 44,
+     "tag": "A",
+     "text": "Verifiable Robotics Group",
+     "href": "https://www.verifiablerobotics.com/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1563,
+     "x": 799,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 45,
+     "tag": "A",
+     "text": "ia324@cornell.edu",
+     "href": "mailto:ia324@cornell.edu",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1499,
+     "x": 709,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 46,
+     "tag": "A",
+     "text": "GitHub ↗",
+     "href": "https://github.com/ampomah-i",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1017,
+     "x": 841,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 47,
+     "tag": "A",
+     "text": "LinkedIn ↗",
+     "href": "https://www.linkedin.com/in/immanuelampomah/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 819,
+     "x": 914,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 48,
+     "tag": "A",
+     "text": "X ↗",
+     "href": "https://x.com/immanuel_io",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 680,
+     "x": 996,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/",
+     "i": 49,
+     "end": true
+    },
+    {
+     "url": "/research/specola/",
+     "i": 0,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 1,
+     "tag": "A",
+     "text": "Immanuel Ampomah Mensah",
+     "href": "/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 26,
+     "x": 153,
+     "inSphere": false,
+     "where": "home"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 2,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 868,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 3,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 936,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 4,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1025,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 5,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1134,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 6,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 1223,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 7,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 128,
+     "x": 153,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 8,
+     "tag": "A",
+     "text": "doi:10.48550/arXiv.2610.35730",
+     "href": "https://doi.org/10.48550/arXiv.2610.35730",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1196,
+     "x": 470,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 9,
+     "tag": "A",
+     "text": "Paper (arXiv)",
+     "href": "https://arxiv.org/abs/2610.35730",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 268,
+     "x": 933,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 10,
+     "tag": "A",
+     "text": "Code",
+     "href": "https://github.com/specola-eval/specola",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 74,
+     "x": 933,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 11,
+     "tag": "a",
+     "text": "Specola (arXiv 2026)",
+     "href": "/publications/#specola-2026",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 240,
+     "x": 1005,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 12,
+     "tag": "A",
+     "text": "All research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 879,
+     "x": 1200,
+     "inSphere": false,
+     "where": "footer"
+    },
+    {
+     "url": "/research/specola/",
+     "i": 13,
+     "end": true
+    },
+    {
+     "url": "/publications/",
+     "i": 0,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/publications/",
+     "i": 1,
+     "tag": "A",
+     "text": "Immanuel Ampomah Mensah",
+     "href": "/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 26,
+     "x": 153,
+     "inSphere": false,
+     "where": "home"
+    },
+    {
+     "url": "/publications/",
+     "i": 2,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 868,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/publications/",
+     "i": 3,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 936,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/publications/",
+     "i": 4,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1025,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/publications/",
+     "i": 5,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1134,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/publications/",
+     "i": 6,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 1223,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/publications/",
+     "i": 7,
+     "tag": "A",
+     "text": "doi:10.1038/s44182-026-00103-1",
+     "href": "https://doi.org/10.1038/s44182-026-00103-1",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 604,
+     "x": 361,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 8,
+     "tag": "A",
+     "text": "Soft origami robots",
+     "href": "/research/soft-origami-robots/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 626,
+     "x": 303,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 9,
+     "tag": "A",
+     "text": "doi:10.48550/arXiv.2610.35730",
+     "href": "https://doi.org/10.48550/arXiv.2610.35730",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 722,
+     "x": 470,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 10,
+     "tag": "A",
+     "text": "Specola",
+     "href": "/research/specola/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 744,
+     "x": 303,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 11,
+     "tag": "A",
+     "text": "doi:10.3389/frobt.2024.1396082",
+     "href": "https://doi.org/10.3389/frobt.2024.1396082",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": false,
+     "y": 1032,
+     "x": 509,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 12,
+     "tag": "A",
+     "text": "Soft origami robots",
+     "href": "/research/soft-origami-robots/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 731,
+     "x": 470,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 13,
+     "tag": "A",
+     "text": "Google Scholar profile ↗",
+     "href": "https://scholar.google.com/citations?user=CM2JWYIAAAAJ&hl=en",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 64,
+     "x": 993,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/publications/",
+     "i": 14,
+     "end": true
+    },
+    {
+     "url": "/teaching/",
+     "i": 0,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/teaching/",
+     "i": 1,
+     "tag": "A",
+     "text": "Immanuel Ampomah Mensah",
+     "href": "/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 26,
+     "x": 153,
+     "inSphere": false,
+     "where": "home"
+    },
+    {
+     "url": "/teaching/",
+     "i": 2,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 868,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/teaching/",
+     "i": 3,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 936,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/teaching/",
+     "i": 4,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1025,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/teaching/",
+     "i": 5,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1134,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/teaching/",
+     "i": 6,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 1223,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/teaching/",
+     "i": 7,
+     "tag": "A",
+     "text": "Drone platform and course projects",
+     "href": "/research/drone-racing/",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 469,
+     "x": 301,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/teaching/",
+     "i": 8,
+     "tag": "A",
+     "text": "Course syllabus",
+     "href": "https://bwsi-uav.github.io/website/Syllabus.html",
+     "outline": "solid 2px rgb(95, 67, 201) off 3px",
+     "inView": true,
+     "y": 469,
+     "x": 547,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/teaching/",
+     "i": 9,
+     "end": true
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 0,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 1,
+     "tag": "A",
+     "text": "Immanuel Ampomah Mensah",
+     "href": "/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 27,
+     "x": 160,
+     "inSphere": false,
+     "where": "home"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 2,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 876,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 3,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 943,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 4,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1033,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 5,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1141,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 6,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 1230,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 7,
+     "tag": "A",
+     "text": "Home",
+     "href": "/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 359,
+     "x": 160,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 8,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 368,
+     "x": 254,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 9,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 368,
+     "x": 338,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 10,
+     "tag": "A",
+     "text": "Skip to content",
+     "href": "#main",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 8,
+     "x": 8,
+     "inSphere": false,
+     "where": "skip"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 11,
+     "tag": "A",
+     "text": "Immanuel Ampomah Mensah",
+     "href": "/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 27,
+     "x": 160,
+     "inSphere": false,
+     "where": "home"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 12,
+     "tag": "A",
+     "text": "About",
+     "href": "/#about",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 876,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 13,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 943,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 14,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1033,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 15,
+     "tag": "A",
+     "text": "Teaching",
+     "href": "/teaching/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 19,
+     "x": 1141,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 16,
+     "tag": "A",
+     "text": "CV",
+     "href": "/cv.pdf",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 20,
+     "x": 1230,
+     "inSphere": false,
+     "where": "nav"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 17,
+     "tag": "A",
+     "text": "Home",
+     "href": "/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 359,
+     "x": 160,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 18,
+     "tag": "A",
+     "text": "Research",
+     "href": "/research/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 368,
+     "x": 254,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 19,
+     "tag": "A",
+     "text": "Publications",
+     "href": "/publications/",
+     "outline": "solid 2px rgb(168, 139, 250) off 3px",
+     "inView": true,
+     "y": 368,
+     "x": 338,
+     "inSphere": false,
+     "where": "main"
+    },
+    {
+     "url": "/no-such-page/",
+     "i": 20,
+     "end": true
+    }
+   ],
+   "afterSkip": {
+    "hash": "#main",
+    "active": "All research",
+    "where": "main"
+   }
+  }
+ },
+ "reduced": {
+  "1024": {
+   "still": true,
+   "monitor": {
+    "monitor": "",
+    "verdict": "violated",
+    "rhoSign": "neg",
+    "rho": "-0.042",
+    "episode": "b",
+    "state": "static"
+   },
+   "hoverTurned": false,
+   "lit": {
+    "lit": true,
+    "op": "1",
+    "depth": "-0.9349566793699057",
+    "dur": "0s",
+    "rowBg": "rgb(236, 232, 251)",
+    "labelDur": "0s"
+   },
+   "afterDrag": {
+    "yaw": "1.4327237669834596",
+    "pitch": "-0.4900000000000002"
+   },
+   "before": {
+    "yaw": "0.8027237669834594",
+    "pitch": "-0.28"
+   }
+  },
+  "1440": {
+   "still": true,
+   "monitor": {
+    "monitor": "",
+    "verdict": "violated",
+    "rhoSign": "neg",
+    "rho": "-0.042",
+    "episode": "b",
+    "state": "static"
+   },
+   "hoverTurned": false,
+   "lit": {
+    "lit": true,
+    "op": "1",
+    "depth": "-0.9349566793699057",
+    "dur": "0s",
+    "rowBg": "rgb(236, 232, 251)",
+    "labelDur": "0s"
+   },
+   "afterDrag": {
+    "yaw": "1.4327237669834596",
+    "pitch": "-0.4900000000000002"
+   },
+   "before": {
+    "yaw": "0.8027237669834594",
+    "pitch": "-0.28"
+   }
+  }
+ },
+ "noscript": {
+  "1440x900": {
+   "sphere": {
+    "display": "block",
+    "box": [
+     0,
+     357,
+     533,
+     455
+    ],
+    "ball": [
+     68,
+     386,
+     396,
+     396
+    ],
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "overlaps": 0,
+    "introBottom": 337,
+    "capTop": 828,
+    "links": 14,
+    "labelsOutside": []
+   },
+   "monitor": {
+    "monitor": "",
+    "verdict": "violated",
+    "rhoSign": "neg",
+    "rho": "-0.042",
+    "episode": "b",
+    "state": "static"
+   },
+   "nodeLink": "want /research/specola/ got /research/specola/"
+  },
+  "1366x768": {
+   "sphere": {
+    "display": "block",
+    "box": [
+     0,
+     288,
+     505,
+     409
+    ],
+    "ball": [
+     75,
+     314,
+     356,
+     356
+    ],
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "overlaps": 0,
+    "introBottom": 268,
+    "capTop": 713,
+    "links": 14,
+    "labelsOutside": []
+   },
+   "monitor": {
+    "monitor": "",
+    "verdict": "violated",
+    "rhoSign": "neg",
+    "rho": "-0.042",
+    "episode": "b",
+    "state": "static"
+   },
+   "nodeLink": "want /research/specola/ got /research/specola/"
+  },
+  "1024x768": {
+   "sphere": {
+    "display": "block",
+    "box": [
+     0,
+     307,
+     400,
+     390
+    ],
+    "ball": [
+     30,
+     332,
+     340,
+     340
+    ],
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "overlaps": 0,
+    "introBottom": 287,
+    "capTop": 713,
+    "links": 14,
+    "labelsOutside": []
+   },
+   "monitor": {
+    "monitor": "",
+    "verdict": "violated",
+    "rhoSign": "neg",
+    "rho": "-0.042",
+    "episode": "b",
+    "state": "static"
+   },
+   "nodeLink": "want /research/specola/ got /research/specola/"
+  },
+  "768x1024": {
+   "sphere": {
+    "display": "block",
+    "box": [
+     392,
+     56,
+     361,
+     406
+    ],
+    "ball": [
+     415,
+     102,
+     315,
+     315
+    ],
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "overlaps": 0,
+    "introBottom": 356,
+    "capTop": 376,
+    "links": 14,
+    "labelsOutside": []
+   },
+   "monitor": {
+    "monitor": "",
+    "verdict": "violated",
+    "rhoSign": "neg",
+    "rho": "-0.042",
+    "episode": "b",
+    "state": "static"
+   },
+   "nodeLink": "want /research/specola/ got /research/specola/"
+  },
+  "390x844": {
+   "sphere": {
+    "display": "none",
+    "box": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "ball": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "overlaps": 0,
+    "introBottom": 373,
+    "capTop": 0,
+    "links": 14,
+    "labelsOutside": []
+   },
+   "monitor": {
+    "monitor": "",
+    "verdict": "violated",
+    "rhoSign": "neg",
+    "rho": "-0.042",
+    "episode": "b",
+    "state": "static"
+   }
+  },
+  "360x800": {
+   "sphere": {
+    "display": "none",
+    "box": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "ball": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Formal methods",
+     "Specola",
+     "rtamt4ros2"
+    ],
+    "overlaps": 0,
+    "introBottom": 460,
+    "capTop": 0,
+    "links": 14,
+    "labelsOutside": []
+   },
+   "monitor": {
+    "monitor": "",
+    "verdict": "violated",
+    "rhoSign": "neg",
+    "rho": "-0.042",
+    "episode": "b",
+    "state": "static"
+   }
+  }
+ },
+ "console": [
+  "1440x900: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1440x900: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1440x900: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1440x900: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1440x900: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1440x900: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1440x900: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1366x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1366x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1366x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1366x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1366x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1366x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1366x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1024x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1024x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1024x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1024x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1024x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1024x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "1024x768: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "768x1024: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "768x1024: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "768x1024: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "768x1024: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "768x1024: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "768x1024: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "768x1024: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "390x844: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "390x844: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "390x844: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "390x844: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "390x844: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "390x844: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "390x844: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "360x800: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "360x800: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "360x800: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "360x800: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "360x800: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "360x800: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "360x800: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "kbd: error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "kbd: error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ],
+ "external": [],
+ "overflow": []
+}

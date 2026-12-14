@@ -1,0 +1,473 @@
+# Synthetic load fixture: public graph plus connected test nodes.
+- id: runtime-verification
+  title: Runtime verification
+  kind: topic
+  links: []
+- id: signal-temporal-logic
+  title: Signal Temporal Logic
+  kind: topic
+  links:
+    - runtime-verification
+- id: robot-learning-evaluation
+  title: Robot learning evaluation
+  kind: topic
+  links:
+    - runtime-verification
+- id: failure-detection
+  title: Failure detection
+  kind: topic
+  links:
+    - runtime-verification
+- id: human-robot-interaction
+  title: Human-robot interaction
+  kind: topic
+  links:
+    - failure-detection
+- id: formal-methods-topic
+  title: Formal methods
+  kind: topic
+  links:
+    - signal-temporal-logic
+- id: planning-and-control
+  title: Planning and control
+  kind: topic
+  links:
+    - formal-methods-topic
+- id: optimization
+  title: Optimization
+  kind: topic
+  links:
+    - planning-and-control
+- id: soft-robotics
+  title: Soft robotics
+  kind: topic
+  links: []
+- id: proprioceptive-sensing
+  title: Proprioceptive sensing
+  kind: topic
+  links:
+    - soft-robotics
+- id: specola
+  title: Specola
+  kind: project
+  links:
+    - runtime-verification
+    - signal-temporal-logic
+    - robot-learning-evaluation
+  href: /research/specola/
+- id: rtamt4ros2
+  title: rtamt4ros2
+  kind: project
+  links:
+    - runtime-verification
+    - signal-temporal-logic
+  href: /research/rtamt4ros2/
+- id: soft-origami-robots
+  title: Soft origami robots
+  kind: project
+  links:
+    - soft-robotics
+    - proprioceptive-sensing
+    - planning-and-control
+  href: /research/soft-origami-robots/
+- id: formal-methods
+  title: Formal methods game
+  kind: project
+  links:
+    - formal-methods-topic
+    - planning-and-control
+  href: /research/formal-methods/
+- id: drone-racing
+  title: Autonomous drone racing
+  kind: project
+  links:
+    - planning-and-control
+  href: /research/drone-racing/
+- id: npj-robotics-2026
+  title: npj Robotics 2026
+  kind: paper
+  links:
+    - soft-origami-robots
+  href: /publications/#npj-robotics-2026
+- id: preprint
+  title: Frontiers in Robotics and AI 2024
+  kind: paper
+  links:
+    - soft-origami-robots
+    - proprioceptive-sensing
+  href: /publications/#preprint
+- id: robosoft-2025
+  title: RoboSoft 2025
+  kind: paper
+  links:
+    - proprioceptive-sensing
+  href: /publications/#robosoft-2025
+- id: transducers-2025
+  title: Transducers 2025
+  kind: paper
+  links:
+    - proprioceptive-sensing
+  href: /publications/#transducers-2025
+- id: sensors-2024
+  title: IEEE SENSORS 2024
+  kind: paper
+  links:
+    - proprioceptive-sensing
+  href: /publications/#sensors-2024
+- id: thri-vla-failures
+  title: THRI
+  kind: paper
+  links:
+    - human-robot-interaction
+    - failure-detection
+  href: /publications/#thri-vla-failures
+- id: hri2027-vla-interventions
+  title: HRI 2027
+  kind: paper
+  links:
+    - human-robot-interaction
+    - failure-detection
+  href: /publications/#hri2027-vla-interventions
+- id: python
+  title: Python
+  kind: skill
+  links:
+    - specola
+    - rtamt4ros2
+- id: ros-2
+  title: ROS 2
+  kind: skill
+  links:
+    - rtamt4ros2
+    - drone-racing
+- id: mujoco
+  title: MuJoCo
+  kind: skill
+  links:
+    - specola
+- id: isaac-lab
+  title: Isaac Lab
+  kind: skill
+  links:
+    - specola
+- id: c-plus-plus
+  title: C++
+  kind: skill
+  links:
+    - drone-racing
+- id: cs-6156-runtime-verification
+  title: CS 6156 Runtime Verification
+  kind: class
+  links:
+    - runtime-verification
+- id: formal-methods-northeastern
+  title: Formal methods (Northeastern)
+  kind: class
+  links:
+    - formal-methods
+    - formal-methods-topic
+- id: me-7374-safe-control-and-estimation
+  title: ME 7374 Safe Control and Estimation
+  kind: class
+  links:
+    - planning-and-control
+    - soft-origami-robots
+- id: specola-2026
+  title: Specola (arXiv 2026)
+  kind: paper
+  href: /publications/#specola-2026
+  links:
+    - specola
+- id: measurement-selection
+  title: Measurement selection
+  kind: project
+  links:
+    - optimization
+  href: /research/measurement-selection/
+- id: bwsi-air-vehicle-racing
+  title: MIT BWSI Air Vehicle Racing
+  kind: class
+  links:
+    - drone-racing
+- id: fixture-33
+  title: Synthetic research node 33
+  kind: skill
+  links:
+    - runtime-verification
+    - bwsi-air-vehicle-racing
+- id: fixture-34
+  title: Synthetic research node 34
+  kind: class
+  links:
+    - optimization
+    - fixture-33
+- id: fixture-35
+  title: Synthetic research node 35
+  kind: topic
+  links:
+    - drone-racing
+    - fixture-34
+- id: fixture-36
+  title: Synthetic research node 36
+  kind: project
+  links:
+    - hri2027-vla-interventions
+    - fixture-35
+- id: fixture-37
+  title: Synthetic research node 37
+  kind: paper
+  links:
+    - formal-methods-northeastern
+    - fixture-36
+- id: fixture-38
+  title: Synthetic research node 38
+  kind: skill
+  links:
+    - robot-learning-evaluation
+    - fixture-37
+- id: fixture-39
+  title: Synthetic research node 39
+  kind: class
+  links:
+    - proprioceptive-sensing
+    - fixture-38
+- id: fixture-40
+  title: Synthetic research node 40
+  kind: topic
+  links:
+    - preprint
+    - fixture-39
+- id: fixture-41
+  title: Synthetic research node 41
+  kind: project
+  links:
+    - ros-2
+    - fixture-40
+- id: fixture-42
+  title: Synthetic research node 42
+  kind: paper
+  links:
+    - specola-2026
+    - fixture-41
+- id: fixture-43
+  title: Synthetic research node 43
+  kind: skill
+  links:
+    - human-robot-interaction
+    - fixture-42
+- id: fixture-44
+  title: Synthetic research node 44
+  kind: class
+  links:
+    - rtamt4ros2
+    - fixture-43
+- id: fixture-45
+  title: Synthetic research node 45
+  kind: topic
+  links:
+    - transducers-2025
+    - fixture-44
+- id: fixture-46
+  title: Synthetic research node 46
+  kind: project
+  links:
+    - isaac-lab
+    - fixture-45
+- id: fixture-47
+  title: Synthetic research node 47
+  kind: paper
+  links:
+    - bwsi-air-vehicle-racing
+    - fixture-46
+- id: fixture-48
+  title: Synthetic research node 48
+  kind: skill
+  links:
+    - planning-and-control
+    - fixture-47
+- id: fixture-49
+  title: Synthetic research node 49
+  kind: class
+  links:
+    - formal-methods
+    - fixture-48
+- id: fixture-50
+  title: Synthetic research node 50
+  kind: topic
+  links:
+    - thri-vla-failures
+    - fixture-49
+- id: fixture-51
+  title: Synthetic research node 51
+  kind: project
+  links:
+    - cs-6156-runtime-verification
+    - fixture-50
+- id: fixture-52
+  title: Synthetic research node 52
+  kind: paper
+  links:
+    - signal-temporal-logic
+    - fixture-51
+- id: fixture-53
+  title: Synthetic research node 53
+  kind: skill
+  links:
+    - soft-robotics
+    - fixture-52
+- id: fixture-54
+  title: Synthetic research node 54
+  kind: class
+  links:
+    - npj-robotics-2026
+    - fixture-53
+- id: fixture-55
+  title: Synthetic research node 55
+  kind: topic
+  links:
+    - python
+    - fixture-54
+- id: fixture-56
+  title: Synthetic research node 56
+  kind: project
+  links:
+    - me-7374-safe-control-and-estimation
+    - fixture-55
+- id: fixture-57
+  title: Synthetic research node 57
+  kind: paper
+  links:
+    - failure-detection
+    - fixture-56
+- id: fixture-58
+  title: Synthetic research node 58
+  kind: skill
+  links:
+    - specola
+    - fixture-57
+- id: fixture-59
+  title: Synthetic research node 59
+  kind: class
+  links:
+    - robosoft-2025
+    - fixture-58
+- id: fixture-60
+  title: Synthetic research node 60
+  kind: topic
+  links:
+    - mujoco
+    - fixture-59
+- id: fixture-61
+  title: Synthetic research node 61
+  kind: project
+  links:
+    - measurement-selection
+    - fixture-60
+- id: fixture-62
+  title: Synthetic research node 62
+  kind: paper
+  links:
+    - formal-methods-topic
+    - fixture-61
+- id: fixture-63
+  title: Synthetic research node 63
+  kind: skill
+  links:
+    - soft-origami-robots
+    - fixture-62
+- id: fixture-64
+  title: Synthetic research node 64
+  kind: class
+  links:
+    - sensors-2024
+    - fixture-63
+- id: fixture-65
+  title: Synthetic research node 65
+  kind: topic
+  links:
+    - c-plus-plus
+    - fixture-64
+- id: fixture-66
+  title: Synthetic research node 66
+  kind: project
+  links:
+    - runtime-verification
+    - fixture-65
+- id: fixture-67
+  title: Synthetic research node 67
+  kind: paper
+  links:
+    - optimization
+    - fixture-66
+- id: fixture-68
+  title: Synthetic research node 68
+  kind: skill
+  links:
+    - drone-racing
+    - fixture-67
+- id: fixture-69
+  title: Synthetic research node 69
+  kind: class
+  links:
+    - hri2027-vla-interventions
+    - fixture-68
+- id: fixture-70
+  title: Synthetic research node 70
+  kind: topic
+  links:
+    - formal-methods-northeastern
+    - fixture-69
+- id: fixture-71
+  title: Synthetic research node 71
+  kind: project
+  links:
+    - robot-learning-evaluation
+    - fixture-70
+- id: fixture-72
+  title: Synthetic research node 72
+  kind: paper
+  links:
+    - proprioceptive-sensing
+    - fixture-71
+- id: fixture-73
+  title: Synthetic research node 73
+  kind: skill
+  links:
+    - preprint
+    - fixture-72
+- id: fixture-74
+  title: Synthetic research node 74
+  kind: class
+  links:
+    - ros-2
+    - fixture-73
+- id: fixture-75
+  title: Synthetic research node 75
+  kind: topic
+  links:
+    - specola-2026
+    - fixture-74
+- id: fixture-76
+  title: Synthetic research node 76
+  kind: project
+  links:
+    - human-robot-interaction
+    - fixture-75
+- id: fixture-77
+  title: Synthetic research node 77
+  kind: paper
+  links:
+    - rtamt4ros2
+    - fixture-76
+- id: fixture-78
+  title: Synthetic research node 78
+  kind: skill
+  links:
+    - transducers-2025
+    - fixture-77
+- id: fixture-79
+  title: Synthetic research node 79
+  kind: class
+  links:
+    - isaac-lab
+    - fixture-78

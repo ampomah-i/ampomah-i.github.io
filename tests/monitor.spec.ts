@@ -1,0 +1,154 @@
+import { test, expect } from '@playwright/test';
+
+const routes = ['/', '/research/specola/'];
+for (const route of routes) {
+  for (const mode of ['no script', 'reduced motion']) test(`${route} monitor stays on the final frame with ${mode}`, async ({ browser }, info) => {
+    const context = await browser.newContext({
+      ...info.project.use, javaScriptEnabled: mode !== 'no script', reducedMotion: mode === 'reduced motion' ? 'reduce' : 'no-preference',
+    });
+    const page = await context.newPage();
+    await page.goto(`http://127.0.0.1:4321${route}`);
+    const card = page.locator('[data-monitor]');
+    await card.scrollIntoViewIfNeeded();
+    for (let i = 0; i < 2; i++) {
+      await expect(card).toHaveAttribute('data-state', 'static');
+      await expect(card).toHaveAttribute('data-episode', 'b');
+      await expect(card).toHaveAttribute('data-verdict', 'violated');
+      await expect(card).toHaveAttribute('data-rho-sign', 'neg');
+      await expect(card).toHaveAttribute('data-rho', '-0.042');
+      await expect(card.locator('.m-verdict')).toHaveText('violated');
+      await expect(card.locator('.m-rho')).toHaveText('ρ = −0.042');
+      await expect(card.locator('.m-formula')).toHaveText('G[0,4] (dist < 0.05)');
+      expect((await card.locator('.m-sig').getAttribute('points'))!.split(' ')).toHaveLength(241);
+      if (!i) await page.waitForTimeout(1000);
+    }
+    await context.close();
+  });
+
+  test(`${route} monitor alternates with consistent verdicts and pauses off screen`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'no-preference' });
+    await page.goto(route);
+    const card = page.locator('[data-monitor]');
+    await card.scrollIntoViewIfNeeded();
+    await expect(card).toHaveAttribute('data-state', 'running');
+    const samples = await card.evaluate(async element => {
+      const result: { verdict?: string; sign?: string; episode?: string; text: string | null }[] = [];
+      const end = performance.now() + 12000;
+      while (performance.now() < end) {
+        const el = element as HTMLElement;
+        result.push({ verdict: el.dataset.verdict, sign: el.dataset.rhoSign, episode: el.dataset.episode, text: el.querySelector('.m-verdict')!.textContent });
+        await new Promise(resolve => setTimeout(resolve, 50));
+      }
+      return result;
+    });
+    const satisfied = samples.findIndex(s => s.verdict === 'satisfied');
+    expect(satisfied).toBeGreaterThanOrEqual(0);
+    expect(samples.findIndex(s => s.verdict === 'violated')).toBeGreaterThan(satisfied);
+    for (const s of samples) {
+      expect(s.verdict === 'violated').toBe(s.sign === 'neg');
+      expect(s.text).toBe(s.verdict);
+      if (s.episode === 'a') expect(s.sign).toBe('pos');
+    }
+    // The short desktop project page cannot scroll this card out of a 900 px
+    // viewport. A shorter viewport exercises the real observer without
+    // changing the DOM or mocking intersection events.
+    if (route !== '/' && page.viewportSize()!.height > 500) {
+      await page.setViewportSize({ ...page.viewportSize()!, height: 400 });
+    }
+    await page.evaluate(() => window.scrollTo({ top: document.body.scrollHeight, behavior: 'instant' }));
+    await expect(card).not.toBeInViewport();
+    await page.waitForTimeout(100);
+    const before = await card.evaluate(el => el.outerHTML);
+    await page.waitForTimeout(1000);
+    expect(await card.evaluate(el => el.outerHTML)).toBe(before);
+    await card.scrollIntoViewIfNeeded();
+    await expect.poll(() => card.evaluate(el => el.outerHTML)).not.toBe(before);
+  });
+
+  test(`${route} monitor text fits the 390 px layout`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto(route);
+    await page.evaluate(() => document.fonts.ready);
+    const card = page.locator('[data-monitor]');
+    await expect(card).toHaveAttribute('role', 'img');
+    await expect(card).toHaveAttribute('aria-label', /synthetic/i);
+    expect(await card.locator('[aria-live]').count()).toBe(0);
+    expect(await card.evaluate(el => {
+      const box = el.getBoundingClientRect();
+      return [...el.querySelectorAll('.m-head, .m-foot, .m-formula, .m-verdict, .m-rho, .m-lab')].every(child => {
+        const r = child.getBoundingClientRect();
+        return r.left >= box.left && r.right <= box.right && child.scrollWidth <= child.clientWidth;
+      });
+    })).toBe(true);
+    const caption = await card.locator('.m-foot').innerText();
+    expect(caption).toContain('synthetic');
+    expect((await card.boundingBox())!.width).toBeCloseTo(350, 0);
+  });
+}
+
+test('four threads use compact rows, a text-only final row and teaching context', async ({ page }, info) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  await page.evaluate(() => document.fonts.ready);
+  const rows = page.locator('#research .thread');
+  expect(await rows.evaluateAll(els => els.map(el => el.getAttribute('data-node')))).toEqual(['specola', 'rtamt4ros2', 'soft-origami-robots', 'measurement-selection']);
+  await expect(rows.first().locator('.desc')).toHaveCount(0);
+  await expect(rows.first().locator('[data-monitor]')).toHaveCount(1);
+  await expect(rows.last().locator('.media, svg, img, video')).toHaveCount(0);
+  await expect(rows.last().locator('.status')).toHaveText('Manuscript in preparation');
+  await expect(rows.nth(2).locator('.result .meta')).toHaveCSS('display', 'inline');
+  if (info.project.name !== 'phone') {
+    expect(await rows.nth(1).evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ')[0])).toBe('208px');
+  }
+  if (info.project.name === 'desktop') {
+    const last = await rows.last().boundingBox();
+    expect(last!.y + last!.height).toBeLessThanOrEqual(900);
+  }
+  for (const row of [rows.nth(1), rows.nth(2)]) {
+    await expect(row.locator('.graph-tile svg')).toHaveAttribute('viewBox', '0 0 240 135');
+    expect(await row.locator('.graph-tile [data-neighbour]').count()).toBeLessThanOrEqual(4);
+    await expect(row.locator('.graph-tile a')).toHaveCount(0);
+  }
+  await expect(page.locator('#other .sub')).toHaveText('Class and teaching projects');
+  await expect(page.locator('.proj[data-node="drone-racing"] .meta')).toHaveText('Teaching · MIT BWSI · 2024 to present');
+  await page.goto('/teaching/');
+  await expect(page.getByRole('link', { name: 'Drone platform and course projects' })).toHaveAttribute('href', '/research/drone-racing/');
+  await expect(page.locator('main')).toContainText('Lead instructor, MIT Beaver Works Summer Institute');
+  await page.goto('/research/measurement-selection/');
+  await expect(page.locator('.media, [data-monitor], .graph-tile')).toHaveCount(0);
+  await expect(page.locator('.status')).toHaveText('Manuscript in preparation');
+  await expect(page.locator('aside .figcap')).toContainText('Fig. 1.');
+  await page.goto('/research/specola/');
+  await expect(page.locator('aside .figcap')).toContainText('Fig. 2.');
+  await expect(page.locator('.clip-cap')).toHaveText('Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.');
+});
+
+test('visibility threshold and changing reduced-motion preference stop and resume playback', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/');
+  const card = page.locator('[data-monitor]');
+  await card.scrollIntoViewIfNeeded();
+  await expect(card).toHaveAttribute('data-state', 'running');
+  await card.evaluate(el => {
+    const r = el.getBoundingClientRect();
+    scrollTo({ top: scrollY + r.top + r.height * 0.8, behavior: 'instant' });
+  });
+  await expect(card).toBeInViewport({ ratio: 0.15 });
+  await expect(card).not.toBeInViewport({ ratio: 0.25 });
+  await page.waitForTimeout(100);
+  const before = await card.evaluate(el => el.outerHTML);
+  await page.waitForTimeout(1000);
+  expect(await card.evaluate(el => el.outerHTML)).toBe(before);
+  await card.scrollIntoViewIfNeeded();
+  await expect.poll(() => card.evaluate(el => el.outerHTML)).not.toBe(before);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await expect(card).toHaveAttribute('data-state', 'static');
+  await expect(card).toHaveAttribute('data-rho', '-0.042');
+  const reduced = await card.evaluate(el => el.outerHTML);
+  await page.waitForTimeout(1000);
+  expect(await card.evaluate(el => el.outerHTML)).toBe(reduced);
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await expect(card).toHaveAttribute('data-state', 'running');
+  await expect(card).toHaveAttribute('data-episode', 'a');
+});

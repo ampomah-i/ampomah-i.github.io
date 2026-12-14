@@ -1,0 +1,29 @@
+.sphere { display: block; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.sphere.dragging { cursor: grabbing; }
+.s-ball { stroke: var(--limb); stroke-width: 1; }
+.s-dust { fill: var(--dust); pointer-events: none; }
+.s-link { stroke: var(--edge); stroke-width: .9; pointer-events: none; transition: stroke 180ms var(--ease); }
+.s-link.is-lit { stroke: var(--accent-edge); stroke-width: 1.3; }
+/* Depth opacity follows geometry. Only focus changes need a fade. */
+.sphere.focus-fade .s-node { transition: opacity 180ms var(--ease); }
+.sphere.focus-fade .s-link { transition: opacity 180ms var(--ease), stroke 180ms var(--ease); }
+.s-dot { fill: var(--node); transition: fill 180ms var(--ease); }
+.s-node.featured .s-dot { fill: var(--node-featured); }
+.s-ring { fill: none; stroke: #8a8a8a; stroke-width: 1; transition: stroke 180ms var(--ease); }
+.s-node.is-lit .s-dot { fill: var(--accent); }
+.s-node.is-lit .s-ring { stroke: var(--accent); }
+.sphere a { cursor: pointer; }
+.sphere a:focus { outline: none; }
+.sphere a:focus-visible .s-dot { stroke: white; stroke-width: 2; }
+.s-label { font: 400 13px var(--sans); fill: #e2e2e2; text-anchor: middle; paint-order: stroke; stroke: var(--ground); stroke-width: 4; stroke-linejoin: round; pointer-events: none; opacity: 0; transition: opacity 220ms var(--ease); }
+.s-label.featured { font-weight: 600; fill: white; }
+.s-label.show { opacity: 1; }
+.s-label.is-lit { fill: white; }
+/* Without script, let the intro and caption reserve their own space. */
+@media (min-width: 1024px) {
+  .pane:has(.sphere:not([data-mounted])) { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; padding-bottom: 0; }
+  .pane:has(.sphere:not([data-mounted])) .intro { grid-row: 1; }
+  .pane:has(.sphere:not([data-mounted])) .stage { grid-row: 2; position: relative; inset: auto; min-height: 0; margin-top: 20px; }
+  .pane:has(.sphere:not([data-mounted])) .figcap { grid-row: 3; position: static; margin: 16px 40px 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .sphere *, .scroll [data-node] { transition-duration: 0ms !important; } }

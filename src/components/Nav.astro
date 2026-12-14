@@ -1,0 +1,13 @@
+---
+interface Props { home?: boolean }
+const { home = false } = Astro.props;
+const path = Astro.url.pathname;
+const items = [['About', '/#about'], ['Research', '/research/'], ['Publications', '/publications/'], ['Teaching', '/teaching/'], ['CV', '/cv.pdf']];
+const current = (href: string) => href !== '/#about' && href !== '/cv.pdf' && path.startsWith(href);
+---
+<header class="bar">
+  {!home && <a class="home" href="/">Immanuel Ampomah Mensah</a>}
+  <nav class="nav" aria-label="Main">
+    {items.map(([label, href]) => <a href={href} class:list={{ cv: label === 'CV' }} aria-current={current(href) ? 'page' : undefined}>{label}</a>)}
+  </nav>
+</header>

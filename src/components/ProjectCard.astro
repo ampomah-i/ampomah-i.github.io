@@ -1,0 +1,14 @@
+---
+import type { Project } from '../lib/schemas';
+import type { GraphNode } from '../lib/graph';
+import { nodeId } from '../lib/site';
+interface Props { project: Project; graph: GraphNode[] }
+const { project, graph } = Astro.props;
+---
+<article class="proj" data-node={nodeId(graph, project.id)}>
+  {project.image && <img src={project.image.src} alt={project.image.alt} width="480" height="300" />}
+  <div><p class="meta">{project.context} · {project.yearText ?? project.year}</p>
+    <h3><a href={`/research/${project.id}/`}>{project.title}</a></h3>
+    <p>{project.summary}</p>
+  </div>
+</article>

@@ -1,0 +1,10 @@
+---
+// The migrated body uses paragraphs and Markdown links only. Render those
+// constructs as escaped Astro text; do not inject untrusted HTML.
+const { body } = Astro.props;
+const paragraphs = body.split(/\n\s*\n/);
+---
+<div class="prose">{paragraphs.map((paragraph: string) => <p>{paragraph.split(/(\[[^\]]+\]\([^)]+\))/g).map(part => {
+  const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+  return match ? <a href={match[2]}>{match[1]}</a> : part;
+})}</p>)}</div>

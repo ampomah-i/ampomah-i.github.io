@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+// Facts: ../cv/main.tex, Teaching Experience and Mentoring.
+// Syllabus: legacy/content/teaching/python/index.md frontmatter.
+const teaching = [
+  { dates: 'Aug 2024 to present', title: 'Lead instructor, MIT Beaver Works Summer Institute', body: 'Autonomous Air Vehicle Racing. Taught a five-week robotics curriculum to 33 high school students, covering ROS 2, perception, sensor fusion and autonomous UAV control. Students implemented SLAM and trajectory planning on drone systems.', syllabus: true },
+  { dates: 'Jan to Mar 2020', title: 'Robotics program lead, Lowell Boys and Girls Club', body: 'Led a LEGO Robotics program for middle and high school students. Mentored students preparing for FIRST LEGO League competitions.' },
+  { dates: 'Sep 2014 to May 2015', title: 'FIRST Robotics mentor, Northeastern University NUTrons', body: 'Guided a local FIRST Robotics Competition team in mechanical design, programming, robot construction and competition strategy.' },
+];
+const mentoring = [
+  { dates: 'Fall 2024', title: 'Julia Faubus, Northeastern University', body: 'Undergraduate project on an origami-based soft robotic gripper.' },
+  { dates: 'Summer 2024', title: 'Teaching assistants, Autonomous Air Vehicle Racing', body: 'Mentored Joshua Huang (NYU), Sakina Saidi (Bates College), Jake Pallogudis (Northeastern University), Sarah McMahon (Washington University in St. Louis) and Noreen Hossein (Northeastern University) at the Beaver Works Summer Institute.' },
+];
+// The owner has not supplied a courses list. Keep the section unrendered.
+const courses: { dates: string; title: string; body: string }[] = [];
+---
+<Base title="Teaching">
+  <div class="page">
+    <Nav />
+    <main id="main" class="teaching-page">
+      <div class="page-head"><h1>Teaching</h1><p class="lede">I teach robotics through building, programming and testing robots, and mentor students on their projects.</p></div>
+      <section><div class="head"><h2>Teaching</h2></div>
+        <ol class="teaching-rows">{teaching.map(t => <li class="pub"><span class="meta">{t.dates}</span><div><h3 class="t">{t.title}</h3><p>{t.body}</p>{t.syllabus && <p><a href="/research/drone-racing/">Drone platform and course projects</a> · <a href="https://bwsi-uav.github.io/website/Syllabus.html">Course syllabus</a></p>}</div></li>)}</ol>
+      </section>
+      <section><div class="head"><h2>Mentoring</h2></div>
+        <ol class="teaching-rows">{mentoring.map(t => <li class="pub"><span class="meta">{t.dates}</span><div><h3 class="t">{t.title}</h3><p>{t.body}</p></div></li>)}</ol>
+      </section>
+      {courses.length > 0 && <section><div class="head"><h2>Courses</h2></div><ol class="teaching-rows">{courses.map(t => <li class="pub"><span class="meta">{t.dates}</span><div><h3 class="t">{t.title}</h3><p>{t.body}</p></div></li>)}</ol></section>}
+    </main>
+    <Footer />
+  </div>
+</Base>

@@ -1,0 +1,2148 @@
+{
+ "1440x900": {
+  "clsLoad": [
+   {
+    "t": 131,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   }
+  ],
+  "marks": [
+   [
+    "rest",
+    "1.71"
+   ],
+   [
+    "sweep",
+    "9.85"
+   ],
+   [
+    "drag",
+    "71.97"
+   ],
+   [
+    "release",
+    "76.00"
+   ],
+   [
+    "pitch-sweep",
+    "81.34"
+   ],
+   [
+    "row-hover",
+    "97.39"
+   ],
+   [
+    "node-hover",
+    "113.83"
+   ],
+   [
+    "monitor",
+    "128.48"
+   ],
+   [
+    "scroll",
+    "152.44"
+   ],
+   [
+    "end",
+    "155.43"
+   ]
+  ],
+  "rest": {
+   "frames": 481,
+   "dt": {
+    "n": 480,
+    "min": 16.5,
+    "med": 16.7,
+    "p95": 16.8,
+    "max": 16.8
+   },
+   "rateRadPerS": {
+    "n": 480,
+    "min": 0.105,
+    "med": 0.105,
+    "p95": 0.105,
+    "max": 0.105
+   },
+   "meanRate": 0.105,
+   "pitch": [
+    -0.28,
+    -0.28
+   ],
+   "labels": {
+    "n": 481,
+    "min": 5,
+    "med": 5,
+    "p95": 7,
+    "max": 7
+   }
+  },
+  "sweep": {
+   "frames": 3718,
+   "yawSpanDeg": 373,
+   "labels": {
+    "n": 3718,
+    "min": 5,
+    "med": 6,
+    "p95": 7,
+    "max": 7
+   },
+   "framesWithOverlap": 18,
+   "framesBothShown": 0,
+   "overlapExamples": [
+    "Specola | MuJoCo | fading(1.00,1.00)",
+    "Specola | MuJoCo | fading(0.73,1.00)",
+    "Specola | MuJoCo | fading(0.48,1.00)",
+    "Specola | MuJoCo | fading(0.31,1.00)",
+    "Specola | MuJoCo | fading(0.20,1.00)",
+    "Specola | MuJoCo | fading(0.14,1.00)",
+    "Specola | MuJoCo | fading(0.09,1.00)",
+    "Specola | MuJoCo | fading(0.06,1.00)",
+    "Soft robotics | Proprioceptive sensing | fading(1.00,1.00)",
+    "Soft robotics | Proprioceptive sensing | fading(1.00,0.73)",
+    "Soft robotics | Proprioceptive sensing | fading(1.00,0.48)",
+    "Soft robotics | Proprioceptive sensing | fading(1.00,0.31)"
+   ],
+   "onText": [],
+   "cut": [],
+   "toggles": 71,
+   "flicker": [
+    "MuJoCo: hidden 400 ms then back at 3765",
+    "Proprioceptive sensing: hidden 868 ms then back at 19661",
+    "HRI 2027: shown only 267 ms at 32388",
+    "Human-robot interaction: hidden 300 ms then back at 35674",
+    "HRI 2027: hidden 1051 ms then back at 39110"
+   ],
+   "zeroLabelFrames": 0,
+   "featuredShownShare": {
+    "Specola": 0.33,
+    "rtamt4ros2": 0.37,
+    "Soft origami robots": 0.26,
+    "Measurement selection": 0.26
+   },
+   "dt": {
+    "n": 3717,
+    "min": 16.5,
+    "med": 16.7,
+    "p95": 16.8,
+    "max": 16.8
+   }
+  },
+  "drag": {
+   "pre": {
+    "yaw": 8.38336676698343,
+    "pitch": -0.28,
+    "focused": 0
+   },
+   "held": {
+    "yaw": 9.15766226698339,
+    "pitch": 1,
+    "cursor": "grabbing"
+   },
+   "firstMoveIndex": 31,
+   "bigFrameJumps": [
+    {
+     "t": 527,
+     "dyawDeg": 3.44,
+     "dpitch": 0.036
+    }
+   ],
+   "yawRateAfterRelease": 0.105,
+   "recoveryRatePerS": 1.5,
+   "pitchAfter": -0.2795733471709115,
+   "framesWithOverlap": 5,
+   "framesBothShown": 0,
+   "overlapExamples": [
+    "Specola | MuJoCo | fading(0.52,1.00)",
+    "Specola | MuJoCo | fading(0.30,1.00)",
+    "Specola | MuJoCo | fading(0.18,1.00)",
+    "Specola | MuJoCo | fading(0.11,1.00)",
+    "Specola | MuJoCo | fading(0.06,1.00)"
+   ],
+   "toggles": 33,
+   "flicker": [
+    "Specola: shown only 100 ms at 627",
+    "Measurement selection: hidden 350 ms then back at 2078",
+    "npj Robotics 2026: shown only 350 ms at 2078",
+    "Optimization: hidden 1485 ms then back at 3896",
+    "Soft robotics: hidden 1334 ms then back at 6198"
+   ],
+   "labels": {
+    "n": 540,
+    "min": 5,
+    "med": 5,
+    "p95": 7,
+    "max": 7
+   },
+   "onText": [],
+   "cut": []
+  },
+  "pitchSweep": [
+   {
+    "dyPx": -120,
+    "pitch": {
+     "n": 313,
+     "min": 0.4404,
+     "med": 0.4404,
+     "p95": 0.4404,
+     "max": 0.4404
+    },
+    "yawSpanDeg": 359,
+    "framesWithOverlap": 14,
+    "framesBothShown": 0,
+    "examples": [
+     "Runtime verification | rtamt4ros2 | fading(0.73,1.00)",
+     "Runtime verification | rtamt4ros2 | fading(0.48,1.00)",
+     "Runtime verification | rtamt4ros2 | fading(0.31,1.00)",
+     "Runtime verification | rtamt4ros2 | fading(0.20,1.00)",
+     "Runtime verification | rtamt4ros2 | fading(0.14,1.00)",
+     "Runtime verification | rtamt4ros2 | fading(0.09,1.00)",
+     "Runtime verification | rtamt4ros2 | fading(0.06,1.00)",
+     "Specola | Specola (arXiv 2026) | fading(0.73,1.00)"
+    ],
+    "labels": {
+     "n": 313,
+     "min": 5,
+     "med": 5,
+     "p95": 5,
+     "max": 6
+    },
+    "onText": [],
+    "cut": [],
+    "flicker": 29,
+    "toggles": 71
+   },
+   {
+    "dyPx": 120,
+    "pitch": {
+     "n": 313,
+     "min": -0.9839,
+     "med": -0.9839,
+     "p95": -0.9839,
+     "max": -0.9839
+    },
+    "yawSpanDeg": 359,
+    "framesWithOverlap": 18,
+    "framesBothShown": 0,
+    "examples": [
+     "Planning and control | Autonomous drone racing | fading(1.00,1.00)",
+     "Planning and control | Autonomous drone racing | fading(1.00,0.73)",
+     "Planning and control | Autonomous drone racing | fading(1.00,0.48)",
+     "Planning and control | Autonomous drone racing | fading(1.00,0.00)",
+     "Planning and control | Autonomous drone racing | fading(0.73,0.27)",
+     "Planning and control | Autonomous drone racing | fading(0.48,0.52)",
+     "Planning and control | Autonomous drone racing | fading(0.31,0.69)",
+     "Planning and control | Autonomous drone racing | fading(0.20,0.80)"
+    ],
+    "labels": {
+     "n": 313,
+     "min": 5,
+     "med": 6,
+     "p95": 8,
+     "max": 8
+    },
+    "onText": [],
+    "cut": [],
+    "flicker": 22,
+    "toggles": 50
+   }
+  ],
+  "rows": [
+   {
+    "id": "specola",
+    "turnDeg": -153.7,
+    "msTo90": 334,
+    "maxFrameStepDeg": 19.07,
+    "litNodes": 8,
+    "rowTintMs": 184,
+    "framesWithOverlap": 12,
+    "bothShown": 0,
+    "examples": [
+     "Soft origami robots | Isaac Lab | fading(1.00,0.00)",
+     "Soft robotics | Isaac Lab | fading(0.73,0.27)",
+     "Runtime verification | Robot learning evaluation | fading(0.80,0.42)",
+     "Runtime verification | MuJoCo | fading(0.80,0.11)",
+     "Runtime verification | Specola | fading(0.86,0.86)",
+     "Isaac Lab | Specola (arXiv 2026) | fading(0.86,0.53)"
+    ],
+    "toggles": 46,
+    "flicker": [
+     "Planning and control: shown only 334 ms at 346",
+     "Optimization: shown only 334 ms at 346",
+     "Soft robotics: shown only 334 ms at 346",
+     "Proprioceptive sensing: shown only 334 ms at 346",
+     "Soft origami robots: shown only 334 ms at 346",
+     "Autonomous drone racing: shown only 334 ms at 346",
+     "Specola (arXiv 2026): shown only 33 ms at 379",
+     "Python: shown only 50 ms at 396",
+     "MuJoCo: shown only 50 ms at 396",
+     "Specola (arXiv 2026): hidden 33 ms then back at 413",
+     "Robot learning evaluation: shown only 67 ms at 413",
+     "Python: hidden 33 ms then back at 429",
+     "Specola: shown only 100 ms at 446",
+     "Isaac Lab: shown only 100 ms at 446",
+     "MuJoCo: hidden 67 ms then back at 463",
+     "Specola: hidden 33 ms then back at 479",
+     "Isaac Lab: hidden 33 ms then back at 479",
+     "Runtime verification: shown only 134 ms at 479",
+     "Signal Temporal Logic: shown only 134 ms at 479",
+     "Python: shown only 50 ms at 479",
+     "Python: hidden 67 ms then back at 546",
+     "Robot learning evaluation: hidden 167 ms then back at 579",
+     "Signal Temporal Logic: hidden 133 ms then back at 613",
+     "Runtime verification: hidden 550 ms then back at 1030"
+    ],
+    "labelsDuring": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Specola",
+     "Python",
+     "MuJoCo",
+     "Isaac Lab",
+     "Specola (arXiv 2026)"
+    ],
+    "litRows": 0
+   },
+   {
+    "id": "rtamt4ros2",
+    "turnDeg": -65.3,
+    "msTo90": 334,
+    "maxFrameStepDeg": 8.15,
+    "litNodes": 5,
+    "rowTintMs": 184,
+    "framesWithOverlap": 4,
+    "bothShown": 0,
+    "examples": [
+     "Specola | Python | fading(1.00,0.00)",
+     "Specola | Python | fading(0.73,0.27)",
+     "Specola | Python | fading(0.48,0.52)",
+     "Specola | Python | fading(0.31,0.69)"
+    ],
+    "toggles": 18,
+    "flicker": [
+     "Robot learning evaluation: shown only 334 ms at 347",
+     "Formal methods: shown only 334 ms at 347",
+     "Optimization: shown only 334 ms at 347",
+     "Specola: shown only 334 ms at 347",
+     "Formal methods: hidden 1268 ms then back at 1615",
+     "Specola: hidden 1268 ms then back at 1615"
+    ],
+    "labelsDuring": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "rtamt4ros2",
+     "Python",
+     "ROS 2"
+    ],
+    "litRows": 0
+   },
+   {
+    "id": "soft-origami-robots",
+    "turnDeg": -127.1,
+    "msTo90": 334,
+    "maxFrameStepDeg": 15.86,
+    "litNodes": 7,
+    "rowTintMs": 184,
+    "framesWithOverlap": 15,
+    "bothShown": 0,
+    "examples": [
+     "Runtime verification | Proprioceptive sensing | fading(1.00,0.00)",
+     "Formal methods | Planning and control | fading(1.00,0.00)",
+     "rtamt4ros2 | Soft origami robots | fading(1.00,0.00)",
+     "Runtime verification | Proprioceptive sensing | fading(0.73,0.27)",
+     "Formal methods | Planning and control | fading(0.73,0.27)",
+     "rtamt4ros2 | npj Robotics 2026 | fading(0.73,0.27)"
+    ],
+    "toggles": 33,
+    "flicker": [
+     "Runtime verification: shown only 334 ms at 347",
+     "Signal Temporal Logic: shown only 334 ms at 347",
+     "Robot learning evaluation: shown only 334 ms at 347",
+     "Formal methods: shown only 334 ms at 347",
+     "Specola: shown only 334 ms at 347",
+     "rtamt4ros2: shown only 334 ms at 347",
+     "Frontiers in Robotics and AI 2024: shown only 17 ms at 364",
+     "Soft origami robots: shown only 33 ms at 380",
+     "npj Robotics 2026: shown only 83 ms at 431",
+     "Proprioceptive sensing: shown only 100 ms at 447",
+     "Frontiers in Robotics and AI 2024: hidden 117 ms then back at 481",
+     "Soft origami robots: hidden 117 ms then back at 497",
+     "Proprioceptive sensing: hidden 117 ms then back at 564",
+     "Frontiers in Robotics and AI 2024: shown only 83 ms at 564",
+     "npj Robotics 2026: hidden 150 ms then back at 581",
+     "Planning and control: hidden 684 ms then back at 2282"
+    ],
+    "labelsDuring": [
+     "Planning and control",
+     "Soft robotics",
+     "Proprioceptive sensing",
+     "Soft origami robots",
+     "npj Robotics 2026",
+     "ME 7374 Safe Control and Estimation"
+    ],
+    "litRows": 0
+   },
+   {
+    "id": "measurement-selection",
+    "turnDeg": -102.9,
+    "msTo90": 334,
+    "maxFrameStepDeg": 12.76,
+    "litNodes": 2,
+    "rowTintMs": 183,
+    "framesWithOverlap": 7,
+    "bothShown": 0,
+    "examples": [
+     "Autonomous drone racing | C++ | fading(0.91,0.00)",
+     "Autonomous drone racing | C++ | fading(0.64,0.00)",
+     "Autonomous drone racing | C++ | fading(0.40,0.27)",
+     "Autonomous drone racing | C++ | fading(0.25,0.52)",
+     "Autonomous drone racing | C++ | fading(0.16,0.69)",
+     "Autonomous drone racing | C++ | fading(0.10,0.80)"
+    ],
+    "toggles": 19,
+    "flicker": [
+     "Planning and control: shown only 334 ms at 344",
+     "Soft robotics: shown only 334 ms at 344",
+     "Proprioceptive sensing: shown only 334 ms at 344",
+     "Soft origami robots: shown only 334 ms at 344",
+     "Autonomous drone racing: shown only 334 ms at 344",
+     "Specola (arXiv 2026): shown only 450 ms at 2029",
+     "Autonomous drone racing: shown only 117 ms at 2146"
+    ],
+    "labelsDuring": [
+     "Optimization",
+     "Measurement selection"
+    ],
+    "litRows": 0
+   }
+  ],
+  "nodeHover": {
+   "id": "measurement-selection",
+   "cursor": "pointer",
+   "lit": 2,
+   "nodeFadeSeries": [
+    [
+     -17,
+     0.422
+    ],
+    [
+     0,
+     0.422
+    ],
+    [
+     17,
+     0.422
+    ],
+    [
+     33,
+     0.322
+    ],
+    [
+     50,
+     0.239
+    ],
+    [
+     67,
+     0.19
+    ],
+    [
+     83,
+     0.163
+    ],
+    [
+     100,
+     0.146
+    ],
+    [
+     117,
+     0.135
+    ],
+    [
+     133,
+     0.128
+    ],
+    [
+     150,
+     0.124
+    ],
+    [
+     167,
+     0.122
+    ],
+    [
+     184,
+     0.12
+    ],
+    [
+     200,
+     0.12
+    ],
+    [
+     217,
+     0.12
+    ],
+    [
+     234,
+     0.12
+    ]
+   ],
+   "nodeFadeMs": 133,
+   "labelFadeSeries": [
+    [
+     -17,
+     null
+    ],
+    [
+     0,
+     null
+    ],
+    [
+     17,
+     null
+    ],
+    [
+     33,
+     null
+    ],
+    [
+     50,
+     null
+    ],
+    [
+     67,
+     null
+    ],
+    [
+     83,
+     null
+    ],
+    [
+     100,
+     null
+    ],
+    [
+     117,
+     null
+    ],
+    [
+     133,
+     null
+    ],
+    [
+     150,
+     null
+    ],
+    [
+     167,
+     null
+    ],
+    [
+     184,
+     null
+    ],
+    [
+     200,
+     null
+    ],
+    [
+     217,
+     null
+    ],
+    [
+     234,
+     null
+    ],
+    [
+     250,
+     null
+    ],
+    [
+     267,
+     null
+    ]
+   ],
+   "rotatedWhileFocusedDeg": 0,
+   "fadeOutSeries": [
+    [
+     -17,
+     0.12
+    ],
+    [
+     0,
+     0.12
+    ],
+    [
+     17,
+     0.12
+    ],
+    [
+     33,
+     0.221
+    ],
+    [
+     50,
+     0.287
+    ],
+    [
+     67,
+     0.331
+    ],
+    [
+     83,
+     0.36
+    ],
+    [
+     100,
+     0.379
+    ],
+    [
+     117,
+     0.392
+    ],
+    [
+     133,
+     0.4
+    ],
+    [
+     150,
+     0.405
+    ],
+    [
+     167,
+     0.408
+    ],
+    [
+     184,
+     0.41
+    ],
+    [
+     200,
+     0.411
+    ],
+    [
+     217,
+     0.412
+    ],
+    [
+     234,
+     0.411
+    ]
+   ],
+   "litRows": [
+    3
+   ],
+   "overlapFrames": 0,
+   "overlapExamples": [],
+   "shownWhile": [
+    "Optimization",
+    "Measurement selection"
+   ]
+  },
+  "stationaryPointer": {
+   "stalledFrames": 719,
+   "of": 720,
+   "firstStallMs": 28,
+   "lastStallMs": 12005
+  },
+  "monitor": {
+   "transitions": [
+    [
+     109,
+     "b/running/satisfied/0.002",
+     ">",
+     "b/running/violated/-0.000",
+     "verdict text",
+     "violated",
+     "rgb(255, 138, 101)",
+     "opacity",
+     "1"
+    ],
+    [
+     1560,
+     "b/running/violated/-0.042",
+     ">",
+     "b/hold/violated/-0.042",
+     "verdict text",
+     "violated",
+     "rgb(255, 138, 101)",
+     "opacity",
+     "1"
+    ],
+    [
+     3361,
+     "b/hold/violated/-0.042",
+     ">",
+     "a/running/satisfied/0.023",
+     "verdict text",
+     "satisfied",
+     "rgb(168, 139, 250)",
+     "opacity",
+     "0"
+    ],
+    [
+     7365,
+     "a/running/satisfied/0.017",
+     ">",
+     "a/hold/satisfied/0.017",
+     "verdict text",
+     "satisfied",
+     "rgb(168, 139, 250)",
+     "opacity",
+     "1"
+    ],
+    [
+     8566,
+     "a/hold/satisfied/0.017",
+     ">",
+     "b/running/satisfied/0.023",
+     "verdict text",
+     "satisfied",
+     "rgb(168, 139, 250)",
+     "opacity",
+     "0"
+    ],
+    [
+     11101,
+     "b/running/satisfied/0.002",
+     ">",
+     "b/running/violated/-0.000",
+     "verdict text",
+     "violated",
+     "rgb(255, 138, 101)",
+     "opacity",
+     "1"
+    ]
+   ],
+   "fadeAtEpisodeB": [
+    [
+     -17,
+     "1"
+    ],
+    [
+     0,
+     "0"
+    ],
+    [
+     17,
+     "0"
+    ],
+    [
+     33,
+     "0"
+    ],
+    [
+     50,
+     "0.300096"
+    ],
+    [
+     67,
+     "0.561005"
+    ],
+    [
+     83,
+     "0.727624"
+    ],
+    [
+     100,
+     "0.826949"
+    ],
+    [
+     117,
+     "0.888812"
+    ],
+    [
+     133,
+     "0.929644"
+    ],
+    [
+     150,
+     "0.957047"
+    ],
+    [
+     167,
+     "0.975464"
+    ],
+    [
+     184,
+     "0.987544"
+    ],
+    [
+     200,
+     "0.994934"
+    ],
+    [
+     217,
+     "0.998844"
+    ],
+    [
+     234,
+     "1"
+    ],
+    [
+     250,
+     "1"
+    ],
+    [
+     267,
+     "1"
+    ],
+    [
+     284,
+     "1"
+    ]
+   ],
+   "dt": {
+    "n": 749,
+    "min": 16.6,
+    "med": 16.7,
+    "p95": 16.8,
+    "max": 16.8
+   }
+  },
+  "monitorBox": {
+   "x": 588.796875,
+   "y": 155.140625,
+   "width": 387.3125,
+   "height": 217.859375
+  },
+  "monitorText": [
+   "m-formula: \"G[0,4] (dist < 0.05)\" 12px block w144 sw144",
+   "m-verdict: \"violated\" 12px flex w71 sw71",
+   "m-lab sig: \"dist (m)\" 10.5px block w50 sw50",
+   "m-lab thr: \"0.05\" 10.5px block w25 sw25",
+   "m-lab rho: \"robustness ρ\" 10.5px block w76 sw76",
+   ": \"Fig. 1 · illustration, synthetic data\" 10.5px block w233 sw233",
+   "wide: \"illustration, \" 10.5px inline w88 sw0",
+   "wide: \" data\" 10.5px inline w32 sw0",
+   "m-rho: \"ρ = −0.042\" 10.5px block w63 sw63"
+  ],
+  "scroll": {
+   "paneTop": 0,
+   "scrollY": 1674,
+   "dt": {
+    "n": 149,
+    "min": 16.6,
+    "med": 16.7,
+    "p95": 16.8,
+    "max": 33.4
+   },
+   "spunDeg": -24.7,
+   "wheelOverSphere": 102
+  },
+  "cls": [
+   {
+    "t": 131,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 7893,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 11146,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 18885,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 22140,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 29894,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 33147,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 40886,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 44138,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 51895,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 55147,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 62888,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 66139,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 75994,
+    "v": 0.000004918846824663999,
+    "input": true,
+    "src": []
+   },
+   {
+    "t": 77132,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 86863,
+    "v": 0.000004918846824663999,
+    "input": true,
+    "src": []
+   },
+   {
+    "t": 88141,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 95897,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 99133,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 106889,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 110142,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 117897,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 121132,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 128893,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 132142,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 139882,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   },
+   {
+    "t": 143134,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}>{\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}"
+    ]
+   },
+   {
+    "t": 150890,
+    "v": 0.000004918846824663999,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":886.296875,\"y\":164.140625,\"width\":77.8125,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":886.296875}>{\"x\":893.5,\"y\":164.140625,\"width\":70.609375,\"height\":15.59375,\"top\":164.140625,\"right\":964.109375,\"bottom\":179.734375,\"left\":893.5}"
+    ]
+   }
+  ],
+  "clsTotal": 0.000127890017441264
+ },
+ "1024x768": {
+  "clsLoad": [
+   {
+    "t": 148,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   }
+  ],
+  "marks": [
+   [
+    "rest",
+    "1.84"
+   ],
+   [
+    "sweep",
+    "9.94"
+   ],
+   [
+    "drag",
+    "72.06"
+   ],
+   [
+    "release",
+    "75.96"
+   ],
+   [
+    "pitch-sweep",
+    "81.44"
+   ],
+   [
+    "row-hover",
+    "97.38"
+   ],
+   [
+    "node-hover",
+    "114.21"
+   ],
+   [
+    "monitor",
+    "128.87"
+   ],
+   [
+    "scroll",
+    "156.52"
+   ],
+   [
+    "end",
+    "159.50"
+   ]
+  ],
+  "rest": {
+   "frames": 480,
+   "dt": {
+    "n": 479,
+    "min": 16.6,
+    "med": 16.7,
+    "p95": 16.8,
+    "max": 16.8
+   },
+   "rateRadPerS": {
+    "n": 479,
+    "min": 0.105,
+    "med": 0.105,
+    "p95": 0.105,
+    "max": 0.105
+   },
+   "meanRate": 0.105,
+   "pitch": [
+    -0.28,
+    -0.28
+   ],
+   "labels": {
+    "n": 480,
+    "min": 5,
+    "med": 5,
+    "p95": 5,
+    "max": 6
+   }
+  },
+  "sweep": {
+   "frames": 3718,
+   "yawSpanDeg": 373,
+   "labels": {
+    "n": 3718,
+    "min": 3,
+    "med": 5,
+    "p95": 6,
+    "max": 6
+   },
+   "framesWithOverlap": 47,
+   "framesBothShown": 0,
+   "overlapExamples": [
+    "Specola | MuJoCo | fading(0.00,1.00)",
+    "Specola | MuJoCo | fading(0.27,0.73)",
+    "Specola | MuJoCo | fading(0.52,0.48)",
+    "Specola | MuJoCo | fading(0.26,0.74)",
+    "Specola | MuJoCo | fading(0.11,0.89)",
+    "Specola | MuJoCo | fading(0.05,0.95)",
+    "Proprioceptive sensing | Transducers 2025 | fading(0.00,1.00)",
+    "Proprioceptive sensing | Transducers 2025 | fading(0.28,0.72)",
+    "Proprioceptive sensing | Transducers 2025 | fading(0.52,0.48)",
+    "Proprioceptive sensing | Transducers 2025 | fading(0.69,0.31)",
+    "Proprioceptive sensing | Transducers 2025 | fading(0.80,0.20)",
+    "Proprioceptive sensing | Transducers 2025 | fading(0.86,0.14)"
+   ],
+   "onText": [],
+   "cut": [],
+   "toggles": 99,
+   "flicker": [
+    "Specola: shown only 317 ms at 330",
+    "Isaac Lab: shown only 284 ms at 613",
+    "MuJoCo: hidden 50 ms then back at 3415",
+    "Specola: shown only 50 ms at 3415",
+    "Autonomous drone racing: hidden 917 ms then back at 24299",
+    "npj Robotics 2026: hidden 17 ms then back at 24315",
+    "Proprioceptive sensing: hidden 701 ms then back at 25016",
+    "ROS 2: hidden 500 ms then back at 29169",
+    "ROS 2: hidden 1284 ms then back at 36892",
+    "Python: shown only 50 ms at 43347",
+    "Python: hidden 1101 ms then back at 54189",
+    "Isaac Lab: shown only 267 ms at 60444"
+   ],
+   "zeroLabelFrames": 0,
+   "featuredShownShare": {
+    "Specola": 0.27,
+    "rtamt4ros2": 0.27,
+    "Soft origami robots": 0.19,
+    "Measurement selection": 0.18
+   },
+   "dt": {
+    "n": 3717,
+    "min": 16.5,
+    "med": 16.7,
+    "p95": 16.8,
+    "max": 16.8
+   }
+  },
+  "drag": {
+   "pre": {
+    "yaw": 8.381025266983421,
+    "pitch": -0.28,
+    "focused": 0
+   },
+   "held": {
+    "yaw": 9.153567266983378,
+    "pitch": 1,
+    "cursor": "grabbing"
+   },
+   "firstMoveIndex": 30,
+   "bigFrameJumps": [
+    {
+     "t": 509,
+     "dyawDeg": 3.44,
+     "dpitch": 0.036
+    }
+   ],
+   "yawRateAfterRelease": 0.105,
+   "recoveryRatePerS": 1.5,
+   "pitchAfter": -0.2796419149113705,
+   "framesWithOverlap": 33,
+   "framesBothShown": 0,
+   "overlapExamples": [
+    "Proprioceptive sensing | IEEE SENSORS 2024 | fading(1.00,0.14)",
+    "Proprioceptive sensing | IEEE SENSORS 2024 | fading(1.00,0.09)",
+    "Proprioceptive sensing | IEEE SENSORS 2024 | fading(1.00,1.00)",
+    "Proprioceptive sensing | IEEE SENSORS 2024 | fading(0.73,1.00)",
+    "Proprioceptive sensing | IEEE SENSORS 2024 | fading(0.48,1.00)",
+    "Proprioceptive sensing | IEEE SENSORS 2024 | fading(0.31,1.00)",
+    "Proprioceptive sensing | IEEE SENSORS 2024 | fading(0.20,1.00)",
+    "Proprioceptive sensing | IEEE SENSORS 2024 | fading(0.14,1.00)",
+    "Proprioceptive sensing | IEEE SENSORS 2024 | fading(0.09,1.00)",
+    "Proprioceptive sensing | IEEE SENSORS 2024 | fading(0.06,1.00)"
+   ],
+   "toggles": 61,
+   "flicker": [
+    "IEEE SENSORS 2024: shown only 134 ms at 1043",
+    "IEEE SENSORS 2024: hidden 67 ms then back at 1109",
+    "C++: shown only 334 ms at 1243",
+    "IEEE SENSORS 2024: shown only 267 ms at 1376",
+    "IEEE SENSORS 2024: hidden 133 ms then back at 1509",
+    "MIT BWSI Air Vehicle Racing: shown only 100 ms at 1509",
+    "Measurement selection: hidden 1134 ms then back at 2544",
+    "RoboSoft 2025: shown only 200 ms at 2544",
+    "RoboSoft 2025: hidden 200 ms then back at 2744",
+    "Soft robotics: hidden 33 ms then back at 2777",
+    "RoboSoft 2025: shown only 33 ms at 2777",
+    "RoboSoft 2025: hidden 67 ms then back at 2844",
+    "Soft robotics: shown only 67 ms at 2844",
+    "IEEE SENSORS 2024: hidden 33 ms then back at 2911",
+    "Optimization: hidden 1451 ms then back at 3795",
+    "Proprioceptive sensing: hidden 1001 ms then back at 3911",
+    "IEEE SENSORS 2024: hidden 17 ms then back at 4012",
+    "Proprioceptive sensing: shown only 100 ms at 4012",
+    "Proprioceptive sensing: hidden 33 ms then back at 4045",
+    "MIT BWSI Air Vehicle Racing: shown only 50 ms at 4045",
+    "IEEE SENSORS 2024: shown only 317 ms at 4328",
+    "MIT BWSI Air Vehicle Racing: hidden 717 ms then back at 4762",
+    "Transducers 2025: hidden 417 ms then back at 4812",
+    "Soft robotics: shown only 417 ms at 4812"
+   ],
+   "labels": {
+    "n": 541,
+    "min": 4,
+    "med": 5,
+    "p95": 5,
+    "max": 5
+   },
+   "onText": [],
+   "cut": []
+  },
+  "pitchSweep": [
+   {
+    "dyPx": -120,
+    "pitch": {
+     "n": 313,
+     "min": 0.4403,
+     "med": 0.4403,
+     "p95": 0.4403,
+     "max": 0.4403
+    },
+    "yawSpanDeg": 359,
+    "framesWithOverlap": 14,
+    "framesBothShown": 0,
+    "examples": [
+     "npj Robotics 2026 | MIT BWSI Air Vehicle Racing | fading(0.80,0.20)",
+     "npj Robotics 2026 | MIT BWSI Air Vehicle Racing | fading(0.86,0.14)",
+     "npj Robotics 2026 | MIT BWSI Air Vehicle Racing | fading(0.91,0.09)",
+     "npj Robotics 2026 | MIT BWSI Air Vehicle Racing | fading(0.94,0.06)",
+     "Soft robotics | Frontiers in Robotics and AI 2024 | fading(1.00,0.69)",
+     "Soft robotics | Frontiers in Robotics and AI 2024 | fading(1.00,0.80)",
+     "Robot learning evaluation | rtamt4ros2 | fading(0.39,0.06)",
+     "Specola | Specola (arXiv 2026) | fading(0.73,1.00)"
+    ],
+    "labels": {
+     "n": 313,
+     "min": 3,
+     "med": 5,
+     "p95": 5,
+     "max": 5
+    },
+    "onText": [],
+    "cut": [],
+    "flicker": 30,
+    "toggles": 77
+   },
+   {
+    "dyPx": 120,
+    "pitch": {
+     "n": 313,
+     "min": -0.9839,
+     "med": -0.9839,
+     "p95": -0.9839,
+     "max": -0.9839
+    },
+    "yawSpanDeg": 359,
+    "framesWithOverlap": 60,
+    "framesBothShown": 0,
+    "examples": [
+     "Formal methods | Formal methods game | fading(0.94,0.31)",
+     "Formal methods | Formal methods game | fading(0.96,0.20)",
+     "Formal methods | Formal methods game | fading(0.69,0.48)",
+     "Formal methods | Formal methods game | fading(0.45,0.70)",
+     "Formal methods | Formal methods game | fading(0.28,0.82)",
+     "Formal methods | Formal methods game | fading(0.18,0.89)",
+     "Formal methods | Formal methods game | fading(0.12,0.94)",
+     "Formal methods | Formal methods game | fading(0.08,0.96)"
+    ],
+    "labels": {
+     "n": 313,
+     "min": 4,
+     "med": 5,
+     "p95": 6,
+     "max": 8
+    },
+    "onText": [],
+    "cut": [],
+    "flicker": 70,
+    "toggles": 109
+   }
+  ],
+  "rows": [
+   {
+    "id": "specola",
+    "turnDeg": -154,
+    "msTo90": 334,
+    "maxFrameStepDeg": 19.11,
+    "litNodes": 8,
+    "rowTintMs": 184,
+    "framesWithOverlap": 12,
+    "bothShown": 0,
+    "examples": [
+     "Soft origami robots | Isaac Lab | fading(1.00,0.00)",
+     "Soft robotics | Isaac Lab | fading(1.00,0.00)",
+     "Soft robotics | Isaac Lab | fading(0.73,0.27)",
+     "Soft robotics | Isaac Lab | fading(0.48,0.52)",
+     "Soft robotics | Isaac Lab | fading(0.31,0.69)",
+     "Specola | npj Robotics 2026 | fading(0.69,0.31)"
+    ],
+    "toggles": 37,
+    "flicker": [
+     "Soft robotics: shown only 334 ms at 346",
+     "Soft origami robots: shown only 334 ms at 346",
+     "Autonomous drone racing: shown only 334 ms at 346",
+     "npj Robotics 2026: shown only 334 ms at 346",
+     "ROS 2: shown only 334 ms at 346",
+     "Robot learning evaluation: shown only 33 ms at 379",
+     "Signal Temporal Logic: shown only 83 ms at 429",
+     "Specola: shown only 83 ms at 429",
+     "Runtime verification: shown only 100 ms at 446",
+     "Isaac Lab: shown only 117 ms at 463",
+     "Python: shown only 50 ms at 479",
+     "Specola: hidden 67 ms then back at 496",
+     "Isaac Lab: hidden 67 ms then back at 529",
+     "Python: hidden 100 ms then back at 579",
+     "Robot learning evaluation: hidden 284 ms then back at 663",
+     "Signal Temporal Logic: hidden 350 ms then back at 779",
+     "Python: hidden 117 ms then back at 2331"
+    ],
+    "labelsDuring": [
+     "Signal Temporal Logic",
+     "Robot learning evaluation",
+     "Specola",
+     "Python",
+     "MuJoCo",
+     "Isaac Lab"
+    ],
+    "litRows": 0
+   },
+   {
+    "id": "rtamt4ros2",
+    "turnDeg": -66.1,
+    "msTo90": 334,
+    "maxFrameStepDeg": 8.2,
+    "litNodes": 5,
+    "rowTintMs": 183,
+    "framesWithOverlap": 5,
+    "bothShown": 0,
+    "examples": [
+     "Specola | Python | fading(1.00,1.00)",
+     "Specola | Python | fading(0.73,1.00)",
+     "Specola | Python | fading(0.48,1.00)",
+     "Specola | Python | fading(0.31,1.00)",
+     "Specola | Python | fading(0.20,1.00)"
+    ],
+    "toggles": 18,
+    "flicker": [
+     "Robot learning evaluation: shown only 334 ms at 346",
+     "Formal methods: shown only 334 ms at 346",
+     "Optimization: shown only 334 ms at 346",
+     "Specola: shown only 334 ms at 346",
+     "Formal methods: hidden 1168 ms then back at 1514",
+     "Specola: hidden 1168 ms then back at 1514"
+    ],
+    "labelsDuring": [
+     "Runtime verification",
+     "Signal Temporal Logic",
+     "rtamt4ros2",
+     "Python",
+     "ROS 2"
+    ],
+    "litRows": 0
+   },
+   {
+    "id": "soft-origami-robots",
+    "turnDeg": -127.7,
+    "msTo90": 334,
+    "maxFrameStepDeg": 15.74,
+    "litNodes": 7,
+    "rowTintMs": 184,
+    "framesWithOverlap": 9,
+    "bothShown": 0,
+    "examples": [
+     "Runtime verification | Soft robotics | fading(1.00,0.00)",
+     "Formal methods | Planning and control | fading(1.00,0.00)",
+     "rtamt4ros2 | Soft origami robots | fading(1.00,0.00)",
+     "Runtime verification | Soft robotics | fading(0.73,0.27)",
+     "Formal methods | Planning and control | fading(0.73,0.27)",
+     "rtamt4ros2 | npj Robotics 2026 | fading(0.73,0.27)"
+    ],
+    "toggles": 31,
+    "flicker": [
+     "Runtime verification: shown only 334 ms at 347",
+     "Signal Temporal Logic: shown only 334 ms at 347",
+     "Formal methods: shown only 334 ms at 347",
+     "Specola: shown only 334 ms at 347",
+     "rtamt4ros2: shown only 334 ms at 347",
+     "Soft origami robots: shown only 17 ms at 364",
+     "npj Robotics 2026: shown only 50 ms at 397",
+     "Soft robotics: shown only 84 ms at 430",
+     "Proprioceptive sensing: shown only 84 ms at 430",
+     "Soft robotics: hidden 100 ms then back at 530",
+     "Soft origami robots: hidden 184 ms then back at 547",
+     "Proprioceptive sensing: hidden 217 ms then back at 647",
+     "npj Robotics 2026: hidden 284 ms then back at 680",
+     "npj Robotics 2026: hidden 267 ms then back at 2432",
+     "Autonomous drone racing: shown only 267 ms at 2432",
+     "Autonomous drone racing: hidden 184 ms then back at 2615",
+     "npj Robotics 2026: shown only 184 ms at 2615"
+    ],
+    "labelsDuring": [
+     "Planning and control",
+     "Soft robotics",
+     "Proprioceptive sensing",
+     "Soft origami robots",
+     "npj Robotics 2026",
+     "ME 7374 Safe Control and Estimation"
+    ],
+    "litRows": 0
+   },
+   {
+    "id": "measurement-selection",
+    "turnDeg": -103.2,
+    "msTo90": 334,
+    "maxFrameStepDeg": 12.8,
+    "litNodes": 2,
+    "rowTintMs": 184,
+    "framesWithOverlap": 1,
+    "bothShown": 0,
+    "examples": [
+     "Optimization | Autonomous drone racing | fading(0.00,1.00)"
+    ],
+    "toggles": 18,
+    "flicker": [
+     "Proprioceptive sensing: shown only 250 ms at 347",
+     "Soft origami robots: shown only 334 ms at 347",
+     "Autonomous drone racing: shown only 334 ms at 347",
+     "ROS 2: shown only 334 ms at 347",
+     "ME 7374 Safe Control and Estimation: shown only 334 ms at 347"
+    ],
+    "labelsDuring": [
+     "Optimization",
+     "Measurement selection"
+    ],
+    "litRows": 0
+   }
+  ],
+  "nodeHover": {
+   "id": "measurement-selection",
+   "cursor": "pointer",
+   "lit": 2,
+   "nodeFadeSeries": [
+    [
+     -17,
+     0.402
+    ],
+    [
+     0,
+     0.402
+    ],
+    [
+     17,
+     0.402
+    ],
+    [
+     33,
+     0.308
+    ],
+    [
+     50,
+     0.231
+    ],
+    [
+     67,
+     0.186
+    ],
+    [
+     83,
+     0.16
+    ],
+    [
+     100,
+     0.144
+    ],
+    [
+     117,
+     0.134
+    ],
+    [
+     133,
+     0.128
+    ],
+    [
+     150,
+     0.124
+    ],
+    [
+     167,
+     0.121
+    ],
+    [
+     184,
+     0.12
+    ],
+    [
+     200,
+     0.12
+    ],
+    [
+     217,
+     0.12
+    ],
+    [
+     234,
+     0.12
+    ]
+   ],
+   "nodeFadeMs": 133,
+   "labelFadeSeries": [
+    [
+     -17,
+     null
+    ],
+    [
+     0,
+     null
+    ],
+    [
+     17,
+     null
+    ],
+    [
+     33,
+     null
+    ],
+    [
+     50,
+     null
+    ],
+    [
+     67,
+     null
+    ],
+    [
+     83,
+     null
+    ],
+    [
+     100,
+     null
+    ],
+    [
+     117,
+     null
+    ],
+    [
+     133,
+     null
+    ],
+    [
+     150,
+     null
+    ],
+    [
+     167,
+     null
+    ],
+    [
+     184,
+     null
+    ],
+    [
+     200,
+     null
+    ],
+    [
+     217,
+     null
+    ],
+    [
+     234,
+     null
+    ],
+    [
+     250,
+     null
+    ],
+    [
+     267,
+     null
+    ]
+   ],
+   "rotatedWhileFocusedDeg": 0,
+   "fadeOutSeries": [
+    [
+     -17,
+     0.12
+    ],
+    [
+     0,
+     0.12
+    ],
+    [
+     17,
+     0.12
+    ],
+    [
+     33,
+     0.214
+    ],
+    [
+     50,
+     0.276
+    ],
+    [
+     67,
+     0.317
+    ],
+    [
+     83,
+     0.344
+    ],
+    [
+     100,
+     0.362
+    ],
+    [
+     117,
+     0.374
+    ],
+    [
+     133,
+     0.381
+    ],
+    [
+     150,
+     0.386
+    ],
+    [
+     167,
+     0.389
+    ],
+    [
+     184,
+     0.391
+    ],
+    [
+     200,
+     0.392
+    ],
+    [
+     217,
+     0.392
+    ],
+    [
+     234,
+     0.392
+    ]
+   ],
+   "litRows": [
+    3
+   ],
+   "overlapFrames": 0,
+   "overlapExamples": [],
+   "shownWhile": [
+    "Optimization",
+    "Measurement selection"
+   ]
+  },
+  "stationaryPointer": {
+   "stalledFrames": 239,
+   "of": 720,
+   "firstStallMs": 8037,
+   "lastStallMs": 12006
+  },
+  "monitor": {
+   "transitions": [
+    [
+     71,
+     "a/running/satisfied/0.017",
+     ">",
+     "a/hold/satisfied/0.017",
+     "verdict text",
+     "satisfied",
+     "rgb(168, 139, 250)",
+     "opacity",
+     "1"
+    ],
+    [
+     1255,
+     "a/hold/satisfied/0.017",
+     ">",
+     "b/running/satisfied/0.023",
+     "verdict text",
+     "satisfied",
+     "rgb(168, 139, 250)",
+     "opacity",
+     "0"
+    ],
+    [
+     3807,
+     "b/running/satisfied/0.002",
+     ">",
+     "b/running/violated/-0.000",
+     "verdict text",
+     "violated",
+     "rgb(255, 138, 101)",
+     "opacity",
+     "1"
+    ],
+    [
+     5259,
+     "b/running/violated/-0.042",
+     ">",
+     "b/hold/violated/-0.042",
+     "verdict text",
+     "violated",
+     "rgb(255, 138, 101)",
+     "opacity",
+     "1"
+    ],
+    [
+     7060,
+     "b/hold/violated/-0.042",
+     ">",
+     "a/running/satisfied/0.023",
+     "verdict text",
+     "satisfied",
+     "rgb(168, 139, 250)",
+     "opacity",
+     "0"
+    ],
+    [
+     11063,
+     "a/running/satisfied/0.017",
+     ">",
+     "a/hold/satisfied/0.017",
+     "verdict text",
+     "satisfied",
+     "rgb(168, 139, 250)",
+     "opacity",
+     "1"
+    ],
+    [
+     12264,
+     "a/hold/satisfied/0.017",
+     ">",
+     "b/running/satisfied/0.023",
+     "verdict text",
+     "satisfied",
+     "rgb(168, 139, 250)",
+     "opacity",
+     "0"
+    ]
+   ],
+   "fadeAtEpisodeB": [
+    [
+     -17,
+     "1"
+    ],
+    [
+     0,
+     "0"
+    ],
+    [
+     17,
+     "0"
+    ],
+    [
+     33,
+     "0"
+    ],
+    [
+     50,
+     "0.300595"
+    ],
+    [
+     67,
+     "0.561363"
+    ],
+    [
+     84,
+     "0.727836"
+    ],
+    [
+     100,
+     "0.827078"
+    ],
+    [
+     117,
+     "0.888896"
+    ],
+    [
+     134,
+     "0.9297"
+    ],
+    [
+     150,
+     "0.957084"
+    ],
+    [
+     167,
+     "0.975489"
+    ],
+    [
+     184,
+     "0.98756"
+    ],
+    [
+     200,
+     "0.994976"
+    ],
+    [
+     217,
+     "0.998848"
+    ],
+    [
+     234,
+     "1"
+    ],
+    [
+     250,
+     "1"
+    ],
+    [
+     267,
+     "1"
+    ],
+    [
+     284,
+     "1"
+    ]
+   ],
+   "dt": {
+    "n": 750,
+    "min": 16.5,
+    "med": 16.7,
+    "p95": 16.8,
+    "max": 16.8
+   }
+  },
+  "monitorBox": {
+   "x": 432,
+   "y": 184.765625,
+   "width": 235.109375,
+   "height": 150
+  },
+  "monitorText": [
+   "m-formula: \"G[0,4] (dist < 0.05)\" 11px block w132 sw132",
+   "m-verdict: \"violated\" 11px flex w66 sw66",
+   "m-lab sig: \"dist (m)\" 10.5px none w0 sw0",
+   "m-lab thr: \"0.05\" 10.5px none w0 sw0",
+   "m-lab rho: \"robustness ρ\" 10.5px none w0 sw0",
+   ": \"Fig. 1 · illustration, synthetic data\" 10.5px block w113 sw113",
+   "wide: \"illustration, \" 10.5px none w0 sw0",
+   "wide: \" data\" 10.5px none w0 sw0",
+   "m-rho: \"ρ = −0.042\" 10.5px block w63 sw63"
+  ],
+  "scroll": {
+   "paneTop": 0,
+   "scrollY": 1800,
+   "dt": {
+    "n": 149,
+    "min": 16.6,
+    "med": 16.7,
+    "p95": 16.8,
+    "max": 33.4
+   },
+   "spunDeg": -124.5,
+   "wheelOverSphere": 128
+  },
+  "cls": [
+   {
+    "t": 148,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 7957,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 11210,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 18967,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 22203,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 29958,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 33211,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 40967,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 44203,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 51959,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 55212,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 62951,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 66204,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 75927,
+    "v": 0.000008500597570330848,
+    "input": true,
+    "src": []
+   },
+   {
+    "t": 77213,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 86862,
+    "v": 0.000008500597570330848,
+    "input": true,
+    "src": []
+   },
+   {
+    "t": 88205,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 95961,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 99214,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 106954,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":153.765625,\"width\":72.40625,\"height\":14.296875,\"top\":153.765625,\"right\":657.109375,\"bottom\":168.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":153.765625,\"width\":65.8125,\"height\":14.296875,\"top\":153.765625,\"right\":657.109375,\"bottom\":168.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 114209,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 121965,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 125217,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 132957,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 136210,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 143966,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   },
+   {
+    "t": 147219,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}>{\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}"
+    ]
+   },
+   {
+    "t": 154958,
+    "v": 0.000008500597570330848,
+    "input": false,
+    "src": [
+     "SPAN.m-verdict {\"x\":584.703125,\"y\":191.765625,\"width\":72.40625,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":584.703125}>{\"x\":591.296875,\"y\":191.765625,\"width\":65.8125,\"height\":14.296875,\"top\":191.765625,\"right\":657.109375,\"bottom\":206.0625,\"left\":591.296875}"
+    ]
+   }
+  ],
+  "clsTotal": 0.00022101553682860216
+ }
+}

@@ -1,0 +1,10 @@
+/* Local-graph tile: the media slot of a thread with no video and no image (spec 7.1, addendum 1 section 3). */
+.tile { display: grid; place-items: center; aspect-ratio: 16 / 9; background: var(--ground); border-radius: var(--radius); overflow: hidden; }
+.tile svg { width: 100%; max-width: 300px; height: auto; display: block; }
+.tile text { font: 400 12px var(--sans); fill: #e2e2e2; }
+.tile .more { fill: var(--hero-ink-3); }
+.thread.compact { grid-template-columns: 208px minmax(0, 1fr); }
+.thread.compact .result .meta { display: inline; margin-right: 8px; }
+.thread.text-only { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 767px) { .thread.compact, .thread.text-only { grid-template-columns: 1fr; } }
+.status { font: var(--t-meta); letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); }

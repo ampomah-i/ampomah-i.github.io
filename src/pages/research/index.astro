@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import ResearchRow from '../../components/ResearchRow.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import { siteData, statement } from '../../lib/site';
+const { projects, graph } = await siteData();
+---
+<Base title="Research">
+  <div class="page">
+    <Nav />
+    <main id="main">
+      <div class="page-head"><h1>Research</h1><p class="lede">{statement}</p></div>
+      <section class="research-list">
+        <div class="head"><h2>Research</h2></div>
+        <div class="threads">{projects.filter(p => p.tier === 'research').map(p => <ResearchRow project={p} graph={graph} />)}</div>
+      </section>
+      <section class="other-list">
+        <div class="head"><h2>Other projects</h2></div>
+        <div class="project-grid">{projects.filter(p => p.tier === 'other').map(p => <ProjectCard project={p} graph={graph} />)}</div>
+      </section>
+    </main>
+    <Footer />
+  </div>
+</Base>

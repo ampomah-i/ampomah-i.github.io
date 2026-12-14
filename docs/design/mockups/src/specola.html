@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Specola (mockup: project page with the monitor figure)</title>
+<style>
+@@inc:base.css@@
+@@inc:p-inner.css@@
+@@inc:monitor.css@@
+</style>
+<div class="page">
+  <header class="bar"><a class="home" href="home.html">Immanuel Ampomah Mensah</a>
+@@inc:p-nav.html@@
+  </header>
+  <div class="page-head">
+    <p class="meta"><a href="home-4.html#research">Research</a> / Runtime verification · 2026</p>
+    <h1>Specola: specification-driven robot evaluation</h1>
+    <p class="lede">Success rate hides by what margin a robot succeeded. Specola monitors Signal Temporal Logic specifications inside the simulator while a policy runs.</p>
+  </div>
+  <div class="cols">
+    <main>
+      <div>
+@@inc:p-monitor.html@@
+        <p class="clip-cap">Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.</p>
+      </div>
+      <div class="prose">
+        <p>Specola is a tool for evaluating robot behaviors in simulation with respect to Signal Temporal Logic specifications. It provides an interface for writing specifications over simulator signals, and creates and manages the relevant monitors while a policy executes, through a Python API and a command-line interface. An adapter interface connects new simulators, with adapters for nine simulation environments and benchmarks, including LIBERO, RoboCasa, Isaac Lab and RoboDojo.</p>
+      </div>
+    </main>
+    <aside>
+      <div class="block"><p class="meta">Links</p>
+        <div class="links"><a href="https://arxiv.org/abs/2610.35730">Paper (arXiv) ↗</a><a href="https://github.com/specola-eval/specola">Code ↗</a></div></div>
+      <figure class="local on-dark">
+        <svg viewBox="0 0 308 226" role="img" aria-label="Pages linked to Specola">
+          <g fill="none" stroke="#5c5c5c" stroke-width=".9">
+            <path d="M16 113 C40 113 40 23 62 23"/><path d="M16 113 C40 113 40 53 62 53"/><path d="M16 113 C40 113 40 83 62 83"/>
+            <path d="M16 113 C40 113 40 113 62 113"/><path d="M16 113 C40 113 40 143 62 143"/><path d="M16 113 C40 113 40 173 62 173"/><path d="M16 113 C40 113 40 203 62 203"/>
+          </g>
+          <circle cx="16" cy="113" r="6.5" fill="#a88bfa"/>
+          <circle cx="62" cy="23" r="6.7" fill="#b3b3b3"/><text x="76" y="27.5">Runtime verification</text>
+          <circle cx="62" cy="53" r="5.9" fill="#b3b3b3"/><text x="76" y="57.5">Signal Temporal Logic</text>
+          <circle cx="62" cy="83" r="3.7" fill="#b3b3b3"/><text x="76" y="87.5">Robot learning evaluation</text>
+          <circle cx="62" cy="113" r="3" fill="#b3b3b3"/><text x="76" y="117.5">Specola (arXiv 2026)</text>
+          <circle cx="62" cy="143" r="3.7" fill="#b3b3b3"/><text x="76" y="147.5">Python</text>
+          <circle cx="62" cy="173" r="3" fill="#b3b3b3"/><text x="76" y="177.5">MuJoCo</text>
+          <circle cx="62" cy="203" r="3" fill="#b3b3b3"/><text x="76" y="207.5">Isaac Lab</text>
+        </svg>
+        <figcaption class="figcap"><b>Fig. 2.</b> What this page links to. Dot size is the number of links.</figcaption>
+      </figure>
+    </aside>
+  </div>
+  <footer><span>© 2026 Immanuel Ampomah Mensah</span><a href="home.html#research">All research</a></footer>
+</div>
+<script>
+@@inc:monitor.js@@
+</script>
+</html>

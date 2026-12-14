@@ -1,0 +1,86 @@
+name: Sync publications
+
+env:
+  ASTRO_TELEMETRY_DISABLED: '1'
+
+on:
+  schedule:
+    - cron: '17 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: publication-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Scheduled events use the default branch after cutover.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Prepare the publication branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -C publication-sync origin/main
+      - run: npm ci
+      - name: Test and sync
+        shell: bash
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          set -euo pipefail
+          node --test scripts/
+          node scripts/sync-publications.mjs | tee "$RUNNER_TEMP/publication-sync-report.txt"
+      - name: Propose publication changes
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = publication-sync
+          if ! git diff --quiet -- src/data/publications.yaml; then
+            git add -- src/data/publications.yaml
+            git commit -m "Update publications from OpenAlex" -m "Propose indexed works for author review while preserving manual publication records."
+          fi
+          if git diff --quiet origin/main HEAD -- src/data/publications.yaml; then
+            exit 0
+          fi
+          git show origin/main:src/data/publications.yaml > "$RUNNER_TEMP/publications-base.yaml"
+          node --input-type=module <<'NODE'
+          import { readFileSync, writeFileSync } from 'node:fs';
+          import { join } from 'node:path';
+          import { parse } from 'yaml';
+          const base = parse(readFileSync(join(process.env.RUNNER_TEMP, 'publications-base.yaml'), 'utf8'));
+          const current = parse(readFileSync('src/data/publications.yaml', 'utf8'));
+          const ids = new Set(base.map((entry) => entry.id));
+          const added = current.filter((entry) => !ids.has(entry.id));
+          const report = readFileSync(join(process.env.RUNNER_TEMP, 'publication-sync-report.txt'), 'utf8');
+          writeFileSync(join(process.env.RUNNER_TEMP, 'publication-sync-pr.md'),
+            'Review these OpenAlex additions before accepting publication changes. Manual entries remain unchanged.\n\n' +
+            added.map((entry) => `- ${entry.title} (${entry.year})${entry.doi ? `, DOI: ${entry.doi}` : ''}`).join('\n') +
+            '\n\nSync report:\n\n' + report.split('\n').map((line) => `    ${line}`).join('\n') + '\n');
+          NODE
+          git push --force-with-lease origin HEAD:refs/heads/publication-sync
+          pr=$(gh pr list --state open --base main --head publication-sync --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --body-file "$RUNNER_TEMP/publication-sync-pr.md"
+          else
+            gh pr create --base main --head publication-sync \
+              --title "Publication update from OpenAlex" \
+              --body-file "$RUNNER_TEMP/publication-sync-pr.md"
+          fi

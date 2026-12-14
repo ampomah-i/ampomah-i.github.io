@@ -1,0 +1,149 @@
+{
+ "before": {
+  "text": "",
+  "ranges": 0,
+  "collapsed": true,
+  "us": "none",
+  "usLabel": "none"
+ },
+ "during": {
+  "text": "",
+  "ranges": 0,
+  "collapsed": true,
+  "us": "none",
+  "usLabel": "none"
+ },
+ "after": {
+  "text": "",
+  "ranges": 0,
+  "collapsed": true,
+  "us": "none",
+  "usLabel": "none"
+ },
+ "duringUp": {
+  "text": "",
+  "ranges": 0,
+  "collapsed": true,
+  "us": "none",
+  "usLabel": "none"
+ },
+ "afterUp": {
+  "text": "",
+  "ranges": 0,
+  "collapsed": true,
+  "us": "none",
+  "usLabel": "none"
+ },
+ "touch": [
+  {
+   "vp": 768,
+   "fy": 0.5,
+   "pitch": -0.28,
+   "selCollapsed": true,
+   "url": "http://127.0.0.1:4333/",
+   "dyawDeg": -51.8,
+   "el": "circle.s-ball"
+  },
+  {
+   "vp": 768,
+   "fy": 0.2,
+   "pitch": -0.28,
+   "selCollapsed": true,
+   "url": "http://127.0.0.1:4333/",
+   "dyawDeg": -51.9,
+   "el": "circle.s-hit"
+  },
+  {
+   "vp": 1024,
+   "fy": 0.5,
+   "pitch": -0.28,
+   "selCollapsed": true,
+   "url": "http://127.0.0.1:4333/",
+   "dyawDeg": -51.9,
+   "el": "circle.s-ball"
+  },
+  {
+   "vp": 1024,
+   "fy": 0.2,
+   "pitch": -0.28,
+   "selCollapsed": true,
+   "url": "http://127.0.0.1:4333/",
+   "dyawDeg": -51.9,
+   "el": "circle.s-hit"
+  }
+ ],
+ "touchEvents": {
+  "counts": {
+   "pointerdown:touch": 2,
+   "touchstart": 2,
+   "gotpointercapture:touch": 4,
+   "pointermove:touch": 40,
+   "lostpointercapture:touch": 4,
+   "touchmove": 38,
+   "pointerup:touch": 2,
+   "touchend": 2
+  },
+  "first": [
+   "pointerdown:touch 240 tgt=s-ball",
+   "touchstart 240 tgt=s-ball",
+   "gotpointercapture:touch 232 tgt=s-ball",
+   "pointermove:touch 232 tgt=s-ball",
+   "lostpointercapture:touch 224 tgt=s-ball",
+   "gotpointercapture:touch 224 tgt=sphere dragging",
+   "pointermove:touch 224 tgt=sphere dragging",
+   "touchmove 224 tgt=s-ball"
+  ]
+ },
+ "card3": {
+  "html": "<article class=\"proj\"><img src=\"/images/projects/ik.jpg\" alt=\"Plot of candidate arm shapes reaching around obstacles\" width=\"480\" height=\"300\"><div><p class=\"meta\">Class project · 2024</p><h3><a href=\"/research/inverse-kinematics-origami-trunk/\">Path planning for a continuum origami robot</a></h3><p>Safe motion planning with constant-curvature modeling and inverse kinematics.</p></div></article>",
+  "kids": [
+   "IMG 1500..1664",
+   "DIV 1676..1820"
+  ],
+  "imgCS": "163.75px",
+  "rows": "163.75px 144.172px",
+  "rows0": "163.75px 144.172px",
+  "h": [
+   357,
+   357,
+   357,
+   357
+  ]
+ },
+ "w360": {
+  "/": {
+   "sw": 360,
+   "iw": 360,
+   "mon": [
+    320,
+    320
+   ]
+  },
+  "/publications/": {
+   "sw": 360,
+   "iw": 360,
+   "mon": null
+  },
+  "/research/specola/": {
+   "sw": 360,
+   "iw": 360,
+   "mon": [
+    320,
+    320
+   ]
+  },
+  "/teaching/": {
+   "sw": 360,
+   "iw": 360,
+   "mon": null
+  },
+  "/research/": {
+   "sw": 360,
+   "iw": 360,
+   "mon": [
+    320,
+    320
+   ]
+  }
+ }
+}

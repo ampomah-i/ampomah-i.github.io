@@ -1,0 +1,123 @@
+{
+ "before": {
+  "text": "",
+  "ranges": 0,
+  "collapsed": true,
+  "us": "auto",
+  "usLabel": "auto"
+ },
+ "during": {
+  "text": "Runtime verification | Signal Temporal Logic | Robo",
+  "ranges": 1,
+  "collapsed": false,
+  "us": "auto",
+  "usLabel": "auto"
+ },
+ "after": {
+  "text": "Runtime verification | Signal Temporal Logic | Robo",
+  "ranges": 1,
+  "collapsed": false,
+  "us": "auto",
+  "usLabel": "auto"
+ },
+ "duringUp": {
+  "text": "Runtime verification | Signal Temporal Logic | Robot learning evaluation | Failure detection | Human-robot interaction | Formal methods | Planning and control | Optimization | ",
+  "ranges": 1,
+  "collapsed": false,
+  "us": "auto",
+  "usLabel": "auto"
+ },
+ "afterUp": {
+  "text": "Runtime verification | Signal Temporal Logic | Robot learning evaluation | Failure detection | Human-robot interaction | Formal methods | Planning and control | Optimization | ",
+  "ranges": 1,
+  "collapsed": false,
+  "us": "auto",
+  "usLabel": "auto"
+ },
+ "touch": [
+  {
+   "fy": 0.5,
+   "dyawDeg": 3.3,
+   "el": "circle.s-ball"
+  },
+  {
+   "fy": 0.2,
+   "dyawDeg": 3.4,
+   "el": "circle.s-hit"
+  }
+ ],
+ "touchEvents": {
+  "counts": {
+   "pointerdown:touch": 2,
+   "touchstart": 2,
+   "gotpointercapture:touch": 4,
+   "pointermove:touch": 40,
+   "lostpointercapture:touch": 4,
+   "touchmove": 38,
+   "pointerup:touch": 2,
+   "touchend": 2
+  },
+  "first": [
+   "pointerdown:touch 612 tgt=s-ball",
+   "touchstart 612 tgt=s-ball",
+   "gotpointercapture:touch 604 tgt=s-ball",
+   "pointermove:touch 604 tgt=s-ball",
+   "lostpointercapture:touch 596 tgt=s-ball",
+   "gotpointercapture:touch 596 tgt=sphere",
+   "pointermove:touch 596 tgt=sphere",
+   "touchmove 596 tgt=s-ball"
+  ]
+ },
+ "card3": {
+  "html": "<article class=\"proj\"><img src=\"/images/projects/ik.jpg\" alt=\"Plot of candidate arm shapes reaching around obstacles\" width=\"480\" height=\"300\"><div><p class=\"meta\">Class project · 2024</p><h3><a href=\"/research/inverse-kinematics-origami-trunk/\">Path planning for a continuum origami robot</a></h3><p>Safe motion planning with constant-curvature modeling and inverse kinematics.</p></div></article>",
+  "kids": [
+   "IMG 1755..1975",
+   "DIV 1997..2100"
+  ],
+  "imgCS": "220px",
+  "rows": "230.5px 113.422px",
+  "rows0": "220.375px 123.547px",
+  "h": [
+   376,
+   376,
+   376,
+   355
+  ]
+ },
+ "w360": {
+  "/": {
+   "sw": 376,
+   "iw": 376,
+   "mon": [
+    320,
+    328
+   ]
+  },
+  "/publications/": {
+   "sw": 376,
+   "iw": 376,
+   "mon": null
+  },
+  "/research/specola/": {
+   "sw": 376,
+   "iw": 376,
+   "mon": [
+    320,
+    328
+   ]
+  },
+  "/teaching/": {
+   "sw": 376,
+   "iw": 376,
+   "mon": null
+  },
+  "/research/": {
+   "sw": 376,
+   "iw": 376,
+   "mon": [
+    320,
+    328
+   ]
+  }
+ }
+}

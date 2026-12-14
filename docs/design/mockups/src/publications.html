@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications (mockup)</title>
+<style>
+@@inc:base.css@@
+@@inc:p-inner.css@@
+@media (min-width: 1024px) { .cols { grid-template-columns: minmax(0, 820px) 280px; justify-content: space-between; } }
+.pubs .pub:last-child { border-bottom: 1px solid var(--rule); }
+.note { font: var(--t-small); color: var(--ink-2); display: grid; gap: var(--s2); border-top: 1px solid var(--rule-strong); padding-top: 12px; }
+</style>
+<div class="page">
+  <header class="bar"><a class="home" href="home.html">Immanuel Ampomah Mensah</a>
+    <nav class="nav" aria-label="Main"><a href="home.html#about">About</a><a href="home.html#research">Research</a><a href="publications.html" aria-current="page">Publications</a><a href="#">Teaching</a><a class="cv" href="#">CV</a></nav>
+  </header>
+  <div class="page-head">
+    <h1>Publications</h1>
+    <p class="lede">Eight publications, newest first.</p>
+  </div>
+  <div class="cols">
+    <main>
+      <ol class="pubs">
+@@inc:p-pub-hri.html@@
+@@inc:p-pub-thri.html@@
+@@inc:p-pub-npj.html@@
+<li class="pub" id="robosoft-2025"><span class="meta yr">2025</span><div>
+  <p class="t">Wireless Capacitive Measurement Board for Wearable or Proprioceptive Applications</p>
+  <p class="au"><b>I. Ampomah Mensah</b>, D. Leblebicioglu, K. L. Dorsey</p>
+  <p class="v"><i>IEEE 8th International Conference on Soft Robotics (RoboSoft 2025)</i></p>@@REL:Proprioceptive sensing@@</div></li>
+<li class="pub" id="transducers-2025"><span class="meta yr">2025</span><div>
+  <p class="t">Capacitive Sensor Design for Soft Robots and Smart Garments</p>
+  <p class="au">D. Leblebicioglu, <b>I. Ampomah Mensah</b>, J. Allen, A. Vadivel, N. Hanson, K. L. Dorsey</p>
+  <p class="v"><i>23rd International Conference on Solid-State Sensors, Actuators and Microsystems (Transducers 2025)</i></p>@@REL:Proprioceptive sensing@@</div></li>
+@@inc:p-pub-frontiers.html@@
+<li class="pub" id="sensors-2024"><span class="meta yr">2024</span><div>
+  <p class="t">Soft Capacitive Sensor and Wearable Sleeve Towards Measuring Fluid Retention</p>
+  <p class="au">D. Leblebicioglu, H. Gao, <b>I. Ampomah Mensah</b>, M. S. Khan, K. L. Dorsey</p>
+  <p class="v"><i>IEEE SENSORS 2024</i></p>@@REL:Proprioceptive sensing@@</div></li>
+<li class="pub" id="hold-em-fold-em-2023"><span class="meta yr">2023</span><div>
+  <p class="t">Hold 'em and Fold 'em: Towards Human-Scale, Feedback-Controlled Soft Origami Robots</p>
+  <p class="au"><b>I. Ampomah Mensah</b>, J. Healey, C. Wu, A. Lacunza, N. Hanson, K. Dorsey</p>
+  <p class="v"><i>arXiv preprint</i></p></div></li>
+      </ol>
+    </main>
+    <aside>
+      <div class="note"><p class="meta">Elsewhere</p><p><a href="https://scholar.google.com/citations?user=CM2JWYIAAAAJ&hl=en">Google Scholar profile ↗</a></p></div>
+      <div class="note"><p class="meta">How this list stays current</p><p>New entries are proposed from OpenAlex each week and reviewed before they appear here.</p></div>
+    </aside>
+  </div>
+  <footer><span>© 2026 Immanuel Ampomah Mensah</span><span>Ithaca, New York</span></footer>
+</div>
+</html>

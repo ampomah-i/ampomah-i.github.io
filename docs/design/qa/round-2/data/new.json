@@ -1,0 +1,1960 @@
+{
+ "pointer": {
+  "1440x900": {
+   "park40": {
+    "node": "specola",
+    "seconds": 10.1,
+    "yawRate": 0.1049,
+    "everLit": [],
+    "stalls": 0
+   },
+   "park-40": {
+    "node": "measurement-selection",
+    "seconds": 10.07,
+    "yawRate": 0.105,
+    "everLit": [],
+    "stalls": 0
+   },
+   "hoverSteps1": {
+    "node": "npj-robotics-2026",
+    "lit": true,
+    "litCount": 2
+   },
+   "hoverSteps8": {
+    "node": "npj-robotics-2026",
+    "lit": true,
+    "litCount": 2
+   },
+   "hoverHolds": 0,
+   "resumeRate": 0.1049,
+   "dragStartDegPerPx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.344,
+    0.688,
+    1.031,
+    1.375,
+    1.719,
+    2.063
+   ],
+   "dragTotalDeg": 36.44,
+   "dragExpectedDeg": 36.44,
+   "selection": {
+    "collapsed": true,
+    "text": ""
+   },
+   "clickAfterDrag": {
+    "node": "soft-origami-robots",
+    "url": "/research/soft-origami-robots/"
+   }
+  },
+  "1024x768": {
+   "park40": {
+    "node": "specola",
+    "seconds": 10.09,
+    "yawRate": 0.1049,
+    "everLit": [],
+    "stalls": 0
+   },
+   "park-40": {
+    "node": "measurement-selection",
+    "seconds": 10.08,
+    "yawRate": 0.1049,
+    "everLit": [],
+    "stalls": 0
+   },
+   "hoverSteps1": {
+    "node": "npj-robotics-2026",
+    "lit": true,
+    "litCount": 2
+   },
+   "hoverSteps8": {
+    "node": "npj-robotics-2026",
+    "lit": true,
+    "litCount": 2
+   },
+   "hoverHolds": 0,
+   "resumeRate": 0.1048,
+   "dragStartDegPerPx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.344,
+    0.688,
+    1.031,
+    1.375,
+    1.719,
+    2.063
+   ],
+   "dragTotalDeg": 36.44,
+   "dragExpectedDeg": 36.44,
+   "selection": {
+    "collapsed": true,
+    "text": ""
+   },
+   "clickAfterDrag": {
+    "node": "soft-origami-robots",
+    "url": "/research/soft-origami-robots/"
+   }
+  }
+ },
+ "tabOrder": [
+  "Skip to content",
+  "nav:About",
+  "nav:Research",
+  "nav:Publications",
+  "nav:Teaching",
+  "nav:CV",
+  "intro:CV (PDF)",
+  "intro:Google Scholar",
+  "intro:GitHub",
+  "intro:Email",
+  "sphere:Specola",
+  "sphere:rtamt4ros2",
+  "sphere:Soft origami robots",
+  "sphere:Formal methods game",
+  "sphere:Autonomous drone racing",
+  "sphere:npj Robotics 2026",
+  "sphere:Frontiers in Robotics an",
+  "sphere:RoboSoft 2025",
+  "sphere:Transducers 2025",
+  "sphere:IEEE SENSORS 2024",
+  "sphere:THRI",
+  "sphere:HRI 2027",
+  "sphere:Specola (arXiv 2026)",
+  "sphere:Measurement selection",
+  "All research",
+  "row:Success rate hides by what m",
+  "row:Paper (arXiv) ↗",
+  "row:Code ↗",
+  "row:Temporal-logic specification",
+  "row:Code ↗",
+  "row:A soft origami robot that se",
+  "row:npj Robotics 2026",
+  "row:Frontiers in Robotics and AI",
+  "row:Eigenvalue optimization for ",
+  "card:Multi-agent pickup and deliv",
+  "card:Autonomous drone racing",
+  "card:Path planning for a continuu",
+  "card:Survey of autonomous racing ",
+  "Google Scholar ↗",
+  "doi:10.1038/s44182-026-00103",
+  "Soft origami robots",
+  "doi:10.3389/frobt.2024.13960",
+  "Soft origami robots",
+  "All nine publications",
+  "Verifiable Robotics Group",
+  "ia324@cornell.edu",
+  "GitHub ↗",
+  "LinkedIn ↗",
+  "X ↗"
+ ],
+ "rings": [
+  {
+   "sel": ".thread.lead",
+   "rowOutline": "rgb(95, 67, 201) solid 2px",
+   "offset": "2px",
+   "linkOutline": "none",
+   "rect": [
+    577,
+    143,
+    804,
+    242
+   ],
+   "inView": true,
+   "clippedBy": null
+  },
+  {
+   "sel": ".thread.compact",
+   "rowOutline": "rgb(95, 67, 201) solid 2px",
+   "offset": "2px",
+   "linkOutline": "none",
+   "rect": [
+    577,
+    397,
+    804,
+    141
+   ],
+   "inView": true,
+   "clippedBy": null
+  },
+  {
+   "sel": ".proj",
+   "rowOutline": "rgb(95, 67, 201) solid 2px",
+   "offset": "2px",
+   "linkOutline": "none",
+   "rect": [
+    579,
+    400,
+    396,
+    166
+   ],
+   "inView": true,
+   "clippedBy": null
+  }
+ ],
+ "otherRings": {
+  ".nav a": "rgb(95, 67, 201) solid 2px",
+  ".actions a": "rgb(168, 139, 250) solid 2px",
+  ".pub a": "rgb(95, 67, 201) solid 2px",
+  ".links a": "rgb(95, 67, 201) solid 2px",
+  ".more a": "rgb(95, 67, 201) solid 2px",
+  "a.s-hit, .sphere a": "rgb(242, 242, 242) none 3px"
+ },
+ "current": {
+  "/": [],
+  "/#about": [],
+  "/research/": [
+   "Research"
+  ],
+  "/publications/": [
+   "Publications"
+  ],
+  "/teaching/": [
+   "Teaching"
+  ],
+  "/research/specola/": [
+   "Research"
+  ]
+ },
+ "projects": {
+  "specola": {
+   "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+   "lede": "Success rate hides by what margin a robot succeeded. Specola monitors Signal Temporal Logic specifications inside the simulator while a policy runs.",
+   "prose": [
+    "Specola is a tool for evaluating robot behaviors in simulation with respect to Signal Temp"
+   ],
+   "proseRepeatsLede": false,
+   "mainKids": [
+    "DIV.monitor-wrap",
+    "SCRIPT.",
+    "DIV.prose",
+    "SECTION.work-publications"
+   ],
+   "graphsInMain": 0,
+   "graphsInAside": 1,
+   "mainEmpty": false,
+   "mainH": 879,
+   "asideH": 396,
+   "proseTop": 874,
+   "asideTop": 388,
+   "selfChips": 0,
+   "chips": [
+    "SPAN:Specola"
+   ]
+  },
+  "rtamt4ros2": {
+   "crumb": "RESEARCH / RUNTIME VERIFICATION · 2026",
+   "lede": "Temporal-logic specifications, checked online against live ROS 2 topics.",
+   "prose": [
+    "A ROS 2 package for online Signal Temporal Logic monitoring over scalar topics, built on R"
+   ],
+   "proseRepeatsLede": false,
+   "mainKids": [
+    "DIV.prose"
+   ],
+   "graphsInMain": 0,
+   "graphsInAside": 1,
+   "mainEmpty": false,
+   "mainH": 54,
+   "asideH": 279,
+   "proseTop": 357,
+   "asideTop": 357,
+   "selfChips": 0,
+   "chips": []
+  },
+  "soft-origami-robots": {
+   "crumb": "RESEARCH / SOFT ROBOTICS · 2026",
+   "lede": "A soft origami robot that senses its own folds and holds position without a camera.",
+   "prose": [
+    "Origami-inspired soft actuators and arms with capacitive sensors patterned onto their fold"
+   ],
+   "proseRepeatsLede": false,
+   "mainKids": [
+    "DIV.prose",
+    "SECTION.work-publications"
+   ],
+   "graphsInMain": 0,
+   "graphsInAside": 1,
+   "mainEmpty": false,
+   "mainH": 430,
+   "asideH": 471,
+   "proseTop": 302,
+   "asideTop": 302,
+   "selfChips": 0,
+   "chips": [
+    "SPAN:Soft origami robots",
+    "SPAN:Proprioceptive sensing",
+    "SPAN:Soft origami robots"
+   ]
+  },
+  "measurement-selection": {
+   "crumb": "RESEARCH / OPTIMIZATION",
+   "lede": "Eigenvalue optimization for measurement selection on problems with more than 100,000 variables.",
+   "prose": [
+    "Eigenvalue optimization and E-optimality criteria applied to large-scale measurement selec"
+   ],
+   "proseRepeatsLede": false,
+   "mainKids": [
+    "DIV.prose"
+   ],
+   "graphsInMain": 0,
+   "graphsInAside": 1,
+   "mainEmpty": false,
+   "mainH": 163,
+   "asideH": 117,
+   "proseTop": 421,
+   "asideTop": 421,
+   "selfChips": 0,
+   "chips": []
+  },
+  "formal-methods": {
+   "crumb": "RESEARCH / CLASS PROJECT · 2024",
+   "lede": "A modular simulator with (SC)LTL specifications compiled to Büchi automata.",
+   "prose": [],
+   "proseRepeatsLede": false,
+   "mainKids": [
+    "FIGURE.media"
+   ],
+   "graphsInMain": 0,
+   "graphsInAside": 1,
+   "mainEmpty": false,
+   "mainH": 435,
+   "asideH": 248,
+   "proseTop": null,
+   "asideTop": 357,
+   "selfChips": 0,
+   "chips": []
+  },
+  "drone-racing": {
+   "crumb": "RESEARCH / TEACHING · MIT BWSI · 2024 TO PRESENT",
+   "lede": "Path following, AR tag detection and position estimation with ROS 2 and PX4.",
+   "prose": [
+    "The drone platform and course projects for Autonomous Air Vehicle Racing: ROS 2, PX4 and a"
+   ],
+   "proseRepeatsLede": false,
+   "mainKids": [
+    "FIGURE.media",
+    "DIV.prose"
+   ],
+   "graphsInMain": 0,
+   "graphsInAside": 1,
+   "mainEmpty": false,
+   "mainH": 521,
+   "asideH": 279,
+   "proseTop": 769,
+   "asideTop": 302,
+   "selfChips": 0,
+   "chips": []
+  },
+  "inverse-kinematics-origami-trunk": {
+   "crumb": "RESEARCH / CLASS PROJECT · 2024",
+   "lede": "Safe motion planning with constant-curvature modeling and inverse kinematics.",
+   "prose": [],
+   "proseRepeatsLede": false,
+   "mainKids": [
+    "FIGURE.media"
+   ],
+   "graphsInMain": 0,
+   "graphsInAside": 0,
+   "mainEmpty": false,
+   "mainH": 435,
+   "asideH": 46,
+   "proseTop": null,
+   "asideTop": 357,
+   "selfChips": 0,
+   "chips": []
+  },
+  "autonomous-car-racing": {
+   "crumb": "RESEARCH / SURVEY · 2023",
+   "lede": "A critique of a control-barrier-function racing strategy in dense traffic.",
+   "prose": [],
+   "proseRepeatsLede": false,
+   "mainKids": [
+    "FIGURE.media"
+   ],
+   "graphsInMain": 0,
+   "graphsInAside": 0,
+   "mainEmpty": false,
+   "mainH": 435,
+   "asideH": 46,
+   "proseTop": null,
+   "asideTop": 357,
+   "selfChips": 0,
+   "chips": []
+  }
+ },
+ "index": {
+  "390": {
+   "rows": [
+    {
+     "id": "specola",
+     "h": 386,
+     "cols": "335px",
+     "media": [
+      "monitor",
+      335,
+      188
+     ],
+     "desc": false
+    },
+    {
+     "id": "rtamt4ros2",
+     "h": 408,
+     "cols": "335px",
+     "media": [
+      "media",
+      335,
+      188
+     ],
+     "desc": true
+    },
+    {
+     "id": "soft-origami-robots",
+     "h": 479,
+     "cols": "335px",
+     "media": [
+      "media",
+      335,
+      188
+     ],
+     "desc": true
+    },
+    {
+     "id": "measurement-selection",
+     "h": 203,
+     "cols": "335px",
+     "media": null,
+     "desc": true
+    }
+   ],
+   "cards": [
+    {
+     "x": 10,
+     "y": 2196,
+     "w": 355,
+     "h": 148,
+     "img": [
+      104,
+      65
+     ],
+     "metaTop": 2206,
+     "h3": "Multi-agent pickup and delivery with temporal logic",
+     "h3Lines": 2
+    },
+    {
+     "x": 10,
+     "y": 2350,
+     "w": 355,
+     "h": 187,
+     "img": [
+      104,
+      65
+     ],
+     "metaTop": 2360,
+     "h3": "Autonomous drone racing",
+     "h3Lines": 1
+    },
+    {
+     "x": 10,
+     "y": 2543,
+     "w": 355,
+     "h": 148,
+     "img": [
+      104,
+      65
+     ],
+     "metaTop": 2553,
+     "h3": "Path planning for a continuum origami robot",
+     "h3Lines": 2
+    },
+    {
+     "x": 10,
+     "y": 2697,
+     "w": 355,
+     "h": 148,
+     "img": [
+      104,
+      65
+     ],
+     "metaTop": 2707,
+     "h3": "Survey of autonomous racing strategies",
+     "h3Lines": 2
+    }
+   ],
+   "gridW": 335,
+   "sw": 375,
+   "iw": 390
+  },
+  "768": {
+   "rows": [
+    {
+     "id": "specola",
+     "h": 192,
+     "cols": "299.109px 373.891px",
+     "media": [
+      "monitor",
+      299,
+      168
+     ],
+     "desc": false
+    },
+    {
+     "id": "rtamt4ros2",
+     "h": 204,
+     "cols": "320px 353px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "soft-origami-robots",
+     "h": 279,
+     "cols": "320px 353px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "measurement-selection",
+     "h": 180,
+     "cols": "689px",
+     "media": null,
+     "desc": true
+    }
+   ],
+   "cards": [
+    {
+     "x": 22,
+     "y": 1414,
+     "w": 353,
+     "h": 364,
+     "img": [
+      333,
+      208
+     ],
+     "metaTop": 1644,
+     "h3": "Multi-agent pickup and delivery with temporal logic",
+     "h3Lines": 2
+    },
+    {
+     "x": 379,
+     "y": 1414,
+     "w": 353,
+     "h": 364,
+     "img": [
+      333,
+      208
+     ],
+     "metaTop": 1644,
+     "h3": "Autonomous drone racing",
+     "h3Lines": 1
+    },
+    {
+     "x": 22,
+     "y": 1802,
+     "w": 353,
+     "h": 343,
+     "img": [
+      333,
+      208
+     ],
+     "metaTop": 2032,
+     "h3": "Path planning for a continuum origami robot",
+     "h3Lines": 1
+    },
+    {
+     "x": 379,
+     "y": 1802,
+     "w": 353,
+     "h": 343,
+     "img": [
+      333,
+      208
+     ],
+     "metaTop": 2032,
+     "h3": "Survey of autonomous racing strategies",
+     "h3Lines": 1
+    }
+   ],
+   "gridW": 689,
+   "sw": 753,
+   "iw": 768
+  },
+  "1024": {
+   "rows": [
+    {
+     "id": "specola",
+     "h": 256,
+     "cols": "412.875px 516.125px",
+     "media": [
+      "monitor",
+      413,
+      232
+     ],
+     "desc": false
+    },
+    {
+     "id": "rtamt4ros2",
+     "h": 204,
+     "cols": "320px 609px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "soft-origami-robots",
+     "h": 233,
+     "cols": "320px 609px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "measurement-selection",
+     "h": 134,
+     "cols": "945px",
+     "media": null,
+     "desc": true
+    }
+   ],
+   "cards": [
+    {
+     "x": 22,
+     "y": 1388,
+     "w": 481,
+     "h": 423,
+     "img": [
+      461,
+      288
+     ],
+     "metaTop": 1698,
+     "h3": "Multi-agent pickup and delivery with temporal logic",
+     "h3Lines": 1
+    },
+    {
+     "x": 507,
+     "y": 1388,
+     "w": 481,
+     "h": 423,
+     "img": [
+      461,
+      288
+     ],
+     "metaTop": 1698,
+     "h3": "Autonomous drone racing",
+     "h3Lines": 1
+    },
+    {
+     "x": 22,
+     "y": 1835,
+     "w": 481,
+     "h": 423,
+     "img": [
+      461,
+      288
+     ],
+     "metaTop": 2145,
+     "h3": "Path planning for a continuum origami robot",
+     "h3Lines": 1
+    },
+    {
+     "x": 507,
+     "y": 1835,
+     "w": 481,
+     "h": 423,
+     "img": [
+      461,
+      288
+     ],
+     "metaTop": 2145,
+     "h3": "Survey of autonomous racing strategies",
+     "h3Lines": 1
+    }
+   ],
+   "gridW": 945,
+   "sw": 1009,
+   "iw": 1024
+  },
+  "1099": {
+   "rows": [
+    {
+     "id": "specola",
+     "h": 275,
+     "cols": "446.219px 557.781px",
+     "media": [
+      "monitor",
+      446,
+      251
+     ],
+     "desc": false
+    },
+    {
+     "id": "rtamt4ros2",
+     "h": 204,
+     "cols": "320px 684px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "soft-origami-robots",
+     "h": 233,
+     "cols": "320px 684px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "measurement-selection",
+     "h": 134,
+     "cols": "1020px",
+     "media": null,
+     "desc": true
+    }
+   ],
+   "cards": [
+    {
+     "x": 22,
+     "y": 1410,
+     "w": 518,
+     "h": 446,
+     "img": [
+      498,
+      311
+     ],
+     "metaTop": 1743,
+     "h3": "Multi-agent pickup and delivery with temporal logic",
+     "h3Lines": 1
+    },
+    {
+     "x": 544,
+     "y": 1410,
+     "w": 518,
+     "h": 446,
+     "img": [
+      498,
+      311
+     ],
+     "metaTop": 1743,
+     "h3": "Autonomous drone racing",
+     "h3Lines": 1
+    },
+    {
+     "x": 22,
+     "y": 1880,
+     "w": 518,
+     "h": 446,
+     "img": [
+      498,
+      311
+     ],
+     "metaTop": 2213,
+     "h3": "Path planning for a continuum origami robot",
+     "h3Lines": 1
+    },
+    {
+     "x": 544,
+     "y": 1880,
+     "w": 518,
+     "h": 446,
+     "img": [
+      498,
+      311
+     ],
+     "metaTop": 2213,
+     "h3": "Survey of autonomous racing strategies",
+     "h3Lines": 1
+    }
+   ],
+   "gridW": 1020,
+   "sw": 1084,
+   "iw": 1099
+  },
+  "1100": {
+   "rows": [
+    {
+     "id": "specola",
+     "h": 307,
+     "cols": "502.453px 478.547px",
+     "media": [
+      "monitor",
+      502,
+      283
+     ],
+     "desc": false
+    },
+    {
+     "id": "rtamt4ros2",
+     "h": 204,
+     "cols": "320px 661px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "soft-origami-robots",
+     "h": 233,
+     "cols": "320px 661px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "measurement-selection",
+     "h": 134,
+     "cols": "1005px",
+     "media": null,
+     "desc": true
+    }
+   ],
+   "cards": [
+    {
+     "x": 30,
+     "y": 1441,
+     "w": 253,
+     "h": 339,
+     "img": [
+      233,
+      146
+     ],
+     "metaTop": 1609,
+     "h3": "Multi-agent pickup and delivery with temporal logic",
+     "h3Lines": 2
+    },
+    {
+     "x": 287,
+     "y": 1441,
+     "w": 253,
+     "h": 339,
+     "img": [
+      233,
+      146
+     ],
+     "metaTop": 1609,
+     "h3": "Autonomous drone racing",
+     "h3Lines": 1
+    },
+    {
+     "x": 545,
+     "y": 1441,
+     "w": 253,
+     "h": 339,
+     "img": [
+      233,
+      146
+     ],
+     "metaTop": 1609,
+     "h3": "Path planning for a continuum origami robot",
+     "h3Lines": 2
+    },
+    {
+     "x": 802,
+     "y": 1441,
+     "w": 253,
+     "h": 339,
+     "img": [
+      233,
+      146
+     ],
+     "metaTop": 1609,
+     "h3": "Survey of autonomous racing strategies",
+     "h3Lines": 2
+    }
+   ],
+   "gridW": 1005,
+   "sw": 1085,
+   "iw": 1100
+  },
+  "1366": {
+   "rows": [
+    {
+     "id": "specola",
+     "h": 340,
+     "cols": "561.359px 534.641px",
+     "media": [
+      "monitor",
+      561,
+      316
+     ],
+     "desc": false
+    },
+    {
+     "id": "rtamt4ros2",
+     "h": 204,
+     "cols": "320px 776px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "soft-origami-robots",
+     "h": 218,
+     "cols": "320px 776px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "measurement-selection",
+     "h": 137,
+     "cols": "1120px",
+     "media": null,
+     "desc": true
+    }
+   ],
+   "cards": [
+    {
+     "x": 106,
+     "y": 1481,
+     "w": 282,
+     "h": 357,
+     "img": [
+      262,
+      164
+     ],
+     "metaTop": 1667,
+     "h3": "Multi-agent pickup and delivery with temporal logic",
+     "h3Lines": 2
+    },
+    {
+     "x": 392,
+     "y": 1481,
+     "w": 282,
+     "h": 357,
+     "img": [
+      262,
+      164
+     ],
+     "metaTop": 1667,
+     "h3": "Autonomous drone racing",
+     "h3Lines": 1
+    },
+    {
+     "x": 678,
+     "y": 1481,
+     "w": 282,
+     "h": 357,
+     "img": [
+      262,
+      164
+     ],
+     "metaTop": 1667,
+     "h3": "Path planning for a continuum origami robot",
+     "h3Lines": 2
+    },
+    {
+     "x": 964,
+     "y": 1481,
+     "w": 282,
+     "h": 357,
+     "img": [
+      262,
+      164
+     ],
+     "metaTop": 1667,
+     "h3": "Survey of autonomous racing strategies",
+     "h3Lines": 2
+    }
+   ],
+   "gridW": 1120,
+   "sw": 1351,
+   "iw": 1366
+  },
+  "1440": {
+   "rows": [
+    {
+     "id": "specola",
+     "h": 340,
+     "cols": "561.359px 534.641px",
+     "media": [
+      "monitor",
+      561,
+      316
+     ],
+     "desc": false
+    },
+    {
+     "id": "rtamt4ros2",
+     "h": 204,
+     "cols": "320px 776px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "soft-origami-robots",
+     "h": 221,
+     "cols": "320px 776px",
+     "media": [
+      "media",
+      320,
+      180
+     ],
+     "desc": true
+    },
+    {
+     "id": "measurement-selection",
+     "h": 138,
+     "cols": "1120px",
+     "media": null,
+     "desc": true
+    }
+   ],
+   "cards": [
+    {
+     "x": 143,
+     "y": 1490,
+     "w": 282,
+     "h": 357,
+     "img": [
+      262,
+      164
+     ],
+     "metaTop": 1676,
+     "h3": "Multi-agent pickup and delivery with temporal logic",
+     "h3Lines": 2
+    },
+    {
+     "x": 429,
+     "y": 1490,
+     "w": 282,
+     "h": 357,
+     "img": [
+      262,
+      164
+     ],
+     "metaTop": 1676,
+     "h3": "Autonomous drone racing",
+     "h3Lines": 1
+    },
+    {
+     "x": 715,
+     "y": 1490,
+     "w": 282,
+     "h": 357,
+     "img": [
+      262,
+      164
+     ],
+     "metaTop": 1676,
+     "h3": "Path planning for a continuum origami robot",
+     "h3Lines": 2
+    },
+    {
+     "x": 1001,
+     "y": 1490,
+     "w": 282,
+     "h": 357,
+     "img": [
+      262,
+      164
+     ],
+     "metaTop": 1676,
+     "h3": "Survey of autonomous racing strategies",
+     "h3Lines": 2
+    }
+   ],
+   "gridW": 1120,
+   "sw": 1425,
+   "iw": 1440
+  }
+ },
+ "short": {
+  "1280x720": {
+   "top": {
+    "panePos": "sticky",
+    "paneTop": 0,
+    "paneH": 720,
+    "R": 151.7,
+    "ballTop": 321,
+    "ballBottom": 638,
+    "introBottom": 291,
+    "gapIntroBall": 30,
+    "gapBallBottom": 82,
+    "cap": "block",
+    "labels": 6,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": 0,
+    "sy": 500,
+    "ballTop": 321
+   }
+  },
+  "1280x700": {
+   "top": {
+    "panePos": "sticky",
+    "paneTop": 0,
+    "paneH": 700,
+    "R": 142.2,
+    "ballTop": 321,
+    "ballBottom": 618,
+    "introBottom": 291,
+    "gapIntroBall": 30,
+    "gapBallBottom": 82,
+    "cap": "block",
+    "labels": 6,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": 0,
+    "sy": 500,
+    "ballTop": 321
+   }
+  },
+  "1280x699": {
+   "top": {
+    "panePos": "sticky",
+    "paneTop": 0,
+    "paneH": 699,
+    "R": 168.2,
+    "ballTop": 321,
+    "ballBottom": 673,
+    "introBottom": 291,
+    "gapIntroBall": 30,
+    "gapBallBottom": 26,
+    "cap": "none",
+    "labels": 6,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": 0,
+    "sy": 500,
+    "ballTop": 321
+   }
+  },
+  "1280x680": {
+   "top": {
+    "panePos": "sticky",
+    "paneTop": 0,
+    "paneH": 680,
+    "R": 159.1,
+    "ballTop": 321,
+    "ballBottom": 654,
+    "introBottom": 291,
+    "gapIntroBall": 30,
+    "gapBallBottom": 26,
+    "cap": "none",
+    "labels": 6,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": 0,
+    "sy": 500,
+    "ballTop": 321
+   }
+  },
+  "1366x650": {
+   "top": {
+    "panePos": "sticky",
+    "paneTop": 0,
+    "paneH": 650,
+    "R": 155.8,
+    "ballTop": 298,
+    "ballBottom": 624,
+    "introBottom": 268,
+    "gapIntroBall": 30,
+    "gapBallBottom": 26,
+    "cap": "none",
+    "labels": 6,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": 0,
+    "sy": 500,
+    "ballTop": 298
+   }
+  },
+  "1280x600": {
+   "top": {
+    "panePos": "sticky",
+    "paneTop": 0,
+    "paneH": 600,
+    "R": 120.8,
+    "ballTop": 321,
+    "ballBottom": 574,
+    "introBottom": 291,
+    "gapIntroBall": 30,
+    "gapBallBottom": 26,
+    "cap": "none",
+    "labels": 6,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": 0,
+    "sy": 500,
+    "ballTop": 321
+   }
+  },
+  "1024x600": {
+   "top": {
+    "panePos": "sticky",
+    "paneTop": 0,
+    "paneH": 600,
+    "R": 122.8,
+    "ballTop": 317,
+    "ballBottom": 574,
+    "introBottom": 287,
+    "gapIntroBall": 30,
+    "gapBallBottom": 26,
+    "cap": "none",
+    "labels": 5,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": 0,
+    "sy": 500,
+    "ballTop": 317
+   }
+  },
+  "1440x560": {
+   "top": {
+    "panePos": "sticky",
+    "paneTop": 0,
+    "paneH": 560,
+    "R": 112.8,
+    "ballTop": 298,
+    "ballBottom": 534,
+    "introBottom": 268,
+    "gapIntroBall": 30,
+    "gapBallBottom": 26,
+    "cap": "none",
+    "labels": 5,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": 0,
+    "sy": 500,
+    "ballTop": 298
+   }
+  },
+  "1280x560": {
+   "top": {
+    "panePos": "sticky",
+    "paneTop": 0,
+    "paneH": 560,
+    "R": 101.7,
+    "ballTop": 321,
+    "ballBottom": 534,
+    "introBottom": 291,
+    "gapIntroBall": 30,
+    "gapBallBottom": 26,
+    "cap": "none",
+    "labels": 5,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": 0,
+    "sy": 500,
+    "ballTop": 321
+   }
+  },
+  "1024x560": {
+   "top": {
+    "panePos": "sticky",
+    "paneTop": 0,
+    "paneH": 560,
+    "R": 103.6,
+    "ballTop": 317,
+    "ballBottom": 534,
+    "introBottom": 287,
+    "gapIntroBall": 30,
+    "gapBallBottom": 26,
+    "cap": "none",
+    "labels": 5,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": 0,
+    "sy": 500,
+    "ballTop": 317
+   }
+  },
+  "1280x559": {
+   "top": {
+    "panePos": "relative",
+    "paneTop": 0,
+    "paneH": 700,
+    "R": 142.2,
+    "ballTop": 321,
+    "ballBottom": 618,
+    "introBottom": 291,
+    "gapIntroBall": 30,
+    "gapBallBottom": 82,
+    "cap": "block",
+    "labels": 6,
+    "labelsOverIntro": [],
+    "labelsClipped": [],
+    "sy": 0
+   },
+   "scrolled": {
+    "paneTop": -500,
+    "sy": 500,
+    "ballTop": -179
+   }
+  }
+ },
+ "narrow": {
+  "360x800 mobile": {
+   "overflow": [],
+   "innerWidths": [
+    360
+   ],
+   "nav": "2 rows, right 334, font 13px, h 32",
+   "homeNav": "2 rows, right 334, font 13px",
+   "monitors": {
+    "/": "320/320/11px",
+    "/research/": "320/320/11px",
+    "/research/specola/": "320/320/11px"
+   },
+   "small": {
+    "/": [
+     "Autonomous drone racing 188x19",
+     "Soft origami robots 137x23.5",
+     "Soft origami robots 137x23.5"
+    ],
+    "/research/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Autonomous drone racing 188x19"
+    ],
+    "/publications/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Soft origami robots 137x23.5",
+     "Specola 70x23.5",
+     "Soft origami robots 137x23.5",
+     "Google Scholar profile ↗ 163x17"
+    ],
+    "/teaching/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Drone platform and course  234x17"
+    ],
+    "/research/specola/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 320x20.1"
+    ],
+    "/research/rtamt4ros2/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 320x20.1"
+    ],
+    "/research/soft-origami-robots/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "npj Robotics 99x20 (in sentence)",
+     "All research 320x20.1"
+    ],
+    "/research/measurement-selection/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 320x20.1"
+    ],
+    "/research/formal-methods/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 320x20.1"
+    ],
+    "/research/drone-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 320x20.1"
+    ],
+    "/research/inverse-kinematics-origami-trunk/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 320x20.1"
+    ],
+    "/research/autonomous-car-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 320x20.1"
+    ],
+    "/404.html": [
+     "Immanuel Ampomah Mensah 211x19"
+    ]
+   }
+  },
+  "320x640 mobile": {
+   "overflow": [],
+   "innerWidths": [
+    320
+   ],
+   "nav": "2 rows, right 281, font 13px, h 72",
+   "homeNav": "2 rows, right 281, font 13px",
+   "monitors": {
+    "/": "280/280/11px",
+    "/research/": "280/280/11px",
+    "/research/specola/": "280/280/11px"
+   },
+   "small": {
+    "/": [
+     "Soft origami robots 137x23.5",
+     "Soft origami robots 137x23.5"
+    ],
+    "/research/": [
+     "Immanuel Ampomah Mensah 211x19"
+    ],
+    "/publications/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Soft origami robots 137x23.5",
+     "Specola 70x23.5",
+     "Soft origami robots 137x23.5",
+     "Google Scholar profile ↗ 163x17"
+    ],
+    "/teaching/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Drone platform and course  234x17",
+     "Course syllabus 106x17"
+    ],
+    "/research/specola/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 280x20.1"
+    ],
+    "/research/rtamt4ros2/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 280x20.1"
+    ],
+    "/research/soft-origami-robots/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "npj Robotics 99x20 (in sentence)",
+     "Frontiers in Robotics and  220x20 (in sentence)",
+     "All research 280x20.1"
+    ],
+    "/research/measurement-selection/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 280x20.1"
+    ],
+    "/research/formal-methods/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 280x20.1"
+    ],
+    "/research/drone-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 280x20.1"
+    ],
+    "/research/inverse-kinematics-origami-trunk/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 280x20.1"
+    ],
+    "/research/autonomous-car-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 280x20.1"
+    ],
+    "/404.html": [
+     "Immanuel Ampomah Mensah 211x19"
+    ]
+   }
+  },
+  "360x800": {
+   "overflow": [],
+   "innerWidths": [
+    360
+   ],
+   "nav": "2 rows, right 281, font 13px, h 72",
+   "homeNav": "2 rows, right 281, font 13px",
+   "monitors": {
+    "/": "305/305/11px",
+    "/research/": "305/305/11px",
+    "/research/specola/": "305/305/11px"
+   },
+   "small": {
+    "/": [
+     "Soft origami robots 137x23.5",
+     "Soft origami robots 137x23.5"
+    ],
+    "/research/": [
+     "Immanuel Ampomah Mensah 211x19"
+    ],
+    "/publications/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Soft origami robots 137x23.5",
+     "Specola 70x23.5",
+     "Soft origami robots 137x23.5",
+     "Google Scholar profile ↗ 163x17"
+    ],
+    "/teaching/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Drone platform and course  234x17"
+    ],
+    "/research/specola/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 305x20.1"
+    ],
+    "/research/rtamt4ros2/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 305x20.1"
+    ],
+    "/research/soft-origami-robots/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "npj Robotics 99x20 (in sentence)",
+     "Frontiers in Robotics and  220x20 (in sentence)",
+     "All research 305x20.1"
+    ],
+    "/research/measurement-selection/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 305x20.1"
+    ],
+    "/research/formal-methods/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 305x20.1"
+    ],
+    "/research/drone-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 305x20.1"
+    ],
+    "/research/inverse-kinematics-origami-trunk/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 305x20.1"
+    ],
+    "/research/autonomous-car-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 305x20.1"
+    ],
+    "/404.html": [
+     "Immanuel Ampomah Mensah 211x19"
+    ]
+   }
+  },
+  "320x640": {
+   "overflow": [],
+   "innerWidths": [
+    320
+   ],
+   "nav": "2 rows, right 281, font 13px, h 72",
+   "homeNav": "2 rows, right 281, font 13px",
+   "monitors": {
+    "/": "265/265/11px",
+    "/research/": "265/265/11px",
+    "/research/specola/": "267/267/11px"
+   },
+   "small": {
+    "/": [
+     "Soft origami robots 137x23.5",
+     "Soft origami robots 137x23.5"
+    ],
+    "/research/": [
+     "Immanuel Ampomah Mensah 211x19"
+    ],
+    "/publications/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Soft origami robots 137x23.5",
+     "Specola 70x23.5",
+     "Soft origami robots 137x23.5",
+     "Google Scholar profile ↗ 163x17"
+    ],
+    "/teaching/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Drone platform and course  234x17",
+     "Course syllabus 106x17"
+    ],
+    "/research/specola/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 265x20.1"
+    ],
+    "/research/rtamt4ros2/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 265x20.1"
+    ],
+    "/research/soft-origami-robots/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "npj Robotics 99x20 (in sentence)",
+     "Frontiers in Robotics and  220x20 (in sentence)",
+     "All research 265x20.1"
+    ],
+    "/research/measurement-selection/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 265x20.1"
+    ],
+    "/research/formal-methods/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 265x20.1"
+    ],
+    "/research/drone-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 265x20.1"
+    ],
+    "/research/inverse-kinematics-origami-trunk/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 265x20.1"
+    ],
+    "/research/autonomous-car-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 265x20.1"
+    ],
+    "/404.html": [
+     "Immanuel Ampomah Mensah 211x19"
+    ]
+   }
+  },
+  "375x667 mobile": {
+   "overflow": [],
+   "innerWidths": [
+    375
+   ],
+   "nav": "2 rows, right 334, font 13px, h 32",
+   "homeNav": "2 rows, right 334, font 13px",
+   "monitors": {
+    "/": "335/335/11px",
+    "/research/": "335/335/11px",
+    "/research/specola/": "335/335/11px"
+   },
+   "small": {
+    "/": [
+     "Autonomous drone racing 188x19",
+     "Soft origami robots 137x23.5",
+     "Soft origami robots 137x23.5",
+     "Verifiable Robotics Group 193x20"
+    ],
+    "/research/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Autonomous drone racing 188x19"
+    ],
+    "/publications/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Soft origami robots 137x23.5",
+     "Specola 70x23.5",
+     "Soft origami robots 137x23.5",
+     "Google Scholar profile ↗ 163x17"
+    ],
+    "/teaching/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Drone platform and course  234x17"
+    ],
+    "/research/specola/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 335x20.1"
+    ],
+    "/research/rtamt4ros2/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 335x20.1"
+    ],
+    "/research/soft-origami-robots/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "npj Robotics 99x20 (in sentence)",
+     "Frontiers in Robotics and  220x20 (in sentence)",
+     "All research 335x20.1"
+    ],
+    "/research/measurement-selection/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 335x20.1"
+    ],
+    "/research/formal-methods/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 335x20.1"
+    ],
+    "/research/drone-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 335x20.1"
+    ],
+    "/research/inverse-kinematics-origami-trunk/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 335x20.1"
+    ],
+    "/research/autonomous-car-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 335x20.1"
+    ],
+    "/404.html": [
+     "Immanuel Ampomah Mensah 211x19"
+    ]
+   }
+  },
+  "390x844 mobile": {
+   "overflow": [],
+   "innerWidths": [
+    390
+   ],
+   "nav": "2 rows, right 334, font 13px, h 32",
+   "homeNav": "2 rows, right 334, font 13px",
+   "monitors": {
+    "/": "350/350/12px",
+    "/research/": "350/350/12px",
+    "/research/specola/": "350/350/12px"
+   },
+   "small": {
+    "/": [
+     "Autonomous drone racing 188x19",
+     "Soft origami robots 137x23.5",
+     "Soft origami robots 137x23.5"
+    ],
+    "/research/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Autonomous drone racing 188x19"
+    ],
+    "/publications/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Soft origami robots 137x23.5",
+     "Specola 70x23.5",
+     "Soft origami robots 137x23.5",
+     "Google Scholar profile ↗ 163x17"
+    ],
+    "/teaching/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Drone platform and course  234x17"
+    ],
+    "/research/specola/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 350x20.1"
+    ],
+    "/research/rtamt4ros2/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 350x20.1"
+    ],
+    "/research/soft-origami-robots/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "npj Robotics 99x20 (in sentence)",
+     "Frontiers in Robotics and  220x20 (in sentence)",
+     "All research 350x20.1"
+    ],
+    "/research/measurement-selection/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 350x20.1"
+    ],
+    "/research/formal-methods/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 350x20.1"
+    ],
+    "/research/drone-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 350x20.1"
+    ],
+    "/research/inverse-kinematics-origami-trunk/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 350x20.1"
+    ],
+    "/research/autonomous-car-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 350x20.1"
+    ],
+    "/404.html": [
+     "Immanuel Ampomah Mensah 211x19"
+    ]
+   }
+  },
+  "399x800 mobile": {
+   "overflow": [],
+   "innerWidths": [
+    399
+   ],
+   "nav": "2 rows, right 334, font 13px, h 32",
+   "homeNav": "2 rows, right 334, font 13px",
+   "monitors": {
+    "/": "359/359/12px",
+    "/research/": "359/359/12px",
+    "/research/specola/": "359/359/12px"
+   },
+   "small": {
+    "/": [
+     "Autonomous drone racing 188x19",
+     "Soft origami robots 137x23.5",
+     "Soft origami robots 137x23.5"
+    ],
+    "/research/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Autonomous drone racing 188x19"
+    ],
+    "/publications/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Soft origami robots 137x23.5",
+     "Specola 70x23.5",
+     "Soft origami robots 137x23.5",
+     "Google Scholar profile ↗ 163x17"
+    ],
+    "/teaching/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Drone platform and course  234x17",
+     "Course syllabus 106x17"
+    ],
+    "/research/specola/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 359x20.1"
+    ],
+    "/research/rtamt4ros2/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 359x20.1"
+    ],
+    "/research/soft-origami-robots/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "npj Robotics 99x20 (in sentence)",
+     "All research 359x20.1"
+    ],
+    "/research/measurement-selection/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 359x20.1"
+    ],
+    "/research/formal-methods/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 359x20.1"
+    ],
+    "/research/drone-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 359x20.1"
+    ],
+    "/research/inverse-kinematics-origami-trunk/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 359x20.1"
+    ],
+    "/research/autonomous-car-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 359x20.1"
+    ],
+    "/404.html": [
+     "Immanuel Ampomah Mensah 211x19"
+    ]
+   }
+  },
+  "400x800 mobile": {
+   "overflow": [],
+   "innerWidths": [
+    400
+   ],
+   "nav": "2 rows, right 375, font 13.5px, h 33",
+   "homeNav": "2 rows, right 375, font 13.5px",
+   "monitors": {
+    "/": "360/360/12px",
+    "/research/": "360/360/12px",
+    "/research/specola/": "360/360/12px"
+   },
+   "small": {
+    "/": [
+     "Autonomous drone racing 188x19",
+     "Soft origami robots 137x23.5",
+     "Soft origami robots 137x23.5",
+     "Verifiable Robotics Group 193x20"
+    ],
+    "/research/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Autonomous drone racing 188x19"
+    ],
+    "/publications/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Soft origami robots 137x23.5",
+     "Specola 70x23.5",
+     "Soft origami robots 137x23.5",
+     "Google Scholar profile ↗ 163x17"
+    ],
+    "/teaching/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "Drone platform and course  234x17",
+     "Course syllabus 106x17"
+    ],
+    "/research/specola/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 360x20.1"
+    ],
+    "/research/rtamt4ros2/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 360x20.1"
+    ],
+    "/research/soft-origami-robots/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "npj Robotics 99x20 (in sentence)",
+     "All research 360x20.1"
+    ],
+    "/research/measurement-selection/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 360x20.1"
+    ],
+    "/research/formal-methods/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 360x20.1"
+    ],
+    "/research/drone-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 360x20.1"
+    ],
+    "/research/inverse-kinematics-origami-trunk/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 360x20.1"
+    ],
+    "/research/autonomous-car-racing/": [
+     "Immanuel Ampomah Mensah 211x19",
+     "All research 360x20.1"
+    ],
+    "/404.html": [
+     "Immanuel Ampomah Mensah 211x19"
+    ]
+   }
+  }
+ },
+ "monSweep": {
+  "bad": [],
+  "steps": [
+   "/ vw 320: card 265 head 11px",
+   "/ vw 396: card 341 head 12px",
+   "/ vw 670: card 615 head 14px",
+   "/ vw 770: card 300 head 11px",
+   "/ vw 860: card 340 head 12px",
+   "/ vw 1030: card 238 head 11px",
+   "/research/ vw 396: card 341 head 12px",
+   "/research/ vw 670: card 615 head 14px",
+   "/research/ vw 770: card 300 head 11px",
+   "/research/ vw 860: card 340 head 12px",
+   "/research/specola/ vw 320: card 267 head 11px",
+   "/research/specola/ vw 396: card 341 head 12px",
+   "/research/specola/ vw 670: card 615 head 14px",
+   "/research/specola/ vw 1030: card 555 head 12px",
+   "/research/specola/ vw 1090: card 615 head 14px"
+  ]
+ },
+ "slash": [],
+ "slashChecked": 22,
+ "slashlessAssets": {
+  "imgsBroken": 0,
+  "css": 2,
+  "canonical": null
+ }
+}

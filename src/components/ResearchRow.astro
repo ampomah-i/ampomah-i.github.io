@@ -1,0 +1,21 @@
+---
+import Media from './Media.astro';
+import type { Project } from '../lib/schemas';
+import type { GraphNode } from '../lib/graph';
+import { kicker, nodeId } from '../lib/site';
+import { neighbours } from '../lib/graph';
+interface Props { project: Project; graph: GraphNode[]; lead?: boolean }
+const { project, graph, lead = true } = Astro.props;
+const textOnly = !project.video?.cleared && !project.figure && !project.image && neighbours(graph, project.id).length < 2;
+---
+<article class:list={['thread', lead ? 'lead' : 'compact', { 'text-only': textOnly }]} data-node={nodeId(graph, project.id)}>
+  {!textOnly && <Media project={project} graph={graph} />}
+  <div class="body">
+    {kicker(graph, project.id) && <p class="meta">{kicker(graph, project.id)}</p>}
+    <h3 class="claim"><a href={`/research/${project.id}/`}>{project.claim}</a></h3>
+    {project.status && <p class="meta status">{project.status}</p>}
+    {lead && project.claim.length <= 110 && <p class="desc">{project.summary}</p>}
+    {project.result && <p class="result"><span class="meta">Result</span>{project.result}</p>}
+    {project.links.length > 0 && <div class="links">{project.links.map(link => <a href={link.href}>{link.label}{link.href.startsWith('https:') ? ' ↗' : ''}</a>)}</div>}
+  </div>
+</article>

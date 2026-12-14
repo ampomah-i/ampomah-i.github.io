@@ -1,0 +1,132 @@
+# Publication facts migrated from Hugo and the CV; equal contributions from the CV.
+- id: hold-em-fold-em-2023
+  title: "Hold 'em and Fold 'em: Towards Human-Scale, Feedback-Controlled Soft Origami Robots"
+  authors:
+    - Immanuel Ampomah Mensah
+    - Jessica Healey
+    - Celina Wu
+    - Andrea Lacunza
+    - Nathaniel Hanson
+    - Kristen Dorsey
+  venue: arXiv preprint
+  year: 2023
+  status: preprint
+  source: manual
+- id: hri2027-vla-interventions
+  title: When and Why People Intervene in VLA Robot Failures
+  authors:
+    - Aaquib Tabrez
+    - Trontour Wang
+    - Krish Pai
+    - Immanuel Ampomah Mensah
+    - Haruki Nishimura
+    - Masha Itkina
+    - Leticia Priebe Rocha
+    - Mark Zolotas
+    - Hadas Kress-Gazit
+    - Guy Hoffman
+  venue: ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027)
+  year: 2027
+  status: to appear
+  source: manual
+- id: npj-robotics-2026
+  title: A 3D-printed, multi-degree of freedom soft origami robot arm
+  authors:
+    - Immanuel Ampomah Mensah
+    - O. Lewis
+    - J. Allen
+    - A. Vadivel
+    - Celina Wu
+    - Andrea Lacunza
+    - Nathaniel Hanson
+    - Kristen L. Dorsey
+  venue: npj Robotics
+  year: 2026
+  status: published
+  source: manual
+  doi: 10.1038/s44182-026-00103-1
+  details: 4(1)
+- id: preprint
+  title: "Controlling the fold: proprioceptive feedback in a soft origami robot"
+  authors:
+    - Nathaniel Hanson
+    - Immanuel Mensah
+    - Sonia Roberts
+    - Jessica Healey
+    - Celina Wu
+    - Kristen Dorsey
+  venue: Frontiers in Robotics and AI
+  year: 2024
+  status: published
+  source: manual
+  doi: 10.3389/frobt.2024.1396082
+  details: 11:1396082
+  equalContribution:
+    - Nathaniel Hanson
+    - Immanuel Mensah
+    - Sonia Roberts
+- id: robosoft-2025
+  title: Wireless Capacitive Measurement Board for Wearable or Proprioceptive Applications
+  authors:
+    - Immanuel Mensah
+    - Damla Leblebicioglu
+    - Kristen L. Dorsey
+  venue: IEEE 8th International Conference on Soft Robotics (RoboSoft 2025), Lausanne, Switzerland
+  year: 2025
+  status: published
+  source: manual
+- id: sensors-2024
+  title: Soft Capacitive Sensor and Wearable Sleeve Towards Measuring Fluid Retention
+  authors:
+    - Damla Leblebicioglu
+    - Henry Gao
+    - Immanuel Mensah
+    - Muhammad Saad Khan
+    - Kristen L. Dorsey
+  venue: IEEE SENSORS 2024, Kobe, Japan
+  year: 2024
+  status: published
+  source: manual
+- id: thri-vla-failures
+  title: How People Perceive Different VLA Robot Failures
+  authors:
+    - Aaquib Tabrez
+    - Krish Pai
+    - Trontour Wang
+    - Zhanxin Wu
+    - Immanuel Ampomah Mensah
+    - Andrew Violette
+    - Haruki Nishimura
+    - Masha Itkina
+    - Leticia Priebe Rocha
+    - Mark Zolotas
+    - Hadas Kress-Gazit
+    - Guy Hoffman
+  venue: ACM Transactions on Human-Robot Interaction
+  year: 2026
+  status: to appear
+  source: manual
+- id: transducers-2025
+  title: Capacitive Sensor Design for Soft Robots and Smart Garments
+  authors:
+    - Damla Leblebicioglu
+    - Immanuel Mensah
+    - J. Allen
+    - A. Vadivel
+    - Nathaniel Hanson
+    - Kristen L. Dorsey
+  venue: 23rd International Conference on Solid-State Sensors, Actuators and Microsystems (Transducers
+    2025), Orlando, FL
+  year: 2025
+  status: published
+  source: manual
+- id: specola-2026
+  title: "SPECOLA: A Tool for Specification Driven Robot Evaluation"
+  authors:
+    - Immanuel Ampomah Mensah
+    - Hadas Kress-Gazit
+  venue: arXiv preprint arXiv:2610.35730
+  year: 2026
+  status: preprint
+  doi: 10.48550/arXiv.2610.35730
+  source: manual

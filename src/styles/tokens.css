@@ -1,0 +1,48 @@
+:root {
+  /* colour: dark surfaces */
+  --ground: #1e1e1e;          /* pane, hero, local graph, 404 */
+  --ground-raised: #262626;
+  --node: #b3b3b3;
+  --node-featured: #ededed;
+  --edge: #6a6a6a;
+  --limb: #4a4a4a;
+  --dust: #9a9a9a;
+  --warn: #ff8a65;
+  --accent: #a88bfa;          /* highlight on dark */
+  --accent-edge: #8b6cef;     /* highlighted edge */
+  --hero-ink: #f2f2f2;
+  --hero-ink-2: #c2c2c2;
+  --hero-ink-3: #a0a0a0;
+  /* colour: light surfaces */
+  --page: #f7f6f2;
+  --card: #ffffff;
+  --ink: #1b1a19;
+  --ink-2: #45423d;
+  --ink-3: #635f58;
+  --rule: #dedbd3;
+  --rule-strong: #1b1a19;
+  --accent-ink: #5f43c9;      /* accent on light: result bar, hover, focus ring */
+  --accent-wash: #ece8fb;     /* lit row, :target row */
+  /* type families */
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: Newsreader, "Iowan Old Style", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  /* type scale (font shorthand: weight size/line-height family) */
+  --t-display: 500 clamp(38px, 3.4vw, 50px)/1.02 var(--serif);
+  --t-h1: 500 clamp(34px, 3.6vw, 52px)/1.05 var(--serif);
+  --t-claim-lead: 400 clamp(22px, 1.8vw, 26px)/1.16 var(--serif);
+  --t-claim: 400 21px/1.18 var(--serif);
+  --t-lede: 400 clamp(17px, 1.25vw, 18px)/1.45 var(--sans);
+  --t-body: 400 16px/1.55 var(--sans);
+  --t-small: 400 14px/1.5 var(--sans);
+  --t-title: 600 15px/1.35 var(--sans);
+  --t-meta: 400 11.5px/1.45 var(--mono);
+  /* spacing scale */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px;
+  --s6: 32px; --s7: 40px; --s8: 56px; --s9: 72px; --s10: 96px;
+  /* layout */
+  --gutter: 56px;             /* 40px below 1280, 32px below 1100, 20px below 768 */
+  --radius: 8px;
+  --pane: clamp(400px, 37vw, 540px);
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}

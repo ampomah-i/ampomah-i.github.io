@@ -1,0 +1,631 @@
+{
+ "gpu": "Google Inc. (NVIDIA Corporation) | ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5090/PCIe/SSE2, OpenGL 4.5.0)",
+ "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+ "monitor": [
+  {
+   "vp": "768x1024",
+   "url": "/",
+   "w": 299.1,
+   "h": 168,
+   "wrapW": 299.109375,
+   "sw": 299,
+   "cw": 299,
+   "clipped": [],
+   "overlapHead": 81,
+   "overlapFoot": 103,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "780x1024",
+   "url": "/",
+   "w": 304.4,
+   "h": 171,
+   "wrapW": 304.4375,
+   "sw": 304,
+   "cw": 304,
+   "clipped": [],
+   "overlapHead": 87,
+   "overlapFoot": 108,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "820x1024",
+   "url": "/",
+   "w": 322.2,
+   "h": 181,
+   "wrapW": 322.21875,
+   "sw": 322,
+   "cw": 322,
+   "clipped": [],
+   "overlapHead": 104,
+   "overlapFoot": 126,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "840x1024",
+   "url": "/",
+   "w": 331.1,
+   "h": 186,
+   "wrapW": 331.109375,
+   "sw": 331,
+   "cw": 331,
+   "clipped": [],
+   "overlapHead": 113,
+   "overlapFoot": 135,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "376x800",
+   "url": "/",
+   "w": 321,
+   "h": 181,
+   "wrapW": 321,
+   "sw": 321,
+   "cw": 321,
+   "clipped": [],
+   "overlapHead": 103,
+   "overlapFoot": 125,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "340x700",
+   "url": "/",
+   "w": 285,
+   "h": 160,
+   "wrapW": 285,
+   "sw": 285,
+   "cw": 285,
+   "clipped": [],
+   "overlapHead": 67,
+   "overlapFoot": 89,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "800x1024",
+   "url": "/",
+   "w": 313.3,
+   "h": 176,
+   "wrapW": 313.328125,
+   "sw": 313,
+   "cw": 313,
+   "clipped": [],
+   "overlapHead": 96,
+   "overlapFoot": 117,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "900x1024",
+   "url": "/",
+   "w": 357.8,
+   "h": 201,
+   "wrapW": 357.765625,
+   "sw": 358,
+   "cw": 358,
+   "clipped": [],
+   "overlapHead": 119,
+   "overlapFoot": 38,
+   "headFs": "12px",
+   "labs": "block"
+  },
+  {
+   "vp": "1023x768",
+   "url": "/",
+   "w": 412.4,
+   "h": 232,
+   "wrapW": 412.4375,
+   "sw": 412,
+   "cw": 412,
+   "clipped": [],
+   "overlapHead": 174,
+   "overlapFoot": 92,
+   "headFs": "12px",
+   "labs": "block"
+  },
+  {
+   "vp": "1024x768",
+   "url": "/",
+   "w": 235.1,
+   "h": 150,
+   "wrapW": 235.109375,
+   "sw": 235,
+   "cw": 235,
+   "clipped": [],
+   "overlapHead": 17,
+   "overlapFoot": 39,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "1100x800",
+   "url": "/",
+   "w": 294,
+   "h": 165,
+   "wrapW": 294,
+   "sw": 294,
+   "cw": 294,
+   "clipped": [],
+   "overlapHead": 76,
+   "overlapFoot": 98,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "1280x720",
+   "url": "/",
+   "w": 335.7,
+   "h": 189,
+   "wrapW": 335.6875,
+   "sw": 336,
+   "cw": 336,
+   "clipped": [],
+   "overlapHead": 118,
+   "overlapFoot": 139,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "1440x900",
+   "url": "/",
+   "w": 387.3,
+   "h": 218,
+   "wrapW": 387.3125,
+   "sw": 387,
+   "cw": 387,
+   "clipped": [],
+   "overlapHead": 149,
+   "overlapFoot": 67,
+   "headFs": "12px",
+   "labs": "block"
+  },
+  {
+   "vp": "390x844",
+   "url": "/",
+   "w": 335,
+   "h": 188,
+   "wrapW": 335,
+   "sw": 335,
+   "cw": 335,
+   "clipped": [],
+   "overlapHead": 117,
+   "overlapFoot": 139,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "360x740",
+   "url": "/",
+   "w": 305,
+   "h": 172,
+   "wrapW": 305,
+   "sw": 305,
+   "cw": 305,
+   "clipped": [],
+   "overlapHead": 87,
+   "overlapFoot": 109,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "320x640",
+   "url": "/",
+   "w": 265,
+   "h": 150,
+   "wrapW": 265,
+   "sw": 265,
+   "cw": 265,
+   "clipped": [],
+   "overlapHead": 47,
+   "overlapFoot": 69,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "768x1024",
+   "url": "/research/",
+   "w": 299.1,
+   "h": 168,
+   "wrapW": 299.109375,
+   "sw": 299,
+   "cw": 299,
+   "clipped": [],
+   "overlapHead": 81,
+   "overlapFoot": 103,
+   "headFs": "11px",
+   "labs": "none"
+  },
+  {
+   "vp": "1024x768",
+   "url": "/research/",
+   "w": 412.9,
+   "h": 232,
+   "wrapW": 412.875,
+   "sw": 413,
+   "cw": 413,
+   "clipped": [],
+   "overlapHead": 174,
+   "overlapFoot": 93,
+   "headFs": "12px",
+   "labs": "block"
+  },
+  {
+   "vp": "768x1024",
+   "url": "/research/specola/",
+   "w": 689,
+   "h": 388,
+   "wrapW": 689,
+   "sw": 689,
+   "cw": 689,
+   "clipped": [],
+   "overlapHead": 405,
+   "overlapFoot": 315,
+   "headFs": "14px",
+   "labs": "block"
+  },
+  {
+   "vp": "320x640",
+   "url": "/research/specola/",
+   "w": 266.7,
+   "h": 150,
+   "wrapW": 266.65625,
+   "sw": 267,
+   "cw": 267,
+   "clipped": [],
+   "overlapHead": 49,
+   "overlapFoot": 70,
+   "headFs": "11px",
+   "labs": "none"
+  }
+ ],
+ "tiles": [
+  [
+   "Runtime verification: right 167 of 208",
+   "Signal Temporal Logic: right 178 of 208",
+   "Python: right 104 of 208",
+   "ROS 2: right 100 of 208"
+  ],
+  [
+   "Planning and control: right 170 of 208",
+   "Proprioceptive sensing: right 182 of 208",
+   "Soft robotics: right 132 of 208",
+   "Frontiers in Robotics an…: right 194 of 208",
+   "+ 2 more: right 114 of 208"
+  ]
+ ],
+ "rowHover": {
+  "color": "rgb(95, 67, 201)",
+  "deco": "underline rgb(95, 67, 201)",
+  "rowBg": "rgb(236, 232, 251)"
+ },
+ "cardHover": {
+  "color": "rgb(95, 67, 201)",
+  "bg": "rgb(236, 232, 251)",
+  "lit": true,
+  "litNodes": 5
+ },
+ "pubHover": {
+  "lit": [
+   "soft-origami-robots",
+   "npj-robotics-2026"
+  ],
+  "nodes": 2
+ },
+ "indexCards": [
+  {
+   "img": [
+    262,
+    163.8
+   ],
+   "natural": [
+    480,
+    300
+   ],
+   "metaTop": 176,
+   "imgTop": 1500,
+   "divGap": "12px",
+   "align": "start"
+  },
+  {
+   "img": [
+    262,
+    163.8
+   ],
+   "natural": [
+    480,
+    300
+   ],
+   "metaTop": 176,
+   "imgTop": 1500,
+   "divGap": "12px",
+   "align": "start"
+  },
+  {
+   "img": [
+    262,
+    163.8
+   ],
+   "natural": [
+    480,
+    300
+   ],
+   "metaTop": 176,
+   "imgTop": 1500,
+   "divGap": "12px",
+   "align": "start"
+  },
+  {
+   "img": [
+    262,
+    163.8
+   ],
+   "natural": [
+    480,
+    300
+   ],
+   "metaTop": 176,
+   "imgTop": 1500,
+   "divGap": "12px",
+   "align": "start"
+  }
+ ],
+ "measurement": {
+  "asideTop": 421,
+  "proseTop": 421,
+  "statusBottom": 421
+ },
+ "focus": [
+  "Specola top=593 inView=true z=1.00",
+  "rtamt4ros2 top=536 inView=true z=0.99",
+  "Soft origami robots top=575 inView=true z=1.00",
+  "Formal methods game top=372 inView=true z=0.62",
+  "Autonomous drone racing top=493 inView=true z=0.96",
+  "npj Robotics 2026 top=572 inView=true z=1.00",
+  "Frontiers in Robotics and AI 2 top=620 inView=true z=0.99",
+  "RoboSoft 2025 top=740 inView=true z=0.77",
+  "Transducers 2025 top=620 inView=true z=0.98",
+  "IEEE SENSORS 2024 top=704 inView=true z=0.88",
+  "THRI top=629 inView=true z=0.98",
+  "HRI 2027 top=563 inView=true z=1.00",
+  "Specola (arXiv 2026) top=613 inView=true z=0.99",
+  "Measurement selection top=549 inView=true z=1.00"
+ ],
+ "focusN": 49,
+ "sizes": {
+  "home 1920x1080": {
+   "sw": 1905,
+   "iw": 1920,
+   "panePos": "sticky",
+   "paneH": 1080,
+   "R": 231.64544845410165,
+   "labels": 6,
+   "scrollRight": 1512,
+   "wide": []
+  },
+  "home 2560x1440": {
+   "sw": 2545,
+   "iw": 2560,
+   "panePos": "sticky",
+   "paneH": 1440,
+   "R": 231.64544845410165,
+   "labels": 6,
+   "scrollRight": 1512,
+   "wide": []
+  },
+  "specola 1920x1080": {
+   "sw": 1905,
+   "iw": 1920,
+   "panePos": null,
+   "R": null,
+   "labels": 0,
+   "wide": []
+  },
+  "home 1280x680": {
+   "sw": 1265,
+   "iw": 1280,
+   "panePos": "sticky",
+   "paneH": 680,
+   "R": 159.08983144889817,
+   "labels": 6,
+   "scrollRight": 1265,
+   "wide": []
+  },
+  "home 1366x650": {
+   "sw": 1351,
+   "iw": 1366,
+   "panePos": "sticky",
+   "paneH": 650,
+   "R": 155.829326040647,
+   "labels": 6,
+   "scrollRight": 1351,
+   "wide": []
+  },
+  "home 1280x600": {
+   "sw": 1265,
+   "iw": 1280,
+   "panePos": "sticky",
+   "paneH": 600,
+   "R": 120.80132757218716,
+   "labels": 5,
+   "scrollRight": 1265,
+   "wide": []
+  },
+  "home 1280x560": {
+   "sw": 1265,
+   "iw": 1280,
+   "panePos": "sticky",
+   "paneH": 560,
+   "R": 101.65707563383165,
+   "labels": 5,
+   "scrollRight": 1265,
+   "wide": []
+  },
+  "home 1280x559": {
+   "sw": 1265,
+   "iw": 1280,
+   "panePos": "relative",
+   "paneH": 700,
+   "R": 142.17409008774183,
+   "labels": 6,
+   "scrollRight": 1265,
+   "wide": []
+  },
+  "research 1100x800": {
+   "sw": 1085,
+   "iw": 1100,
+   "panePos": null,
+   "R": null,
+   "labels": 0,
+   "wide": []
+  },
+  "research 1099x800": {
+   "sw": 1084,
+   "iw": 1099,
+   "panePos": null,
+   "R": null,
+   "labels": 0,
+   "wide": []
+  },
+  "home 1440x800": {
+   "sw": 1425,
+   "iw": 1440,
+   "panePos": "sticky",
+   "paneH": 800,
+   "R": 201.1324034791461,
+   "labels": 6,
+   "scrollRight": 1425,
+   "wide": []
+  },
+  "home 1024x700": {
+   "sw": 1009,
+   "iw": 1024,
+   "panePos": "sticky",
+   "paneH": 700,
+   "R": 144.13338462205792,
+   "labels": 6,
+   "scrollRight": 1009,
+   "wide": []
+  },
+  "home 1100x800": {
+   "sw": 1085,
+   "iw": 1100,
+   "panePos": "sticky",
+   "paneH": 800,
+   "R": 166.88961846909535,
+   "labels": 6,
+   "scrollRight": 1085,
+   "wide": []
+  },
+  "home 1099x800": {
+   "sw": 1084,
+   "iw": 1099,
+   "panePos": "sticky",
+   "paneH": 800,
+   "R": 167.8113333971475,
+   "labels": 6,
+   "scrollRight": 1084,
+   "wide": []
+  },
+  "home 1366x768": {
+   "sw": 1351,
+   "iw": 1366,
+   "panePos": "sticky",
+   "paneH": 768,
+   "R": 185.81700192846168,
+   "labels": 6,
+   "scrollRight": 1351,
+   "wide": []
+  },
+  "home 767x900": {
+   "sw": 752,
+   "iw": 767,
+   "panePos": "relative",
+   "paneH": 275.140625,
+   "R": 200.00556303888365,
+   "labels": 6,
+   "scrollRight": 752,
+   "wide": []
+  },
+  "home 320x640": {
+   "sw": 305,
+   "iw": 320,
+   "panePos": "relative",
+   "paneH": 460.8125,
+   "R": 200.00556303888365,
+   "labels": 6,
+   "scrollRight": 305,
+   "wide": []
+  },
+  "publications 320x640": {
+   "sw": 305,
+   "iw": 320,
+   "panePos": null,
+   "R": null,
+   "labels": 0,
+   "wide": []
+  },
+  "specola 320x640": {
+   "sw": 305,
+   "iw": 320,
+   "panePos": null,
+   "R": null,
+   "labels": 0,
+   "wide": []
+  },
+  "teaching 320x640": {
+   "sw": 305,
+   "iw": 320,
+   "panePos": null,
+   "R": null,
+   "labels": 0,
+   "wide": []
+  }
+ },
+ "targets": {
+  "/": [
+   "Autonomous drone racing 188x19"
+  ],
+  "/publications/": [
+   "Immanuel Ampomah Mensah 211x19",
+   "Google Scholar profile ↗ 163x17"
+  ],
+  "/research/specola/": [
+   "Immanuel Ampomah Mensah 211x19",
+   "All research 350x20"
+  ]
+ },
+ "touch": {
+  "horizontal": {
+   "dyawDeg": -36.8,
+   "dpitch": 0,
+   "scrolled": 0
+  },
+  "vertical": {
+   "dyawDeg": 7.8,
+   "dpitch": 0,
+   "scrolled": 145
+  }
+ },
+ "hash": {
+  "#about": {
+   "top": 361,
+   "sy": 1674,
+   "max": 1674
+  },
+  "#publications": {
+   "top": 0,
+   "sy": 1359,
+   "max": 1674
+  },
+  "#other": {
+   "top": 0,
+   "sy": 927,
+   "max": 1674
+  }
+ }
+}

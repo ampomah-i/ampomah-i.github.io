@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monitor figure (mockup)</title>
+<style>
+@@inc:base.css@@
+@@inc:monitor.css@@
+body { padding: 24px; }
+.sheet { display: grid; gap: 24px; max-width: 724px; margin: 0 auto; }
+.cap { font: var(--t-small); font-size: 13px; color: var(--ink-3); margin-top: 8px; }
+.w395 { width: 395px; } .w242 { width: 242px; }
+@media (max-width: 767px) { body { padding: 20px; } .w395 { width: 100%; } }
+</style>
+<div class="sheet">
+  <div>
+@@inc:p-monitor.html@@
+    <p class="cap">Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.</p>
+  </div>
+  <div class="w395">
+@@inc:p-monitor.html@@
+  </div>
+  <div class="w242">
+@@inc:p-monitor.html@@
+  </div>
+</div>
+<script>
+@@inc:monitor.js@@
+</script>
+</html>

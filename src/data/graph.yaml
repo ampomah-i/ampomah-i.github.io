@@ -1,0 +1,201 @@
+# Migrated from legacy/data/graph.yaml. Titles retain the original display labels.
+# Project and paper ids match their collection ids; links are undirected in neighbours().
+- id: runtime-verification
+  title: Runtime verification
+  kind: topic
+  links: []
+- id: signal-temporal-logic
+  title: Signal Temporal Logic
+  kind: topic
+  links:
+  - runtime-verification
+- id: robot-learning-evaluation
+  title: Robot learning evaluation
+  kind: topic
+  links:
+  - runtime-verification
+- id: failure-detection
+  title: Failure detection
+  kind: topic
+  links:
+  - runtime-verification
+- id: human-robot-interaction
+  title: Human-robot interaction
+  kind: topic
+  links:
+  - failure-detection
+- id: formal-methods-topic
+  title: Formal methods
+  kind: topic
+  links:
+  - signal-temporal-logic
+- id: planning-and-control
+  title: Planning and control
+  kind: topic
+  links:
+  - formal-methods-topic
+- id: optimization
+  title: Optimization
+  kind: topic
+  links:
+  - planning-and-control
+- id: soft-robotics
+  title: Soft robotics
+  kind: topic
+  links: []
+- id: proprioceptive-sensing
+  title: Proprioceptive sensing
+  kind: topic
+  links:
+  - soft-robotics
+- id: specola
+  title: Specola
+  kind: project
+  links:
+  - runtime-verification
+  - signal-temporal-logic
+  - robot-learning-evaluation
+  href: /research/specola/
+- id: rtamt4ros2
+  title: rtamt4ros2
+  kind: project
+  links:
+  - runtime-verification
+  - signal-temporal-logic
+  href: /research/rtamt4ros2/
+- id: soft-origami-robots
+  title: Soft origami robots
+  kind: project
+  links:
+  - soft-robotics
+  - proprioceptive-sensing
+  - planning-and-control
+  href: /research/soft-origami-robots/
+- id: formal-methods
+  title: Formal methods game
+  kind: project
+  links:
+  - formal-methods-topic
+  - planning-and-control
+  href: /research/formal-methods/
+- id: drone-racing
+  title: Autonomous drone racing
+  kind: project
+  links:
+  - planning-and-control
+  href: /research/drone-racing/
+- id: npj-robotics-2026
+  title: npj Robotics 2026
+  kind: paper
+  links:
+  - soft-origami-robots
+  href: /publications/#npj-robotics-2026
+- id: preprint
+  title: Frontiers in Robotics and AI 2024
+  kind: paper
+  links:
+  - soft-origami-robots
+  - proprioceptive-sensing
+  href: /publications/#preprint
+- id: robosoft-2025
+  title: RoboSoft 2025
+  kind: paper
+  links:
+  - proprioceptive-sensing
+  href: /publications/#robosoft-2025
+- id: transducers-2025
+  title: Transducers 2025
+  kind: paper
+  links:
+  - proprioceptive-sensing
+  href: /publications/#transducers-2025
+- id: sensors-2024
+  title: IEEE SENSORS 2024
+  kind: paper
+  links:
+  - proprioceptive-sensing
+  href: /publications/#sensors-2024
+- id: thri-vla-failures
+  title: THRI
+  kind: paper
+  links:
+  - human-robot-interaction
+  - failure-detection
+  href: /publications/#thri-vla-failures
+- id: hri2027-vla-interventions
+  title: HRI 2027
+  kind: paper
+  links:
+  - human-robot-interaction
+  - failure-detection
+  href: /publications/#hri2027-vla-interventions
+- id: python
+  title: Python
+  kind: skill
+  links:
+  - specola
+  - rtamt4ros2
+- id: pytorch
+  title: PyTorch
+  kind: skill
+  links: []
+- id: ros-2
+  title: ROS 2
+  kind: skill
+  links:
+  - rtamt4ros2
+  - drone-racing
+- id: mujoco
+  title: MuJoCo
+  kind: skill
+  links:
+  - specola
+- id: isaac-lab
+  title: Isaac Lab
+  kind: skill
+  links:
+  - specola
+- id: c-plus-plus
+  title: C++
+  kind: skill
+  links:
+  - drone-racing
+- id: cs-6758-deep-learning-for-robotics
+  title: CS 6758 Deep Learning for Robotics
+  kind: class
+  links:
+  - pytorch
+- id: cs-6156-runtime-verification
+  title: CS 6156 Runtime Verification
+  kind: class
+  links:
+  - runtime-verification
+- id: formal-methods-northeastern
+  title: Formal methods (Northeastern)
+  kind: class
+  links:
+  - formal-methods
+  - formal-methods-topic
+- id: me-7374-safe-control-and-estimation
+  title: ME 7374 Safe Control and Estimation
+  kind: class
+  links:
+  - planning-and-control
+  - soft-origami-robots
+- id: specola-2026
+  title: Specola (arXiv 2026)
+  kind: paper
+  href: /publications/#specola-2026
+  links:
+  - specola
+- id: measurement-selection
+  title: Measurement selection
+  kind: project
+  links:
+  - optimization
+  href: /research/measurement-selection/
+- id: bwsi-air-vehicle-racing
+  title: MIT BWSI Air Vehicle Racing
+  kind: class
+  links:
+  - drone-racing

@@ -1,0 +1,28 @@
+---
+import Base from '../../src/layouts/Base.astro';
+import Media from '../../src/components/Media.astro';
+import ResearchRow from '../../src/components/ResearchRow.astro';
+import type { Project } from '../../src/lib/schemas';
+const project: Project = {
+  id: 'clip-fixture', title: 'Clip fixture', tier: 'research',
+  claim: 'A generated square moves across a test frame.',
+  summary: 'A generated square moves across a test frame.', body: '', links: [],
+  video: { src: '/tiny.mp4', poster: '/poster.svg', full: '/tiny.mp4', cleared: true },
+};
+---
+<Base title="Clip fixture">
+  <main id="main" class="page">
+    <h1>Clip fixture</h1>
+    <p>This generated animation tests playback; it is not research footage.</p>
+    <div class="space"></div>
+    <section id="cleared"><h2>Cleared clip</h2><Media project={project} graph={[]} caption /></section>
+    <section id="uncleared"><h2>Uncleared clip</h2><Media project={{...project, video: {...project.video!, cleared: false}, image: {src: '/images/drone.jpg', alt: 'Drone platform'}}} graph={[]} caption /></section>
+    <section id="row"><h2>Research row</h2><ResearchRow project={project} graph={[]} /></section>
+    <div class="space"></div>
+  </main>
+</Base>
+<style>
+  main { max-width: 760px; padding: 20px; }
+  section { margin: 40px 0; }
+  .space { height: 110vh; }
+</style>

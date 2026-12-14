@@ -1,0 +1,33 @@
+---
+import { monitorFrame } from '../lib/monitor';
+import '../styles/monitor.css';
+interface Props { caption?: boolean }
+const { caption = false } = Astro.props;
+const frame = monitorFrame('b', 240);
+---
+<div class="monitor-wrap">
+  <figure class="monitor" role="img" aria-label="An online monitor on synthetic gripper distance shows a slip violating the requirement to stay under 5 cm for 4 seconds, with negative robustness."
+    data-monitor data-verdict={frame.verdict} data-rho-sign={frame.sign} data-rho={frame.rho} data-episode="b" data-state="static">
+    <div class="m-head"><span class="m-formula">G[0,4] (dist &lt; 0.05)</span><span class="m-verdict">{frame.verdict}</span></div>
+    <div class="m-plot">
+      <svg viewBox="0 0 400 160" preserveAspectRatio="none" aria-hidden="true">
+        <rect class="m-zone" x="0" y="4" width="400" height="46" />
+        <line class="m-thr" x1="0" y1="50" x2="400" y2="50" />
+        <line class="m-sep" x1="0" y1="102" x2="400" y2="102" />
+        <line class="m-zero" x1="0" y1="124.25" x2="400" y2="124.25" />
+        <g class="m-run">
+          <polyline class="m-sig" points={frame.signal} />
+          <polyline class="m-rho-pos" points={frame.positive} />
+          <polyline class="m-rho-neg" points={frame.negative} />
+          <line class="m-head-line" x1={frame.x} x2={frame.x} y1="0" y2="160" style="display: none" />
+        </g>
+      </svg>
+      <span class="m-lab sig">dist (m)</span><span class="m-lab thr">0.05</span><span class="m-lab rho">robustness ρ</span>
+    </div>
+    <figcaption class="m-foot"><span><b>Fig. 1</b> · <span class="wide">illustration, </span>synthetic<span class="wide"> data</span></span><span class="m-rho">{frame.readout}</span></figcaption>
+  </figure>
+  {caption && <p class="clip-cap">Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.</p>}
+</div>
+<script>
+  import './monitor.client';
+</script>

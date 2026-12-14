@@ -1,0 +1,7 @@
+---
+import Home from '../../src/pages/index.astro';
+import source from './graph-80.yaml?raw';
+import { parse } from 'yaml';
+const sphereGraph = parse(source);
+---
+<Home sphereGraph={sphereGraph} />

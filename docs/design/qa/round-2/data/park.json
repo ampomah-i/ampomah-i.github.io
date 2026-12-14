@@ -1,0 +1,108 @@
+{
+ "1440x900": {
+  "park": [
+   {
+    "fy": 0.35,
+    "frames": 1201,
+    "framesNodeUnderPointer": 0,
+    "nodes": [],
+    "framesLit": 0,
+    "stalledFrames": 0
+   },
+   {
+    "fy": 0.5,
+    "frames": 1201,
+    "framesNodeUnderPointer": 180,
+    "nodes": [
+     "python",
+     "specola"
+    ],
+    "framesLit": 0,
+    "stalledFrames": 0
+   },
+   {
+    "fy": 0.62,
+    "frames": 1201,
+    "framesNodeUnderPointer": 174,
+    "nodes": [
+     "transducers-2025",
+     "robot-learning-evaluation"
+    ],
+    "framesLit": 0,
+    "stalledFrames": 0
+   },
+   {
+    "fy": 0.75,
+    "frames": 1201,
+    "framesNodeUnderPointer": 0,
+    "nodes": [],
+    "framesLit": 0,
+    "stalledFrames": 0
+   }
+  ],
+  "directHover": {
+   "node": "soft-robotics",
+   "frames": 122,
+   "framesNodeUnderPointer": 122,
+   "nodes": [
+    "soft-robotics"
+   ],
+   "framesLit": 122,
+   "stalledFrames": 121
+  }
+ },
+ "1024x768": {
+  "park": [
+   {
+    "fy": 0.35,
+    "frames": 1201,
+    "framesNodeUnderPointer": 42,
+    "nodes": [
+     "hri2027-vla-interventions"
+    ],
+    "framesLit": 0,
+    "stalledFrames": 0
+   },
+   {
+    "fy": 0.5,
+    "frames": 1201,
+    "framesNodeUnderPointer": 241,
+    "nodes": [
+     "python",
+     "specola"
+    ],
+    "framesLit": 0,
+    "stalledFrames": 0
+   },
+   {
+    "fy": 0.62,
+    "frames": 1201,
+    "framesNodeUnderPointer": 219,
+    "nodes": [
+     "transducers-2025",
+     "robot-learning-evaluation"
+    ],
+    "framesLit": 0,
+    "stalledFrames": 0
+   },
+   {
+    "fy": 0.75,
+    "frames": 1201,
+    "framesNodeUnderPointer": 0,
+    "nodes": [],
+    "framesLit": 0,
+    "stalledFrames": 0
+   }
+  ],
+  "directHover": {
+   "node": "transducers-2025",
+   "frames": 122,
+   "framesNodeUnderPointer": 122,
+   "nodes": [
+    "transducers-2025"
+   ],
+   "framesLit": 122,
+   "stalledFrames": 121
+  }
+ }
+}

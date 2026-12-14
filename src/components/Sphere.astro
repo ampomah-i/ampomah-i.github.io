@@ -1,0 +1,48 @@
+---
+import type { GraphNode } from '../lib/graph';
+import { publicGraph, neighbours } from '../lib/graph';
+import { layoutOnSphere, orientToEquator, project, restingLabels } from '../lib/sphere';
+import { depth, dust, projectedNodes, restPitch, silhouette, type SphereData } from '../lib/sphere-view';
+import '../styles/sphere.css';
+interface Props { graph: GraphNode[]; featured: string[] }
+const graph = publicGraph(Astro.props.graph);
+const featured = new Set(Astro.props.featured);
+const weights = new Map(graph.map(n => [n.id, neighbours(graph, n.id).length + (featured.has(n.id) ? 10 : 0)]));
+const positions = orientToEquator(layoutOnSphere(graph, 400), weights);
+const nodes = graph.map(n => ({ id: n.id, title: n.title ?? n.id, kind: n.kind, href: n.href,
+  degree: neighbours(graph, n.id).length, featured: featured.has(n.id), position: positions.get(n.id)! }));
+const first = nodes.find(n => n.id === Astro.props.featured[0]) ?? [...nodes].sort((a, b) => b.degree - a.degree)[0];
+const ry0 = first ? Math.atan2(-first.position[0], first.position[2]) - 0.35 : 0;
+const indices = new Map(nodes.map((n, i) => [n.id, i]));
+const links = graph.flatMap((n, i) => n.links.map(id => [i, indices.get(id)!] as [number, number]));
+const data: SphereData = { nodes, links, ry0 };
+const view = { cx: 240, cy: 240, r: 200 };
+const points = projectedNodes(nodes, ry0, restPitch, view);
+const labels = restingLabels(points.map(p => ({ ...p, width: p.title.length * 7.1 })), {
+  view: { w: 480, h: 480 }, limb: { ...view, r: view.r * silhouette }, exclude: [], shown: new Set(),
+});
+---
+<div class="stage">
+  <svg class="sphere" viewBox="0 0 480 480" role="group" aria-label="Research connections on a sphere. Select a linked node to open its page.">
+    <defs><radialGradient id="sphere-light" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#383838" /><stop offset="0.55" stop-color="#262626" /><stop offset="1" stop-color="#191919" /></radialGradient></defs>
+    <circle class="s-ball" cx="240" cy="240" r={200 * silhouette} fill="url(#sphere-light)" />
+    <g class="s-dust" aria-hidden="true">{dust.map(p => {
+      const q = project(p, ry0, restPitch, view);
+      return <circle cx={q.x} cy={q.y} r={0.55 + 0.75 * depth(q.z)} opacity={0.1 + 0.5 * depth(q.z)} />;
+    })}</g>
+    <g class="s-links" aria-hidden="true">{links.map(([a, b]) => <line class="s-link" x1={points[a].x} y1={points[a].y} x2={points[b].x} y2={points[b].y} opacity={0.1 + 0.9 * depth((points[a].z + points[b].z) / 2)} />)}</g>
+    <g class="s-nodes">{points.map(p => {
+      const Tag = p.href ? 'a' : 'g';
+      return <Tag href={p.href} aria-label={p.href ? p.title : undefined}>
+        <g class:list={['s-node', { featured: p.featured }]} data-id={p.id} transform={`translate(${p.x},${p.y})`} opacity={0.16 + 0.84 * depth(p.z)}>
+          {p.featured && <circle class="s-ring" r={p.r + 3.5} />}
+          <circle class="s-dot" r={p.r} />
+          <circle class="s-hit" r="14" fill="transparent" />
+        </g>
+      </Tag>;
+    })}</g>
+    <g class="s-labels" aria-hidden="true">{points.map(p => <text class:list={['s-label', { featured: p.featured, show: labels.has(p.id) }]} data-id={p.id} x={labels.get(p.id)?.x ?? p.x} y={labels.get(p.id)?.y ?? p.y}>{p.title}</text>)}</g>
+  </svg>
+  <script type="application/json" data-sphere-data set:html={JSON.stringify(data).replaceAll('<', '\\u003c')} />
+</div>
+<script>import './sphere.client';</script>

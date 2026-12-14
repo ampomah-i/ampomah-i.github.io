@@ -1,0 +1,31 @@
+/* Monitor figure (addendum 1). A dark card in the 16:9 media slot. */
+/* Ported from docs/design/mockups/src/monitor.css. */
+.monitor-wrap { min-width: 0; }
+.monitor { container-type: inline-size; position: relative; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; aspect-ratio: 16 / 9; min-height: 150px; width: 100%;
+  background: var(--ground); border-radius: var(--radius); overflow: hidden; color: var(--hero-ink-2); font: 400 12px/1.3 var(--mono); }
+.monitor .m-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 12px 7px; }
+.monitor .m-formula { color: var(--hero-ink); white-space: nowrap; }
+.monitor .m-verdict { display: inline-flex; align-items: center; gap: 6px; color: var(--accent); white-space: nowrap; }
+.monitor .m-verdict::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.monitor[data-verdict="violated"] .m-verdict, .monitor[data-rho-sign="neg"] .m-rho { color: var(--warn); }
+.monitor .m-plot { position: relative; margin: 0 12px; border-top: 1px solid #3a3a3a; border-bottom: 1px solid #3a3a3a; min-height: 0; }
+.monitor svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.monitor svg * { vector-effect: non-scaling-stroke; fill: none; }
+.monitor .m-zone { fill: var(--warn); opacity: .08; }
+.monitor .m-thr { stroke: var(--warn); stroke-width: 1; stroke-dasharray: 4 3; opacity: .75; }
+.monitor .m-sep { stroke: #3a3a3a; stroke-width: 1; }
+.monitor .m-zero { stroke: var(--edge); stroke-width: 1; }
+.monitor .m-sig { stroke: #e2e2e2; stroke-width: 1.6; stroke-linejoin: round; }
+.monitor .m-rho-pos { stroke: var(--accent); stroke-width: 1.8; stroke-linejoin: round; }
+.monitor .m-rho-neg { stroke: var(--warn); stroke-width: 1.8; stroke-linejoin: round; }
+.monitor .m-head-line { stroke: #8a8a8a; stroke-width: 1; }
+.monitor .m-lab { position: absolute; font-size: 10.5px; color: var(--hero-ink-3); pointer-events: none; }
+.monitor .m-lab.sig { left: 4px; top: 3px; }
+.monitor .m-lab.thr { right: 4px; top: calc(31.25% - 15px); color: var(--warn); }
+.monitor .m-lab.rho { left: 4px; bottom: 3px; }
+.monitor .m-rho { color: var(--accent); font-variant-numeric: tabular-nums; }
+.monitor .m-foot { display: flex; justify-content: space-between; gap: 8px; padding: 6px 12px 8px; font-size: 10.5px; color: var(--hero-ink-3); white-space: nowrap; }
+.monitor .m-foot b { color: var(--hero-ink); font-weight: 400; }
+.monitor .m-run { transition: opacity .2s var(--ease); }
+@container (width < 340px) { .monitor .m-head { padding: 7px 10px 5px; font-size: 11px; } .monitor .m-plot { margin: 0 10px; } .monitor .m-lab, .monitor .m-foot .wide { display: none; } .monitor .m-foot { padding: 5px 10px 6px; } }
+@container (min-width: 600px) { .monitor .m-head { font-size: 14px; } .monitor .m-head { padding: 14px 18px 10px; } .monitor .m-plot { margin: 0 18px; } .monitor .m-lab { font-size: 12px; } .monitor .m-foot { padding: 9px 18px 12px; font-size: 12px; } }

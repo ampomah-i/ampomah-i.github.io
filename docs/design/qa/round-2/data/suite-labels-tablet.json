@@ -1,0 +1,515 @@
+{
+  "events": [
+    {
+      "id": "runtime-verification",
+      "shown": false,
+      "t": 1694.799999809265,
+      "duration": null
+    },
+    {
+      "id": "rtamt4ros2",
+      "shown": false,
+      "t": 1961.399999809265,
+      "duration": null
+    },
+    {
+      "id": "python",
+      "shown": true,
+      "t": 1961.399999809265,
+      "duration": null
+    },
+    {
+      "id": "optimization",
+      "shown": true,
+      "t": 2961.399999809265,
+      "duration": null
+    },
+    {
+      "id": "python",
+      "shown": false,
+      "t": 2961.399999809265,
+      "duration": 1000
+    },
+    {
+      "id": "signal-temporal-logic",
+      "shown": false,
+      "t": 4061.399999809265,
+      "duration": null
+    },
+    {
+      "id": "python",
+      "shown": true,
+      "t": 4061.399999809265,
+      "duration": 1100
+    },
+    {
+      "id": "robot-learning-evaluation",
+      "shown": false,
+      "t": 6361.2999998092655,
+      "duration": null
+    },
+    {
+      "id": "mujoco",
+      "shown": true,
+      "t": 6361.2999998092655,
+      "duration": null
+    },
+    {
+      "id": "formal-methods-topic",
+      "shown": false,
+      "t": 7177.899999809265,
+      "duration": null
+    },
+    {
+      "id": "formal-methods-northeastern",
+      "shown": true,
+      "t": 7177.899999809265,
+      "duration": null
+    },
+    {
+      "id": "python",
+      "shown": false,
+      "t": 9427.799999809266,
+      "duration": 5366.400000000001
+    },
+    {
+      "id": "specola-2026",
+      "shown": true,
+      "t": 9427.799999809266,
+      "duration": null
+    },
+    {
+      "id": "specola",
+      "shown": false,
+      "t": 10061.099999809265,
+      "duration": null
+    },
+    {
+      "id": "c-plus-plus",
+      "shown": true,
+      "t": 10077.799999809266,
+      "duration": null
+    },
+    {
+      "id": "specola-2026",
+      "shown": false,
+      "t": 10877.799999809266,
+      "duration": 1450
+    },
+    {
+      "id": "measurement-selection",
+      "shown": true,
+      "t": 10877.799999809266,
+      "duration": null
+    },
+    {
+      "id": "mujoco",
+      "shown": false,
+      "t": 13094.299999809266,
+      "duration": 6733
+    },
+    {
+      "id": "specola-2026",
+      "shown": true,
+      "t": 13110.999999809264,
+      "duration": 2233.199999999999
+    },
+    {
+      "id": "specola-2026",
+      "shown": false,
+      "t": 16677.599999809267,
+      "duration": 3566.600000000002
+    },
+    {
+      "id": "formal-methods-northeastern",
+      "shown": false,
+      "t": 16977.499999809264,
+      "duration": 9799.599999999999
+    },
+    {
+      "id": "transducers-2025",
+      "shown": true,
+      "t": 19194.099999809267,
+      "duration": null
+    },
+    {
+      "id": "soft-robotics",
+      "shown": true,
+      "t": 19227.399999809266,
+      "duration": null
+    },
+    {
+      "id": "proprioceptive-sensing",
+      "shown": true,
+      "t": 20810.699999809265,
+      "duration": null
+    },
+    {
+      "id": "transducers-2025",
+      "shown": false,
+      "t": 20810.699999809265,
+      "duration": 1616.5999999999985
+    },
+    {
+      "id": "measurement-selection",
+      "shown": false,
+      "t": 20877.399999809266,
+      "duration": 9999.6
+    },
+    {
+      "id": "bwsi-air-vehicle-racing",
+      "shown": true,
+      "t": 20877.399999809266,
+      "duration": null
+    },
+    {
+      "id": "soft-robotics",
+      "shown": false,
+      "t": 21094.099999809267,
+      "duration": 1866.7000000000007
+    },
+    {
+      "id": "npj-robotics-2026",
+      "shown": true,
+      "t": 22527.299999809264,
+      "duration": null
+    },
+    {
+      "id": "soft-robotics",
+      "shown": true,
+      "t": 24377.299999809264,
+      "duration": 3283.199999999997
+    },
+    {
+      "id": "c-plus-plus",
+      "shown": false,
+      "t": 24377.299999809264,
+      "duration": 14299.499999999998
+    },
+    {
+      "id": "drone-racing",
+      "shown": true,
+      "t": 24460.499999809264,
+      "duration": null
+    },
+    {
+      "id": "npj-robotics-2026",
+      "shown": false,
+      "t": 24460.499999809264,
+      "duration": 1933.2000000000007
+    },
+    {
+      "id": "proprioceptive-sensing",
+      "shown": false,
+      "t": 24893.799999809264,
+      "duration": 4083.0999999999985
+    },
+    {
+      "id": "transducers-2025",
+      "shown": true,
+      "t": 24893.799999809264,
+      "duration": 4083.0999999999985
+    },
+    {
+      "id": "soft-origami-robots",
+      "shown": true,
+      "t": 26627.199999809265,
+      "duration": null
+    },
+    {
+      "id": "transducers-2025",
+      "shown": false,
+      "t": 26627.199999809265,
+      "duration": 1733.4000000000015
+    },
+    {
+      "id": "npj-robotics-2026",
+      "shown": true,
+      "t": 28727.099999809267,
+      "duration": 4266.600000000002
+    },
+    {
+      "id": "bwsi-air-vehicle-racing",
+      "shown": false,
+      "t": 28727.099999809267,
+      "duration": 7849.700000000001
+    },
+    {
+      "id": "optimization",
+      "shown": false,
+      "t": 30526.999999809264,
+      "duration": 27565.6
+    },
+    {
+      "id": "c-plus-plus",
+      "shown": true,
+      "t": 30526.999999809264,
+      "duration": 6149.700000000001
+    },
+    {
+      "id": "drone-racing",
+      "shown": false,
+      "t": 30543.599999809267,
+      "duration": 6083.100000000002
+    },
+    {
+      "id": "ros-2",
+      "shown": true,
+      "t": 31043.599999809267,
+      "duration": null
+    },
+    {
+      "id": "drone-racing",
+      "shown": true,
+      "t": 31543.699999809265,
+      "duration": 1000.0999999999985
+    },
+    {
+      "id": "c-plus-plus",
+      "shown": false,
+      "t": 31543.699999809265,
+      "duration": 1016.7000000000007
+    },
+    {
+      "id": "drone-racing",
+      "shown": false,
+      "t": 33110.199999809265,
+      "duration": 1566.5
+    },
+    {
+      "id": "me-7374-safe-control-and-estimation",
+      "shown": true,
+      "t": 33110.199999809265,
+      "duration": null
+    },
+    {
+      "id": "ros-2",
+      "shown": false,
+      "t": 33676.799999809264,
+      "duration": 2633.199999999997
+    },
+    {
+      "id": "drone-racing",
+      "shown": true,
+      "t": 34026.89999980926,
+      "duration": 916.6999999999971
+    },
+    {
+      "id": "soft-robotics",
+      "shown": false,
+      "t": 34360.199999809265,
+      "duration": 9982.900000000001
+    },
+    {
+      "id": "ros-2",
+      "shown": true,
+      "t": 34360.199999809265,
+      "duration": 683.4000000000015
+    },
+    {
+      "id": "npj-robotics-2026",
+      "shown": false,
+      "t": 34610.199999809265,
+      "duration": 5883.0999999999985
+    },
+    {
+      "id": "proprioceptive-sensing",
+      "shown": true,
+      "t": 34743.49999980927,
+      "duration": 9849.700000000004
+    },
+    {
+      "id": "soft-robotics",
+      "shown": true,
+      "t": 38276.699999809265,
+      "duration": 3916.5
+    },
+    {
+      "id": "soft-origami-robots",
+      "shown": false,
+      "t": 38276.699999809265,
+      "duration": 11649.5
+    },
+    {
+      "id": "human-robot-interaction",
+      "shown": true,
+      "t": 38393.39999980926,
+      "duration": null
+    },
+    {
+      "id": "ros-2",
+      "shown": false,
+      "t": 38393.39999980926,
+      "duration": 4033.199999999997
+    },
+    {
+      "id": "drone-racing",
+      "shown": false,
+      "t": 38709.99999980927,
+      "duration": 4683.100000000006
+    },
+    {
+      "id": "hri2027-vla-interventions",
+      "shown": true,
+      "t": 38709.99999980927,
+      "duration": null
+    },
+    {
+      "id": "me-7374-safe-control-and-estimation",
+      "shown": false,
+      "t": 38893.299999809264,
+      "duration": 5783.0999999999985
+    },
+    {
+      "id": "ros-2",
+      "shown": true,
+      "t": 38993.39999980926,
+      "duration": 600
+    },
+    {
+      "id": "proprioceptive-sensing",
+      "shown": false,
+      "t": 39026.59999980927,
+      "duration": 4283.0999999999985
+    },
+    {
+      "id": "soft-robotics",
+      "shown": false,
+      "t": 39343.299999809264,
+      "duration": 1066.5999999999985
+    },
+    {
+      "id": "failure-detection",
+      "shown": true,
+      "t": 41159.89999980926,
+      "duration": null
+    },
+    {
+      "id": "formal-methods-topic",
+      "shown": true,
+      "t": 42493.199999809265,
+      "duration": 35315.3
+    },
+    {
+      "id": "rtamt4ros2",
+      "shown": true,
+      "t": 45342.99999980927,
+      "duration": 43381.600000000006
+    },
+    {
+      "id": "ros-2",
+      "shown": false,
+      "t": 45342.99999980927,
+      "duration": 6349.600000000006
+    },
+    {
+      "id": "formal-methods-topic",
+      "shown": false,
+      "t": 46626.299999809264,
+      "duration": 4133.0999999999985
+    },
+    {
+      "id": "ros-2",
+      "shown": true,
+      "t": 46626.299999809264,
+      "duration": 1283.2999999999956
+    },
+    {
+      "id": "human-robot-interaction",
+      "shown": false,
+      "t": 49576.199999809265,
+      "duration": 11182.800000000003
+    },
+    {
+      "id": "python",
+      "shown": true,
+      "t": 50042.89999980926,
+      "duration": 40615.1
+    },
+    {
+      "id": "runtime-verification",
+      "shown": true,
+      "t": 51342.799999809264,
+      "duration": 49648
+    },
+    {
+      "id": "python",
+      "shown": false,
+      "t": 51342.799999809264,
+      "duration": 1299.9000000000015
+    },
+    {
+      "id": "signal-temporal-logic",
+      "shown": true,
+      "t": 51959.39999980926,
+      "duration": 47898
+    },
+    {
+      "id": "ros-2",
+      "shown": false,
+      "t": 51959.39999980926,
+      "duration": 5333.0999999999985
+    },
+    {
+      "id": "hri2027-vla-interventions",
+      "shown": false,
+      "t": 53009.39999980926,
+      "duration": 14299.399999999994
+    },
+    {
+      "id": "python",
+      "shown": true,
+      "t": 53009.39999980926,
+      "duration": 1666.5999999999985
+    },
+    {
+      "id": "formal-methods-topic",
+      "shown": true,
+      "t": 53076.09999980927,
+      "duration": 6449.800000000003
+    },
+    {
+      "id": "specola",
+      "shown": true,
+      "t": 53375.99999980927,
+      "duration": 43314.9
+    },
+    {
+      "id": "python",
+      "shown": false,
+      "t": 54009.39999980926,
+      "duration": 1000
+    },
+    {
+      "id": "failure-detection",
+      "shown": false,
+      "t": 54775.99999980927,
+      "duration": 13616.100000000006
+    },
+    {
+      "id": "robot-learning-evaluation",
+      "shown": true,
+      "t": 56775.89999980926,
+      "duration": 50414.6
+    },
+    {
+      "id": "runtime-verification",
+      "shown": false,
+      "t": 61525.699999809265,
+      "duration": 10182.900000000001
+    },
+    {
+      "id": "rtamt4ros2",
+      "shown": false,
+      "t": 61792.39999980926,
+      "duration": 16449.399999999994
+    },
+    {
+      "id": "python",
+      "shown": true,
+      "t": 61792.39999980926,
+      "duration": 7783
+    }
+  ],
+  "rotation": 6.511494570000041
+}

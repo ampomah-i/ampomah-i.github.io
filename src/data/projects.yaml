@@ -1,0 +1,114 @@
+# Copy follows design spec 5.1 and mockups/src/p-other.html; Specola copy is owner supplied.
+- id: specola
+  figure: monitor
+  title: "Specola: specification-driven robot evaluation"
+  tier: research
+  year: 2026
+  claim: Success rate hides by what margin a robot succeeded. Specola monitors Signal Temporal Logic
+    specifications inside the simulator while a policy runs.
+  body: Specola is a tool for evaluating robot behaviors in simulation with respect to Signal Temporal
+    Logic specifications. It provides an interface for writing specifications over simulator
+    signals, and creates and manages the relevant monitors while a policy executes, through a Python
+    API and a command-line interface. An adapter interface connects new simulators, with adapters
+    for nine simulation environments and benchmarks, including LIBERO, RoboCasa, Isaac Lab and
+    RoboDojo.
+  links:
+    - label: Paper (arXiv)
+      href: https://arxiv.org/abs/2610.35730
+    - label: Code
+      href: https://github.com/specola-eval/specola
+  summary: Specola is a tool for evaluating robot behaviors in simulation with respect to Signal
+    Temporal Logic specifications.
+- id: rtamt4ros2
+  title: "rtamt4ros2: online STL monitoring for ROS 2"
+  tier: research
+  year: 2026
+  claim: Temporal-logic specifications, checked online against live ROS 2 topics.
+  body: A ROS 2 package for online Signal Temporal Logic monitoring over scalar topics, built on RTAMT.
+  links:
+    - label: Code
+      href: https://github.com/ampomah-i/rtamt4ros2
+  summary: rtamt4ros2 is an open-source ROS 2 package for online Signal Temporal Logic monitoring over
+    scalar topics, built on RTAMT.
+- id: soft-origami-robots
+  title: Soft origami robots
+  tier: research
+  year: 2026
+  claim: A soft origami robot that senses its own folds and holds position without a camera.
+  body: Origami-inspired soft actuators and arms with capacitive sensors patterned onto their folds,
+    so the robot can estimate its own shape and close the control loop without cameras. See the [npj
+    Robotics](/publications/#npj-robotics-2026) and [Frontiers in Robotics and
+    AI](/publications/#preprint) articles.
+  links:
+    - label: npj Robotics 2026
+      href: /publications/#npj-robotics-2026
+    - label: Frontiers in Robotics and AI 2024
+      href: /publications/#preprint
+  result: Position error under 3 mm up to 10 mm contraction on one unit; 1.7 mm and 6.1° on the
+    two-unit robot.
+  summary: Origami-inspired actuators and arms with capacitive sensors patterned onto their folds.
+- id: measurement-selection
+  title: Measurement selection by eigenvalue optimization
+  tier: research
+  claim: Eigenvalue optimization for measurement selection on problems with more than 100,000 variables.
+  summary: E-optimality criteria, budget constraints on size, weight and power, and convex relaxations with branch-and-cut.
+  status: Manuscript in preparation
+  body: Eigenvalue optimization and E-optimality criteria applied to large-scale measurement selection problems with more than 100,000 variables, where greedy algorithms scale poorly and are suboptimal. The framework takes additive budget constraints (size, weight, power) and heterogeneous sensing models through factor graphs. Convex relaxations with branch-and-cut give tight bounds, and solutions are extracted from the relaxed problems. A manuscript is in preparation.
+  links: []
+- id: formal-methods
+  title: Multi-agent pickup and delivery with temporal logic
+  tier: other
+  year: 2024
+  claim: A modular simulator with (SC)LTL specifications compiled to Büchi automata.
+  body: A modular simulator with (SC)LTL specifications compiled to Büchi automata.
+  links:
+    - label: Code
+      href: https://github.com/ampomah-i/formal_methods_final_project
+  summary: A modular simulator with (SC)LTL specifications compiled to Büchi automata.
+  context: Class project
+  image:
+    src: /images/projects/mapd.jpg
+    alt: Grid world with coloured pickup and drop-off cells
+- id: drone-racing
+  title: Autonomous drone racing
+  tier: other
+  year: 2024
+  yearText: 2024 to present
+  claim: Path following, AR tag detection and position estimation with ROS 2 and PX4.
+  body: Path following, AR tag detection and position estimation with ROS 2 and PX4.
+  links:
+    - label: Code
+      href: https://github.com/ampomah-i/vanguard_drone_autonomy_ws
+  summary: "The drone platform and course projects for Autonomous Air Vehicle Racing: ROS 2, PX4 and a Raspberry Pi companion computer."
+  context: Teaching · MIT BWSI
+  image:
+    src: /images/projects/drone.jpg
+    alt: Small drone on a netted course marked with AR tags
+- id: inverse-kinematics-origami-trunk
+  title: Path planning for a continuum origami robot
+  tier: other
+  year: 2024
+  claim: Safe motion planning with constant-curvature modeling and inverse kinematics.
+  body: Safe motion planning with constant-curvature modeling and inverse kinematics.
+  links:
+    - label: Code
+      href: https://github.com/ampomah-i/ME7374_Safe_Control_and_Estimation
+  summary: Safe motion planning with constant-curvature modeling and inverse kinematics.
+  context: Class project
+  image:
+    src: /images/projects/ik.jpg
+    alt: Plot of candidate arm shapes reaching around obstacles
+- id: autonomous-car-racing
+  title: Survey of autonomous racing strategies
+  tier: other
+  year: 2023
+  claim: A critique of a control-barrier-function racing strategy in dense traffic.
+  body: A critique of a control-barrier-function racing strategy in dense traffic.
+  links:
+    - label: Report
+      href: https://drive.google.com/file/d/1Vs3ecT0tnVZRbre-pIVtUmhUtzIryz8f/view?usp=sharing
+  summary: A critique of a control-barrier-function racing strategy in dense traffic.
+  context: Survey
+  image:
+    src: /images/projects/car.jpg
+    alt: Top-down plot of cars on an oval track
