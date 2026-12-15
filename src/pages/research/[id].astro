@@ -7,7 +7,7 @@ import Monitor from '../../components/Monitor.astro';
 import LocalGraph from '../../components/LocalGraph.astro';
 import PublicationRow from '../../components/PublicationRow.astro';
 import ProjectBody from '../../components/ProjectBody.astro';
-import { siteData, kicker } from '../../lib/site';
+import { siteData } from '../../lib/site';
 import { neighbours } from '../../lib/graph';
 export async function getStaticPaths() {
   const { projects } = await siteData();
@@ -17,27 +17,32 @@ const { project } = Astro.props;
 const { graph, publications } = await siteData();
 const paperIds = new Set(neighbours(graph, project.id).filter(n => n.kind === 'paper').map(n => n.id));
 const papers = publications.filter(p => paperIds.has(p.id));
+const links = project.links.filter(link => !papers.some(p => link.href === `/publications/#${p.id}`));
+const year = project.yearText ?? project.year;
+// The approved measurement selection paragraph already includes its claim and status.
+const standaloneBody = project.id === 'measurement-selection';
 ---
 <Base title={project.title} description={project.summary}>
   <div class="page">
     <Nav />
     <main id="main">
       <div class="page-head">
-        <p class="meta"><a href="/research/">Research</a> / {project.tier === 'other' ? project.context : kicker(graph, project.id) ?? project.context}{(project.yearText ?? project.year) && ` · ${project.yearText ?? project.year}`}</p>
-        <h1>{project.title}</h1><p class="lede">{project.claim}</p>
-        {project.status && <p class="meta status">{project.status}</p>}
+        <p class="meta"><a href="/research/">Research</a>{project.context && ` / ${project.context}`}{year && ` · ${year}`}</p>
+        <h1>{project.title}</h1>
+        {!standaloneBody && <p class="lede">{project.claim}</p>}
+        {!standaloneBody && project.status && <p class="meta status">{project.status}</p>}
       </div>
       <div class="cols">
         <div>
-          {(project.video?.cleared || project.figure || project.image) && <Media project={project} graph={graph} caption />}
-          {project.video?.cleared && project.figure === 'monitor' && <Monitor caption />}
-          {project.id === 'drone-racing' ? <ProjectBody body={project.summary} /> : project.body !== project.claim && <ProjectBody body={project.body} />}
-          {papers.length > 0 && <section class="work-publications"><div class="head"><h2>Publications from this work</h2></div><ol class="pubs">{papers.map(p => <PublicationRow publication={p} graph={graph} />)}</ol></section>}
+          <Media project={project} caption />
+          {project.result && <p class="result">{project.result}</p>}
+          {project.body && project.body !== project.claim && <ProjectBody body={project.body} />}
+          {project.figure === 'monitor' && <Monitor />}
+          {papers.length > 0 && <section class="work-publications"><div class="head"><h2>{papers.length === 1 ? 'Publication' : 'Publications'}</h2></div><ol class="pubs">{papers.map(p => <PublicationRow publication={p} graph={graph} />)}</ol></section>}
         </div>
         <aside>
-          {project.result && <p class="result"><span class="meta">Result</span>{project.result}</p>}
-          {project.links.length > 0 && <div class="block"><h2 class="meta">Links</h2><div class="links">{project.links.map(link => <a href={link.href}>{link.label}</a>)}</div></div>}
-          {graph.some(n => n.id === project.id) && <LocalGraph id={project.id} graph={graph} figureNumber={project.figure === 'monitor' ? 2 : 1} />}
+          {links.length > 0 && <div class="links">{links.map(link => <a href={link.href}>{link.label}</a>)}</div>}
+          <LocalGraph id={project.id} graph={graph} />
         </aside>
       </div>
     </main>

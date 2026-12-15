@@ -36,7 +36,7 @@ export function monitorFrame(name: Episode, index: number) {
     positive: p.robustness.slice(0, cut + 1).join(' '),
     negative: e.cross >= 0 && index >= e.cross ? p.robustness.slice(e.cross - 1, index + 1).join(' ') : '',
     x: x(index), rho: r.toFixed(3), sign: r < 0 ? 'neg' : 'pos',
-    verdict: r < 0 ? 'violated' : 'satisfied',
+    verdict: r <= 0 ? 'violated' : index === e.rho.length - 1 ? 'satisfied' : 'pending',
     readout: `ρ = ${r < 0 ? '−' : '+'}${Math.abs(r).toFixed(3)}`,
   };
 }

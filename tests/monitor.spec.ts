@@ -8,6 +8,7 @@ for (const route of routes) {
     });
     const page = await context.newPage();
     await page.goto(`http://127.0.0.1:4321${route}`);
+    await page.locator('.monitor-wrap summary').click();
     const card = page.locator('[data-monitor]');
     await card.scrollIntoViewIfNeeded();
     for (let i = 0; i < 2; i++) {
@@ -28,6 +29,7 @@ for (const route of routes) {
   test(`${route} monitor alternates with consistent verdicts and pauses off screen`, async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     await page.goto(route);
+    await page.locator('.monitor-wrap summary').click();
     const card = page.locator('[data-monitor]');
     await card.scrollIntoViewIfNeeded();
     await expect(card).toHaveAttribute('data-state', 'running');
@@ -41,6 +43,7 @@ for (const route of routes) {
       }
       return result;
     });
+    expect(samples[0].verdict).toBe('pending');
     const satisfied = samples.findIndex(s => s.verdict === 'satisfied');
     expect(satisfied).toBeGreaterThanOrEqual(0);
     expect(samples.findIndex(s => s.verdict === 'violated')).toBeGreaterThan(satisfied);
@@ -48,13 +51,14 @@ for (const route of routes) {
       expect(s.verdict === 'violated').toBe(s.sign === 'neg');
       expect(s.text).toBe(s.verdict);
       if (s.episode === 'a') expect(s.sign).toBe('pos');
+      if (s.episode === 'b') expect(s.verdict).not.toBe('satisfied');
     }
     // A shorter viewport exercises the real observer even on short pages,
     // without changing the DOM or mocking intersection events.
     if (page.viewportSize()!.height > 500) {
       await page.setViewportSize({ ...page.viewportSize()!, height: 400 });
     }
-    await page.evaluate(() => window.scrollTo({ top: document.body.scrollHeight, behavior: 'instant' }));
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
     await expect(card).not.toBeInViewport();
     await page.waitForTimeout(100);
     const before = await card.evaluate(el => el.outerHTML);
@@ -69,6 +73,7 @@ for (const route of routes) {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto(route);
     await page.evaluate(() => document.fonts.ready);
+    await page.locator('.monitor-wrap summary').click();
     const card = page.locator('[data-monitor]');
     await expect(card).toHaveAttribute('role', 'img');
     await expect(card).toHaveAttribute('aria-label', /synthetic/i);
@@ -92,17 +97,15 @@ test('four threads use compact rows, a text-only final row and teaching context'
   await page.evaluate(() => document.fonts.ready);
   const rows = page.locator('#research .thread');
   expect(await rows.evaluateAll(els => els.map(el => el.getAttribute('data-node')))).toEqual(['specola', 'rtamt4ros2', 'soft-origami-robots', 'measurement-selection']);
-  await expect(rows.first().locator('.desc')).toHaveCount(0);
+  await expect(rows.first().locator('.desc')).toHaveText(/^A tool /);
   await expect(page.locator('[data-monitor]')).toHaveCount(0);
   await expect(rows.first().locator('video')).toHaveAttribute('src', '/clips/specola-dashboard.mp4');
   await expect(rows.nth(2).locator('video')).toHaveAttribute('src', '/clips/origami.mp4');
   await expect(rows.last().locator('.media, svg, img, video')).toHaveCount(0);
   await expect(rows.last().locator('.status')).toHaveText('Manuscript in preparation');
-  await expect(rows.nth(2).locator('.result .meta')).toHaveCSS('display', 'inline');
+  await expect(rows.nth(2).locator('.result')).toContainText('1.7 mm and 6.1°');
   if (info.project.name !== 'phone') {
-    for (const row of [rows.nth(1), rows.nth(2)]) {
-      expect(await row.evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ')[0])).toBe('208px');
-    }
+    expect(await rows.nth(2).evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ')[0])).toBe('208px');
   }
   if (info.project.name === 'desktop') {
     const last = await rows.last().boundingBox();
@@ -112,30 +115,33 @@ test('four threads use compact rows, a text-only final row and teaching context'
     const clip = (await row.locator('[data-clip]').boundingBox())!;
     const bounds = (await row.boundingBox())!;
     expect(clip.width / clip.height).toBeCloseTo(16 / 9, 2);
+    if (info.project.name === 'phone') expect(clip.width).toBeCloseTo(bounds.width, 0);
     expect(clip.x).toBeGreaterThanOrEqual(bounds.x);
     expect(clip.x + clip.width).toBeLessThanOrEqual(bounds.x + bounds.width);
   }
-  for (const row of [rows.nth(1)]) {
-    await expect(row.locator('.graph-tile svg')).toHaveAttribute('viewBox', '0 0 240 135');
-    expect(await row.locator('.graph-tile [data-neighbour]').count()).toBeLessThanOrEqual(4);
-    await expect(row.locator('.graph-tile a')).toHaveCount(0);
-  }
-  await expect(page.locator('#other .sub')).toHaveText('Class and teaching projects');
+  await expect(rows.nth(1).locator('.media, svg, img, video')).toHaveCount(0);
+  await expect(rows.nth(1).locator('.claim a')).toHaveText('rtamt4ros2');
+  await expect(page.locator('#other h2')).toHaveText('Other projects');
   await expect(page.locator('.proj[data-node="drone-racing"] .meta')).toHaveText('Teaching · MIT BWSI · 2024 to present');
   await page.goto('/teaching/');
-  await expect(page.getByRole('link', { name: 'Drone platform and course projects' })).toHaveAttribute('href', '/research/drone-racing/');
+  await expect(page.getByRole('link', { name: 'Drone platform' })).toHaveAttribute('href', '/research/drone-racing/');
   await expect(page.locator('main')).toContainText('Lead instructor, MIT Beaver Works Summer Institute');
   await page.goto('/research/measurement-selection/');
   await expect(page.locator('.media, [data-monitor], .graph-tile')).toHaveCount(0);
-  await expect(page.locator('.status')).toHaveText('Manuscript in preparation');
-  await expect(page.locator('aside .figcap')).toContainText('Fig. 1.');
+  expect(await page.locator('main').innerText()).toMatch(/A manuscript is in preparation\./);
+  await expect(page.locator('aside [data-neighbour]')).toHaveText('Optimization');
   await page.goto('/research/specola/');
-  await expect(page.locator('aside .figcap')).toContainText('Fig. 2.');
-  await expect(page.locator('.media > .clip-cap')).toHaveText('Specola is a tool for evaluating robot behaviors in simulation with respect to Signal Temporal Logic specifications.');
-  await expect(page.locator('.monitor-wrap .clip-cap')).toHaveText('Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.');
-  await expect(page.locator('[data-monitor] .m-foot')).toContainText('Fig. 1');
+  await expect(page.locator('.media > .clip-cap')).toContainText('stack bowls in RoboDojo');
+  await expect(page.locator('.monitor-wrap')).toHaveJSProperty('open', false);
+  await expect(page.locator('[data-monitor]')).toBeHidden();
+  await expect(page.locator('[data-monitor]')).toHaveAttribute('data-state', 'static');
+  const toggle = page.locator('.monitor-wrap summary');
+  await expect(toggle).toContainText('synthetic example');
+  await toggle.focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('[data-monitor] .m-foot')).toContainText('synthetic data');
   expect((await page.locator('[data-monitor]').boundingBox())!.y).toBeGreaterThanOrEqual(
-    await page.locator('.media').evaluate(el => el.getBoundingClientRect().bottom));
+    await page.locator('.prose').evaluate(el => el.getBoundingClientRect().bottom));
 });
 
 test('visibility threshold and changing reduced-motion preference stop and resume playback', async ({ page }) => {
@@ -143,6 +149,7 @@ test('visibility threshold and changing reduced-motion preference stop and resum
   await page.setViewportSize({ ...page.viewportSize()!, height: 400 });
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto('/research/specola/');
+  await page.locator('.monitor-wrap summary').click();
   const card = page.locator('[data-monitor]');
   await card.scrollIntoViewIfNeeded();
   await expect(card).toHaveAttribute('data-state', 'running');

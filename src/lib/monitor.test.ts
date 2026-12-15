@@ -28,7 +28,9 @@ test('loop boundaries preserve samples, holds and the first negative verdict', (
     [9.2, 'b', 'hold', 240], [10.999, 'b', 'hold', 240],
     [11, 'a', 'running', 0],
   ] as const) assert.deepEqual(frameAt(time), { episode, state, index });
-  assert.equal(monitorFrame('b', 152).verdict, 'satisfied');
+  assert.equal(monitorFrame('a', 239).verdict, 'pending');
+  assert.equal(monitorFrame('a', 240).verdict, 'satisfied');
+  assert.equal(monitorFrame('b', 152).verdict, 'pending');
   assert.equal(monitorFrame('b', 153).verdict, 'violated');
   const final = monitorFrame('b', 240);
   assert.equal(final.readout, 'ρ = −0.042');

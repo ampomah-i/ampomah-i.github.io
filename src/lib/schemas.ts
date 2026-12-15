@@ -27,6 +27,7 @@ export const projectSchema = z.object({
   video: z.object({
     src: z.string().regex(/^\/(?!\/)[^\\\x00-\x20]+$/),
     poster: z.string().regex(/^\/(?!\/)[^\\\x00-\x20]+$/),
+    description: z.string().min(1).optional(),
     full: z.string().optional(),
     cleared: z.boolean(),
   }).optional(),

@@ -5,24 +5,24 @@ import Footer from '../components/Footer.astro';
 // Facts: ../cv/main.tex, Teaching Experience and Mentoring.
 // Syllabus: legacy/content/teaching/python/index.md frontmatter.
 const teaching = [
-  { dates: 'Aug 2024 to present', title: 'Lead instructor, MIT Beaver Works Summer Institute', body: 'Autonomous Air Vehicle Racing. Taught a five-week robotics curriculum to 33 high school students, covering ROS 2, perception, sensor fusion and autonomous UAV control. Students implemented SLAM and trajectory planning on drone systems.', syllabus: true },
-  { dates: 'Jan to Mar 2020', title: 'Robotics program lead, Lowell Boys and Girls Club', body: 'Led a LEGO Robotics program for middle and high school students. Mentored students preparing for FIRST LEGO League competitions.' },
-  { dates: 'Sep 2014 to May 2015', title: 'FIRST Robotics mentor, Northeastern University NUTrons', body: 'Guided a local FIRST Robotics Competition team in mechanical design, programming, robot construction and competition strategy.' },
+  { dates: 'Aug 2024 to present', title: 'Lead instructor, MIT Beaver Works Summer Institute', body: 'I redesigned the five-week Autonomous Air Vehicle Racing course and taught 33 high school students. They implemented SLAM and planned flight trajectories on drones using ROS 2.', syllabus: true },
+  { dates: 'Jan to Mar 2020', title: 'Robotics program lead, Lowell Boys and Girls Club', body: 'In the LEGO Robotics program, middle and high school students prepared for FIRST LEGO League competitions.' },
+  { dates: 'Sep 2014 to May 2015', title: 'FIRST Robotics mentor, Northeastern University NUTrons', body: 'I helped the team build and program its robot for the FIRST Robotics Competition.' },
 ];
 const mentoring = [
   { dates: 'Fall 2024', title: 'Julia Faubus, Northeastern University', body: 'Undergraduate project on an origami-based soft robotic gripper.' },
-  { dates: 'Summer 2024', title: 'Teaching assistants, Autonomous Air Vehicle Racing', body: 'Mentored Joshua Huang (NYU), Sakina Saidi (Bates College), Jake Pallogudis (Northeastern University), Sarah McMahon (Washington University in St. Louis) and Noreen Hossein (Northeastern University) at the Beaver Works Summer Institute.' },
+  { dates: 'Summer 2024', title: 'Teaching assistants, Autonomous Air Vehicle Racing', body: 'I mentored Joshua Huang (NYU), Sakina Saidi (Bates College), Jake Pallogudis (Northeastern University), Sarah McMahon (Washington University in St. Louis) and Noreen Hossein (Northeastern University) at the Beaver Works Summer Institute.' },
 ];
 // The owner has not supplied a courses list. Keep the section unrendered.
 const courses: { dates: string; title: string; body: string }[] = [];
 ---
-<Base title="Teaching">
+<Base title="Teaching" description="Immanuel Ampomah Mensah teaches Autonomous Air Vehicle Racing at MIT Beaver Works Summer Institute and has mentored students in FIRST Robotics.">
   <div class="page">
     <Nav />
     <main id="main" class="teaching-page">
-      <div class="page-head"><h1>Teaching</h1><p class="lede">I teach robotics through building, programming and testing robots, and mentor students on their projects.</p></div>
-      <section><div class="head"><h2>Teaching</h2></div>
-        <ol class="teaching-rows">{teaching.map(t => <li class="pub"><span class="meta">{t.dates}</span><div><h3 class="t">{t.title}</h3><p>{t.body}</p>{t.syllabus && <p><a href="/research/drone-racing/">Drone platform and course projects</a> · <a href="https://bwsi-uav.github.io/website/Syllabus.html">Course syllabus</a></p>}</div></li>)}</ol>
+      <div class="page-head"><h1>Teaching</h1></div>
+      <section><h2 class="sr-only">Teaching roles</h2>
+        <ol class="teaching-rows">{teaching.map(t => <li class="pub"><span class="meta">{t.dates}</span><div><h3 class="t">{t.title}</h3><p>{t.body}</p>{t.syllabus && <p><a href="/research/drone-racing/">Drone platform</a> · <a href="https://bwsi-uav.github.io/website/Syllabus.html">Course syllabus</a></p>}</div></li>)}</ol>
       </section>
       <section><div class="head"><h2>Mentoring</h2></div>
         <ol class="teaching-rows">{mentoring.map(t => <li class="pub"><span class="meta">{t.dates}</span><div><h3 class="t">{t.title}</h3><p>{t.body}</p></div></li>)}</ol>

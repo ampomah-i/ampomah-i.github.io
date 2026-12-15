@@ -23,7 +23,7 @@ const labels = restingLabels(points.map(p => ({ ...p, width: p.title.length * 7.
 });
 ---
 <div class="stage">
-  <svg class="sphere" viewBox="0 0 480 480" role="group" aria-label="Research connections on a sphere. Select a linked node to open its page.">
+  <svg class="sphere" viewBox="0 0 480 480" role="group" aria-label="Research projects and their connections to papers, topics, tools and courses.">
     <defs><radialGradient id="sphere-light" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#383838" /><stop offset="0.55" stop-color="#262626" /><stop offset="1" stop-color="#191919" /></radialGradient></defs>
     <circle class="s-ball" cx="240" cy="240" r={200 * silhouette} fill="url(#sphere-light)" />
     <g class="s-dust" aria-hidden="true">{dust.map(p => {

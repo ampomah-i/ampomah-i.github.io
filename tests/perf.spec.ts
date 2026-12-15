@@ -15,6 +15,7 @@ for (const graph of ['real', '80']) for (const rate of [1, 4]) for (const activi
     if (activity !== 'monitor' && info.project.name !== 'phone') await expect(sphere).toHaveAttribute('data-mounted', 'true');
     const monitor = page.locator('[data-monitor]');
     if (activity === 'monitor') {
+      await page.locator('.monitor-wrap summary').click();
       await monitor.scrollIntoViewIfNeeded();
       await expect(monitor).toHaveAttribute('data-state', 'running');
       // Include episode B's negative trace and verdict transition, not only A.

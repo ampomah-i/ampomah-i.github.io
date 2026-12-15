@@ -15,8 +15,8 @@ const project: Project = {
     <h1>Clip fixture</h1>
     <p>This generated animation tests playback; it is not research footage.</p>
     <div class="space"></div>
-    <section id="cleared"><h2>Cleared clip</h2><Media project={project} graph={[]} caption /></section>
-    <section id="uncleared"><h2>Uncleared clip</h2><Media project={{...project, video: {...project.video!, cleared: false}, image: {src: '/images/drone.jpg', alt: 'Drone platform'}}} graph={[]} caption /></section>
+    <section id="cleared"><h2>Cleared clip</h2><Media project={project} caption /></section>
+    <section id="uncleared"><h2>Uncleared clip</h2><Media project={{...project, video: {...project.video!, cleared: false}, image: {src: '/images/drone.jpg', alt: 'Drone platform'}}} caption /></section>
     <section id="row"><h2>Research row</h2><ResearchRow project={project} graph={[]} /></section>
     <div class="space"></div>
   </main>

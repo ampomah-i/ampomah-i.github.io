@@ -71,7 +71,11 @@ for (const [url, heading, current] of pages) test(`${url} reads without errors o
       expect(new URL((await video.getAttribute(attribute))!, page.url()).origin).toBe(new URL(page.url()).origin);
     }
   }
-  expect(await page.locator('body').innerText()).not.toMatch(/—|\b(very|clearly|significantly|obviously)\b/i);
+  const copy = await page.evaluate(() => [
+    document.body.innerText, document.title, document.querySelector<HTMLMetaElement>('meta[name="description"]')?.content,
+    ...[...document.querySelectorAll('[alt],[aria-label]')].map(el => el.getAttribute('alt') || el.getAttribute('aria-label')),
+  ].join(' '));
+  expect(copy).not.toMatch(/—|\b(very|clearly|significantly|obviously|corpus)\b/i);
   expect(errors).toEqual([]); expect(external).toEqual([]);
   for (const img of await page.locator('img').all()) {
     await expect(img).toHaveAttribute('alt', /\S/);
@@ -106,11 +110,12 @@ test('every public legacy content URL redirects to a live destination', async ({
 test('publication count, status, equal contribution and graph links', async ({ page }) => {
   await page.goto('/publications/');
   await expect(page.locator('.pub')).toHaveCount(publications.length);
-  await expect(page.locator('.lede')).toHaveText('Nine publications, newest first.');
+  await expect(page.locator('.pub')).toHaveCount(9);
+  await expect(page.getByRole('link', { name: 'Google Scholar' })).toBeVisible();
   await expect(page.locator('.pub').first().locator('.yr')).toHaveText('To appear');
   await expect(page.locator('#preprint .au')).toContainText('I. Ampomah Mensah*');
   await expect(page.locator('#preprint .au')).toContainText('(* equal contribution)');
-  await expect(page.locator('#specola-2026 .chip')).toHaveAttribute('href', '/research/specola/');
+  await expect(page.locator('#specola-2026 .project-link')).toHaveAttribute('href', '/research/specola/');
   await page.goto('/publications/#specola-2026');
   await expect(page.locator('#specola-2026')).toHaveCSS('background-color', 'rgb(236, 232, 251)');
 });
@@ -126,18 +131,19 @@ test('teaching uses factual content and hides unsupplied courses', async ({ page
 
 test('404 has a readable recovery path', async ({ page }) => {
   expect((await page.goto('/no-such-page/'))!.status()).toBe(404);
-  await expect(page.locator('h1')).toHaveText('This page is not in the graph.');
+  await expect(page.locator('h1')).toHaveText('Page not found');
   await page.getByRole('link', { name: 'Home', exact: true }).click();
   await expect(page).toHaveURL('/');
 });
 
-test('project thumbnails retain 8:5 proportions and topic kickers match the threads', async ({ page }) => {
+test('project thumbnails retain 8:5 proportions and row links name the work', async ({ page }) => {
   await page.goto('/');
   for (const image of await page.locator('.proj img').all()) {
     const bounds = await image.boundingBox();
     expect(bounds!.width / bounds!.height).toBeCloseTo(1.6, 1);
   }
-  await expect(page.locator('#research [data-node="soft-origami-robots"] .body > .meta')).toHaveText('Soft robotics');
+  await expect(page.locator('#research .claim a')).toHaveText(['Specola', 'rtamt4ros2', 'Soft origami robots', 'Measurement selection']);
+  await expect(page.locator('#research .desc').first()).toHaveText(/^A tool /);
   await expect(page.locator('#research .thread.lead')).toHaveCount(1);
   await expect(page.locator('#research .thread.compact')).toHaveCount(3);
 });

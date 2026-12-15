@@ -1,48 +1,43 @@
-# Copy follows design spec 5.1 and mockups/src/p-other.html; Specola copy is owner supplied.
+# The first four research projects appear on Home in this order.
 - id: specola
   figure: monitor
-  title: "Specola: a tool for specification-driven robot evaluation"
+  title: Specola
   tier: research
   year: 2026
-  claim: A tool that monitors Signal Temporal Logic specifications inside the simulator while a
-    policy runs, because success rate hides by what margin a robot succeeded.
-  body: Specola is a tool for evaluating robot behaviors in simulation with respect to Signal Temporal
-    Logic specifications. It provides an interface for writing specifications over simulator
-    signals, and creates and manages the relevant monitors while a policy executes, through a Python
-    API and a command-line interface. An adapter interface connects new simulators, with adapters
-    for nine simulation environments and benchmarks, including LIBERO, RoboCasa, Isaac Lab and
-    RoboDojo.
+  claim: A tool for checking Signal Temporal Logic specifications while a robot policy runs in simulation.
+  summary: Specola is a tool that measures how closely a robot meets each requirement during a simulation.
+  body: |
+    At the end of this run, all three bowls are stacked. The arms still need to return home. We built Specola to see which parts of a task a policy satisfies and by how much.
+
+    Before a run, Specola checks the specification against the objects and signals in the scene. It then runs a monitor for each matching object and reports its robustness, a signed margin for the specification.
+
+    You can run Specola from Python or the command line. Adapters cover nine simulation environments and benchmarks, including LIBERO, RoboCasa, Isaac Lab and RoboDojo.
   links:
     - label: Paper (arXiv)
       href: https://arxiv.org/abs/2610.35730
     - label: Code
       href: https://github.com/specola-eval/specola
-  summary: Specola is a tool for evaluating robot behaviors in simulation with respect to Signal
-    Temporal Logic specifications.
   video:
     src: /clips/specola-dashboard.mp4
     poster: /clips/specola-dashboard.jpg
+    description: Two robot arms stack bowls in RoboDojo. The dashboard tracks the margin for each requirement as the arms move.
     cleared: true
 - id: rtamt4ros2
-  title: "rtamt4ros2: online STL monitoring for ROS 2"
+  title: rtamt4ros2
   tier: research
   year: 2026
-  claim: Temporal-logic specifications, checked online against live ROS 2 topics.
-  body: A ROS 2 package for online Signal Temporal Logic monitoring over scalar topics, built on RTAMT.
+  claim: An open-source ROS 2 package that uses RTAMT to monitor scalar topics at different rates.
+  summary: rtamt4ros2 uses RTAMT to monitor scalar ROS 2 topics at different rates.
+  body: I use it to check several Signal Temporal Logic specifications at once. The monitors update as messages arrive on the topics.
   links:
     - label: Code
       href: https://github.com/ampomah-i/rtamt4ros2
-  summary: rtamt4ros2 is an open-source ROS 2 package for online Signal Temporal Logic monitoring over
-    scalar topics, built on RTAMT.
 - id: soft-origami-robots
   title: Soft origami robots
   tier: research
   year: 2026
-  claim: A soft origami robot that senses its own folds and holds position without a camera.
-  body: Origami-inspired soft actuators and arms with capacitive sensors patterned onto their folds,
-    so the robot can estimate its own shape and close the control loop without cameras. See the [npj
-    Robotics](/publications/#npj-robotics-2026) and [Frontiers in Robotics and
-    AI](/publications/#preprint) articles.
+  claim: Sensors on the folds let the robot hold its position without a camera.
+  body: We patterned capacitive sensors onto the folds of the actuator. As the folds move, the capacitance changes. The controller uses those measurements to estimate the shape of the robot and correct its position.
   links:
     - label: npj Robotics 2026
       href: /publications/#npj-robotics-2026
@@ -50,10 +45,11 @@
       href: /publications/#preprint
   result: Position error under 3 mm up to 10 mm contraction on one unit; 1.7 mm and 6.1° on the
     two-unit robot.
-  summary: Origami-inspired actuators and arms with capacitive sensors patterned onto their folds.
+  summary: A soft robot estimates its shape from capacitive sensors on its folds.
   video:
     src: /clips/origami.mp4
     poster: /clips/origami.jpg
+    description: The orange actuator bends and shortens, tilting the board on top.
     cleared: true
 - id: measurement-selection
   title: Measurement selection by eigenvalue optimization
@@ -67,31 +63,32 @@
   title: Multi-agent pickup and delivery with temporal logic
   tier: other
   year: 2024
-  claim: A modular simulator with (SC)LTL specifications compiled to Büchi automata.
-  body: A modular simulator with (SC)LTL specifications compiled to Büchi automata.
+  claim: In this grid simulator, agents pick up and deliver items according to (SC)LTL specifications compiled into Büchi automata.
+  body: ''
   links:
     - label: Code
       href: https://github.com/ampomah-i/formal_methods_final_project
-  summary: A modular simulator with (SC)LTL specifications compiled to Büchi automata.
+  summary: The simulator compiles (SC)LTL specifications into Büchi automata.
   context: Class project
   image:
     src: /images/projects/mapd.jpg
-    alt: Grid world with coloured pickup and drop-off cells
+    alt: Grid with colored pickup and drop-off cells
   video:
     src: /clips/mapd.mp4
     poster: /clips/mapd.jpg
+    description: Agents move between pickup and drop-off cells on the grid.
     cleared: true
 - id: drone-racing
   title: Autonomous drone racing
   tier: other
   year: 2024
   yearText: 2024 to present
-  claim: Path following, AR tag detection and position estimation with ROS 2 and PX4.
-  body: Path following, AR tag detection and position estimation with ROS 2 and PX4.
+  claim: I built this drone for the Autonomous Air Vehicle Racing course at MIT Beaver Works Summer Institute.
+  body: The drone uses ROS 2, a Raspberry Pi companion computer and a PX4 flight controller. Course projects cover AR tag detection, position estimation and path following.
   links:
     - label: Code
       href: https://github.com/ampomah-i/vanguard_drone_autonomy_ws
-  summary: "The drone platform and course projects for Autonomous Air Vehicle Racing: ROS 2, PX4 and a Raspberry Pi companion computer."
+  summary: I built a drone with a Raspberry Pi and a PX4 flight controller for the Autonomous Air Vehicle Racing course.
   context: Teaching · MIT BWSI
   image:
     src: /images/projects/drone.jpg
@@ -99,36 +96,38 @@
   video:
     src: /clips/drone.mp4
     poster: /clips/drone.jpg
+    description: Square AR tags mark the floor around the drone inside the netted course.
     cleared: true
 - id: inverse-kinematics-origami-trunk
   title: Path planning for a continuum origami robot
   tier: other
   year: 2024
-  claim: Safe motion planning with constant-curvature modeling and inverse kinematics.
-  body: Safe motion planning with constant-curvature modeling and inverse kinematics.
+  claim: I used inverse kinematics and a constant-curvature model to plan a path around obstacles.
+  body: ''
   links:
     - label: Code
       href: https://github.com/ampomah-i/ME7374_Safe_Control_and_Estimation
-  summary: Safe motion planning with constant-curvature modeling and inverse kinematics.
+  summary: I used inverse kinematics and a constant-curvature model to plan a path around obstacles.
   context: Class project
   image:
-    src: /images/projects/ik.jpg
-    alt: Plot of candidate arm shapes reaching around obstacles
+    src: /images/project/inverse-kinematics-origami-trunk/featured.png
+    alt: The dashed path connects the tips of several arm configurations around three circular obstacles.
 - id: autonomous-car-racing
   title: Survey of autonomous racing strategies
   tier: other
   year: 2023
-  claim: A critique of a control-barrier-function racing strategy in dense traffic.
-  body: A critique of a control-barrier-function racing strategy in dense traffic.
+  claim: My report examines how a racing strategy uses control barrier functions in dense traffic.
+  body: ''
   links:
     - label: Report
       href: https://drive.google.com/file/d/1Vs3ecT0tnVZRbre-pIVtUmhUtzIryz8f/view?usp=sharing
-  summary: A critique of a control-barrier-function racing strategy in dense traffic.
+  summary: My report examines how a racing strategy uses control barrier functions in dense traffic.
   context: Survey
   image:
     src: /images/projects/car.jpg
-    alt: Top-down plot of cars on an oval track
+    alt: Overhead plot of cars on an oval track
   video:
     src: /clips/car.mp4
     poster: /clips/car.jpg
+    description: The left plot shows the whole track. The right follows the red car through traffic.
     cleared: true

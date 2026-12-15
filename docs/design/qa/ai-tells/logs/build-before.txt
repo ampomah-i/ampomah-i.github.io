@@ -1,0 +1,64 @@
+
+> immanuel-ampomah-mensah-site@0.0.0 build
+> astro build && node scripts/check-drafts.mjs
+
+20:03:06 [content] Syncing content
+20:03:06 [content] Synced content
+20:03:06 [types] Generated 257ms
+20:03:06 [build] output: "static"
+20:03:06 [build] mode: "static"
+20:03:06 [build] directory: /home/cornell/verifiable_robotics_group/website/dist/
+20:03:06 [build] Collecting build info...
+20:03:06 [build] ✓ Completed in 276ms.
+20:03:06 [build] Building static entrypoints...
+20:03:06 [vite] ✓ built in 114ms
+20:03:06 [vite] ✓ built in 70ms
+20:03:06 [build] Rearranging server assets...
+
+ generating static routes 
+20:03:06   ├─ /404.html (+15ms) 
+20:03:06   ├─ /event/example/index.html (+2ms) 
+20:03:06   ├─ /event/index.html (+1ms) 
+20:03:06   ├─ /post/data-visualization/index.html (+11ms) 
+20:03:06   ├─ /post/get-started/index.html (+1ms) 
+20:03:06   ├─ /post/project-management/index.html (+0ms) 
+20:03:06   ├─ /post/second-brain/index.html (+0ms) 
+20:03:06   ├─ /post/teach-courses/index.html (+0ms) 
+20:03:06   ├─ /post/index.html (+0ms) 
+20:03:06   ├─ /project/autonomous_car_racing/index.html (+1ms) 
+20:03:06   ├─ /project/drone_racing/index.html (+0ms) 
+20:03:06   ├─ /project/formal_methods/index.html (+0ms) 
+20:03:06   ├─ /project/inverse_kinematics_origami_trunk/index.html (+0ms) 
+20:03:06   ├─ /project/rtamt4ros2/index.html (+0ms) 
+20:03:06   ├─ /project/soft_origami_robots/index.html (+0ms) 
+20:03:06   ├─ /project/specola/index.html (+0ms) 
+20:03:06   ├─ /project/index.html (+0ms) 
+20:03:06   ├─ /projects/index.html (+0ms) 
+20:03:06   ├─ /publication/hold-em-fold-em-2023/index.html (+0ms) 
+20:03:06   ├─ /publication/hri2027-vla-interventions/index.html (+0ms) 
+20:03:06   ├─ /publication/npj-robotics-2026/index.html (+0ms) 
+20:03:06   ├─ /publication/preprint/index.html (+0ms) 
+20:03:06   ├─ /publication/robosoft-2025/index.html (+0ms) 
+20:03:06   ├─ /publication/sensors-2024/index.html (+0ms) 
+20:03:06   ├─ /publication/thri-vla-failures/index.html (+0ms) 
+20:03:06   ├─ /publication/transducers-2025/index.html (+0ms) 
+20:03:06   ├─ /publication/index.html (+0ms) 
+20:03:06   ├─ /publications/index.html (+8ms) 
+20:03:06   ├─ /research/specola/index.html (+6ms) 
+20:03:06   ├─ /research/rtamt4ros2/index.html (+5ms) 
+20:03:06   ├─ /research/soft-origami-robots/index.html (+4ms) 
+20:03:06   ├─ /research/measurement-selection/index.html (+7ms) 
+20:03:06   ├─ /research/formal-methods/index.html (+5ms) 
+20:03:06   ├─ /research/drone-racing/index.html (+4ms) 
+20:03:06   ├─ /research/inverse-kinematics-origami-trunk/index.html (+4ms) 
+20:03:06   ├─ /research/autonomous-car-racing/index.html (+3ms) 
+20:03:06   ├─ /research/index.html (+4ms) 
+20:03:06   ├─ /teaching/python/index.html (+2ms) 
+20:03:06   ├─ /teaching/index.html (+1ms) 
+20:03:06   ├─ /index.html (+29ms) 
+20:03:06 ✓ Completed in 135ms.
+
+20:03:06 [build] ✓ Completed in 401ms.
+20:03:06 [build] 13 page(s) built in 687ms
+20:03:06 [build] Complete!
+Draft check passed: 73 files scanned for 0 draft ids and text fields.

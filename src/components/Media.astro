@@ -1,15 +1,12 @@
 ---
-import GraphTile from './GraphTile.astro';
-import Monitor from './Monitor.astro';
 import Clip from './Clip.astro';
 import type { Project } from '../lib/schemas';
-import type { GraphNode } from '../lib/graph';
-interface Props { project: Project; graph: GraphNode[]; caption?: boolean }
-const { project, graph, caption = false } = Astro.props;
-const video = project.video?.cleared ? project.video : undefined;
+interface Props { project: Project; caption?: boolean }
+const { project, caption = false } = Astro.props;
+const { video, image } = project;
 ---
-{video ? <Clip video={video} description={project.summary} caption={caption} /> : project.figure === 'monitor' ? <Monitor caption={caption} /> : <figure class="media">
-  {project.image ? <div class="clip"><img src={project.image.src} alt={project.image.alt} width="480" height="300" /></div>
-    : <GraphTile graph={graph} id={project.id} />}
-  {caption && <figcaption class="clip-cap">{project.image ? project.image.alt + '.' : `Topics, projects and papers connected to ${graph.find(n => n.id === project.id)?.title ?? project.title}.`}</figcaption>}
-</figure>}
+{video?.cleared
+  ? <Clip video={video} description={video.description ?? project.summary} caption={caption} />
+  : image && <figure class="media">
+      <img src={image.src} alt={image.alt} />
+    </figure>}

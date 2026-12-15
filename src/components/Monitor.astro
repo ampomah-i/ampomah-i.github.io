@@ -1,12 +1,12 @@
 ---
 import { monitorFrame } from '../lib/monitor';
 import '../styles/monitor.css';
-interface Props { caption?: boolean }
-const { caption = false } = Astro.props;
 const frame = monitorFrame('b', 240);
 ---
-<div class="monitor-wrap">
-  <figure class="monitor" role="img" aria-label="An online monitor on synthetic gripper distance shows a slip violating the requirement to stay under 5 cm for 4 seconds, with negative robustness."
+<details class="monitor-wrap">
+  <summary>How the margin works (synthetic example)</summary>
+  <p>Suppose the gripper must stay less than 5 cm from an object for four seconds. At each step, subtract the distance from 5 cm. The smallest margin so far is the robustness (ρ). A slip past the limit makes it negative.</p>
+  <figure class="monitor" role="img" aria-label="Synthetic gripper distances. A steady hold keeps the margin positive. When the object slips past 5 cm, the margin drops below zero."
     data-monitor data-verdict={frame.verdict} data-rho-sign={frame.sign} data-rho={frame.rho} data-episode="b" data-state="static">
     <div class="m-head"><span class="m-formula">G[0,4] (dist &lt; 0.05)</span><span class="m-verdict">{frame.verdict}</span></div>
     <div class="m-plot">
@@ -24,10 +24,9 @@ const frame = monitorFrame('b', 240);
       </svg>
       <span class="m-lab sig">dist (m)</span><span class="m-lab thr">0.05</span><span class="m-lab rho">robustness ρ</span>
     </div>
-    <figcaption class="m-foot"><span><b>Fig. 1</b> · <span class="wide">illustration, </span>synthetic<span class="wide"> data</span></span><span class="m-rho">{frame.readout}</span></figcaption>
+    <figcaption class="m-foot"><span>0–4 s · synthetic data</span><span class="m-rho">{frame.readout}</span></figcaption>
   </figure>
-  {caption && <p class="clip-cap">Fig. 1. An online monitor on one specification: the gripper-to-object distance must stay under 5 cm for 4 s. Robustness is the smallest margin so far. Illustration with synthetic data, not a recorded run.</p>}
-</div>
+</details>
 <script>
   import './monitor.client';
 </script>

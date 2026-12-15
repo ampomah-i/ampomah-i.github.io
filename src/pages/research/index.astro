@@ -4,16 +4,16 @@ import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
 import ResearchRow from '../../components/ResearchRow.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
-import { siteData, statement } from '../../lib/site';
+import { siteData } from '../../lib/site';
 const { projects, graph } = await siteData();
 ---
-<Base title="Research">
+<Base title="Research" description="Research projects by Immanuel Ampomah Mensah, including Specola for robot simulation and rtamt4ros2 for ROS 2.">
   <div class="page">
     <Nav />
     <main id="main">
-      <div class="page-head"><h1>Research</h1><p class="lede">{statement}</p></div>
+      <div class="page-head"><h1>Research</h1></div>
       <section class="research-list">
-        <div class="head"><h2>Research</h2></div>
+        <h2 class="sr-only">Research projects</h2>
         <div class="threads">{projects.filter(p => p.tier === 'research').map(p => <ResearchRow project={p} graph={graph} />)}</div>
       </section>
       <section class="other-list">

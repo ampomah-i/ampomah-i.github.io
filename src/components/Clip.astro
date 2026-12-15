@@ -5,7 +5,7 @@ const { video, description, caption = false } = Astro.props;
 ---
 {video.cleared && <figure class="media">
   <div class="clip" data-clip>
-    <img src={video.poster} alt={description} width="480" height="270" />
+    <img src={video.poster} alt={description} aria-hidden="true" width="480" height="270" />
     <video src={video.src} poster={video.poster} muted loop playsinline preload="none" controls={caption} aria-label={description}></video>
     <button class="clip-play" type="button" aria-label="Play clip" hidden><span aria-hidden="true"></span></button>
   </div>

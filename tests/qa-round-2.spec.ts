@@ -21,10 +21,10 @@ test('S17 project aside graphs stay within 340px at tablet width', async ({ page
 test('N14 remaining phone links have targets at least 24px high', async ({ page }, info) => {
   test.skip(info.project.name !== 'phone');
   const cases = [
-    ['/', '.proj[data-node="drone-racing"] h3 a, .pub a.chip'],
-    ['/publications/', '.bar .home, .note a, .pub a.chip'],
+    ['/', '.proj[data-node="drone-racing"] h3 a, .pub a.project-link'],
+    ['/publications/', '.bar .home, .bibliography .more, .pub a.project-link'],
     ['/teaching/', '.bar .home, .teaching-rows a'],
-    ...projects.map(p => [`/research/${p.id}/`, '.bar .home, footer a, .pub a.chip']),
+    ...projects.map(p => [`/research/${p.id}/`, '.bar .home, footer a, .pub a.project-link, .local a']),
   ];
   for (const [route, selector] of cases) {
     await page.goto(route);

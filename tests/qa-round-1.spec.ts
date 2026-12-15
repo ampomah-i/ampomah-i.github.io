@@ -42,9 +42,10 @@ for (const width of [360, 768, 800]) test(`B3 full monitor verdict and readout f
   for (const route of ['/research/specola/']) {
     await page.goto(route);
     await page.evaluate(() => document.fonts.ready);
+    await page.locator('.monitor-wrap summary').click();
     const card = page.locator('[data-monitor]');
     await card.scrollIntoViewIfNeeded();
-    for (const verdict of ['satisfied', 'violated']) {
+    for (const verdict of ['pending', 'satisfied', 'violated']) {
       await expect(card).toHaveAttribute('data-verdict', verdict, { timeout: 12000 });
       expect.soft(await card.evaluate(el => {
         const box = el.getBoundingClientRect();
@@ -88,23 +89,27 @@ test('S6 introduction actions precede sphere nodes in Tab order', async ({ page 
   expect(visited).toEqual(['CV (PDF)', 'Google Scholar', 'GitHub', 'Email', 'sphere']);
 });
 
-test('S7 graph fallback appears only in the project aside', async ({ page }) => {
+test('S7 project references appear as text in the aside, separate from footage', async ({ page }) => {
   for (const id of ['rtamt4ros2', 'soft-origami-robots']) {
     await page.goto(`/research/${id}/`);
     await expect(page.locator('.cols > div .graph-tile')).toHaveCount(0);
     await expect(page.locator('.cols > div .media')).toHaveCount(id === 'soft-origami-robots' ? 1 : 0);
     if (id === 'soft-origami-robots') await expect(page.locator('.cols > div video')).toHaveAttribute('src', '/clips/origami.mp4');
-    await expect(page.locator('aside .local')).toHaveCount(1);
+    await expect(page.locator('aside dl.local')).toBeVisible();
+    await expect(page.locator('aside svg')).toHaveCount(0);
   }
 });
 
-test('S8 index graph tiles use 320px columns, clips use lead rows and both retain descriptions', async ({ page }, info) => {
+test('S8 index text spans the row without media, clips use lead rows and both retain descriptions', async ({ page }, info) => {
   test.skip(info.project.name === 'phone');
   await page.goto('/research/');
   for (const id of ['rtamt4ros2', 'soft-origami-robots']) {
     const row = page.locator(`.thread[data-node="${id}"]`);
     if (id === 'rtamt4ros2') {
-      expect((await row.locator('.graph-tile').boundingBox())!.width).toBeCloseTo(320, 0);
+      await expect(row.locator('.media, svg')).toHaveCount(0);
+      const columns = await row.evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').map(parseFloat));
+      expect(columns).toHaveLength(1);
+      expect((await row.locator('.body').boundingBox())!.width).toBeCloseTo(columns[0], 0);
     } else {
       await expect(row).toHaveClass(/lead/);
       await expect(row.locator('video')).toHaveAttribute('src', '/clips/origami.mp4');
@@ -135,7 +140,11 @@ test('S10 other projects avoid duplicate claims and expose their context', async
     await page.goto(`/research/${p.id}/`);
     await expect(page.locator('.page-head .meta')).toHaveText(`Research / ${p.context} · ${p.yearText ?? p.year}`);
     expect(await page.locator('.prose').allTextContents()).not.toContain(p.claim);
-    if (p.id === 'drone-racing') await expect(page.locator('.prose')).toHaveText(p.summary);
+    if (p.id === 'drone-racing') await expect(page.locator('.prose')).toHaveText(p.body);
+    if (p.video?.cleared) {
+      await expect(page.locator('figcaption')).toHaveText(p.video.description);
+      expect([p.claim, p.summary, p.body]).not.toContain(p.video.description);
+    }
   }
 });
 
@@ -145,12 +154,13 @@ test('S11 prose without media aligns to the aside', async ({ page }, info) => {
   expect((await page.locator('.prose').boundingBox())!.y).toBe((await page.locator('.cols aside').boundingBox())!.y);
 });
 
-test('S14 graph tile ellipses fit inside the tile', async ({ page }) => {
-  await page.goto('/');
-  const labels = page.locator('.graph-tile [data-neighbour] text');
+test('S14 references wrap inside the aside without truncating labels', async ({ page }) => {
+  await page.goto('/research/soft-origami-robots/');
+  const labels = page.locator('aside [data-neighbour]');
+  expect(await labels.count()).toBeGreaterThan(0);
   for (const label of await labels.all()) {
-    expect((await label.textContent())!.length).toBeLessThanOrEqual(25);
-    expect(await label.evaluate(el => el.getBoundingClientRect().right <= el.closest('.graph-tile')!.getBoundingClientRect().right)).toBe(true);
+    expect(await label.textContent()).not.toContain('…');
+    expect(await label.evaluate(el => el.getBoundingClientRect().right <= el.closest('.local')!.getBoundingClientRect().right + 1)).toBe(true);
   }
 });
 
@@ -163,8 +173,8 @@ test('S16 phone standalone links have at least 24px targets', async ({ page }, i
   }
 });
 
-test('N4 project publication chips do not link to the current project', async ({ page }) => {
+test('N4 citations omit the current project and retain the DOI', async ({ page }) => {
   await page.goto('/research/specola/');
-  await expect(page.locator('.pub .chip[href="/research/specola/"]')).toHaveCount(0);
-  await expect(page.locator('.pub .chip').filter({ hasText: 'Specola' })).toHaveCount(1);
+  await expect(page.locator('.pub a[href="/research/specola/"], .pub .rel')).toHaveCount(0);
+  await expect(page.locator('.pub .v a')).toHaveAttribute('href', 'https://doi.org/10.48550/arXiv.2610.35730');
 });

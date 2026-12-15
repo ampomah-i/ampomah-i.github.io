@@ -34,11 +34,14 @@ test('the addendum publishes only the cleared measurement selection copy and gra
   assert.deepEqual(graph.find(n => n.id === 'bwsi-air-vehicle-racing'), {
     id: 'bwsi-air-vehicle-racing', title: 'MIT BWSI Air Vehicle Racing', kind: 'class', links: ['drone-racing'],
   });
-  assert.equal(projects.find(p => p.id === 'specola')!.figure, 'monitor');
+  const specola = projects.find(p => p.id === 'specola')!;
+  assert.equal(specola.figure, 'monitor');
+  assert.match(specola.claim, /^A tool /);
+  assert.match(specola.summary, /^Specola is a tool /);
   const drone = projects.find(p => p.id === 'drone-racing')!;
   assert.equal(drone.context, 'Teaching · MIT BWSI');
   assert.equal(drone.yearText, '2024 to present');
-  assert.equal(drone.summary, 'The drone platform and course projects for Autonomous Air Vehicle Racing: ROS 2, PX4 and a Raspberry Pi companion computer.');
+  assert.equal(drone.summary, 'I built a drone with a Raspberry Pi and a PX4 flight controller for the Autonomous Air Vehicle Racing course.');
 });
 test('publication schemas retain volume and equal contribution metadata', () => {
   for (const p of publications) assert.deepEqual(publicationSchema.parse(p), p);

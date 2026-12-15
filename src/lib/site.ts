@@ -3,7 +3,7 @@ import publicationYaml from '../data/publications.yaml?raw';
 import graphYaml from '../data/graph.yaml?raw';
 import { getCollection } from 'astro:content';
 import { parse } from 'yaml';
-import { neighbours, publicGraph } from './graph.ts';
+import { publicGraph } from './graph.ts';
 import type { GraphNode } from './graph.ts';
 
 // Collection storage can retain insertion order across builds. Use YAML file
@@ -23,15 +23,7 @@ export async function siteData() {
   return { projects, publications, graph };
 }
 export const scholar = 'https://scholar.google.com/citations?user=CM2JWYIAAAAJ&hl=en';
-export const statement = 'I work on runtime verification for learned robot policies: writing what a robot should do as temporal-logic specifications, and monitoring them while it runs.';
 export const countWord = (n: number) => ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][n] ?? String(n);
-export function kicker(graph: GraphNode[], id: string) {
-  const node = graph.find(n => n.id === id);
-  // The project's outgoing link order declares its primary topic. Incoming
-  // topics follow in file order when it has no outgoing topic link.
-  const ordered = [...(node?.links ?? []).map(id => graph.find(n => n.id === id)), ...neighbours(graph, id)];
-  return ordered.find(n => n?.kind === 'topic')?.title;
-}
 export const nodeId = (graph: GraphNode[], id: string) => graph.some(n => n.id === id) ? id : undefined;
 export function authorName(name: string) {
   if (['Immanuel Ampomah Mensah', 'Immanuel Mensah'].includes(name)) return { text: 'I. Ampomah Mensah', owner: true };

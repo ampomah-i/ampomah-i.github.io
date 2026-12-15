@@ -5,7 +5,7 @@ import type { Publication } from '../lib/schemas';
 import { authorName, nodeId } from '../lib/site';
 interface Props { publication: Publication; graph: GraphNode[] }
 const { publication: p, graph } = Astro.props;
-const related = neighbours(graph, p.id);
+const related = neighbours(graph, p.id).filter(n => n.href && n.href !== Astro.url.pathname);
 ---
 <li class="pub" id={p.id} data-node={nodeId(graph, p.id)}>
   <span class="meta yr">{p.status === 'to appear' ? 'To appear' : p.year}</span>
@@ -16,6 +16,6 @@ const related = neighbours(graph, p.id);
       return <>{i ? ', ' : ''}<Tag>{author.text}{p.equalContribution?.includes(name) ? '*' : ''}</Tag></>;
     })}{p.equalContribution?.length ? ' (* equal contribution)' : ''}</p>
     <p class="v"><i>{p.venue}</i>{p.details && ` ${p.details}`}{p.doi && <> · <a class="quiet-link" href={`https://doi.org/${p.doi}`}>doi:{p.doi}</a></>}</p>
-    {related.length > 0 && <p class="rel">Linked to {related.map(n => n.href && n.href !== Astro.url.pathname ? <a class="chip" href={n.href}>{n.title ?? n.id}</a> : <span class="chip">{n.title ?? n.id}</span>)}</p>}
+    {related.length > 0 && <p class="rel">{related.map(n => <a class="project-link" href={n.href}>{n.title ?? n.id}</a>)}</p>}
   </div>
 </li>

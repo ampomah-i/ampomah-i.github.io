@@ -1,4 +1,4 @@
-# Migrated from legacy/data/graph.yaml. Titles retain the original display labels.
+# Migrated from legacy/data/graph.yaml. Labels are short enough to fit the sphere.
 # Project and paper ids match their collection ids; links are undirected in neighbours().
 - id: runtime-verification
   title: Runtime verification
@@ -14,8 +14,8 @@
   kind: topic
   links:
   - runtime-verification
-- id: failure-detection
-  title: Failure detection
+- id: vla-robot-failures
+  title: VLA robot failures
   kind: topic
   links:
   - runtime-verification
@@ -23,7 +23,7 @@
   title: Human-robot interaction
   kind: topic
   links:
-  - failure-detection
+  - vla-robot-failures
 - id: formal-methods-topic
   title: Formal methods
   kind: topic
@@ -72,7 +72,7 @@
   - planning-and-control
   href: /research/soft-origami-robots/
 - id: formal-methods
-  title: Formal methods game
+  title: Pickup and delivery
   kind: project
   links:
   - formal-methods-topic
@@ -120,14 +120,14 @@
   kind: paper
   links:
   - human-robot-interaction
-  - failure-detection
+  - vla-robot-failures
   href: /publications/#thri-vla-failures
 - id: hri2027-vla-interventions
   title: HRI 2027
   kind: paper
   links:
   - human-robot-interaction
-  - failure-detection
+  - vla-robot-failures
   href: /publications/#hri2027-vla-interventions
 - id: python
   title: Python

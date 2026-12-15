@@ -1,26 +1,21 @@
 ---
-import { neighbours } from '../lib/graph';
-import type { GraphNode } from '../lib/graph';
-interface Props { graph: GraphNode[]; id: string; bare?: boolean; interactive?: boolean; figureNumber?: number }
-const { graph, id, bare = false, interactive = true, figureNumber = 1 } = Astro.props;
-const kinds = ['topic', 'project', 'paper', 'skill', 'class'];
-const related = neighbours(graph, id).sort((a, b) => kinds.indexOf(a.kind) - kinds.indexOf(b.kind) || neighbours(graph, b.id).length - neighbours(graph, a.id).length || (a.title ?? a.id).localeCompare(b.title ?? b.id));
-const height = 30 * related.length + 16;
-const title = graph.find(n => n.id === id)?.title ?? 'this project';
+import { neighbours, type GraphNode } from '../lib/graph';
+interface Props { graph: GraphNode[]; id: string }
+const { graph, id } = Astro.props;
+const related = neighbours(graph, id);
+const groups = [
+  ['topic', 'Topics'], ['project', 'Projects'], ['paper', 'Papers'],
+  ['skill', 'Tools'], ['class', 'Courses'],
+].map(([kind, label]) => ({ label, nodes: related.filter(n => n.kind === kind) }));
 ---
-<figure class:list={['local', 'on-dark', { 'local-bare': bare }]} data-graph={id}>
-  <svg viewBox={`0 0 308 ${height}`} role={interactive ? 'group' : 'img'} aria-label={`Pages linked to ${title}`}>
-    <g fill="none" stroke="var(--edge)" stroke-width="0.9">
-      {related.map((_, i) => <path d={`M16 ${height / 2} C40 ${height / 2} 40 ${23 + 30 * i} 62 ${23 + 30 * i}`} />)}
-    </g>
-    <circle cx="16" cy={height / 2} r="6.5" fill="var(--accent)" />
-    {related.map((node, i) => {
-      const Tag = interactive && node.href ? 'a' : 'g';
-      return <Tag href={interactive ? node.href : undefined} data-neighbour={node.id}>
-        <circle cx="62" cy={23 + 30 * i} r={Math.min(7, 2.2 + 0.75 * neighbours(graph, node.id).length)} fill="var(--node)" />
-        <text x="76" y={27.5 + 30 * i}>{node.title ?? node.id}</text>
-      </Tag>;
-    })}
-  </svg>
-  {!bare && <figcaption class="figcap"><b>Fig. {figureNumber}.</b> What this page links to. Dot size is the number of links.</figcaption>}
-</figure>
+{related.length > 0 && <dl class="local" data-graph={id}>
+  {groups.map(({ label, nodes }) => nodes.length > 0 && <div>
+    <dt>{nodes.length === 1 ? label.slice(0, -1) : label}</dt>
+    <dd>{nodes.map((node, i) => <>
+      {i > 0 && ', '}
+      {node.href
+        ? <a href={node.href} data-neighbour={node.id}>{node.title ?? node.id}</a>
+        : <span data-neighbour={node.id}>{node.title ?? node.id}</span>}
+    </>)}</dd>
+  </div>)}
+</dl>}

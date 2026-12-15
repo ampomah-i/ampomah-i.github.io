@@ -105,11 +105,12 @@ to its project entry:
   video:
     src: /clips/example.mp4
     poster: /clips/example.jpg
+    description: Describe the action visible in the recording.
     cleared: true
 ```
 
-Use a poster that shows the robot and task. Your project summary supplies the
-caption and alternative text. Add `full` for an optional full-video link.
+Use a poster that shows the robot and task. Use the description for the caption and
+alternative text. The project summary is the fallback. Add `full` for an optional full-video link.
 Keep `src` and `poster` local; use `cleared: true` only for approved media.
 See [the media specification](docs/design/design-spec.md#7-media) for playback
 and reduced-motion behavior.

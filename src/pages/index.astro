@@ -16,18 +16,18 @@ const other = projects.filter(p => p.tier === 'other');
 // Keep the four editorial selections shown in the approved home mockup.
 const selected = ['hri2027-vla-interventions', 'thri-vla-failures', 'npj-robotics-2026', 'preprint'].map(id => publications.find(p => p.id === id)!).filter(Boolean);
 ---
-<Base title="Immanuel Ampomah Mensah" home>
+<Base title="Immanuel Ampomah Mensah" description="Immanuel Ampomah Mensah, a robotics Ph.D. student at Cornell University, builds tools to check learned robot policies against temporal logic specifications." home>
   <div class="split">
     <Nav home />
     <section class="pane on-dark" aria-label="Introduction">
       <div class="intro" id="intro">
-        <p class="meta kicker">Ph.D. student in Robotics · Cornell University</p>
+        <p class="meta kicker">Robotics Ph.D. student at Cornell University</p>
         <h1 class="name">Immanuel<br /> Ampomah Mensah</h1>
-        <p class="statement">I work on <b>runtime verification for learned robot policies</b>: writing what a robot should do as temporal-logic specifications, and monitoring them while it runs.</p>
+        <p class="statement">I work on runtime verification for learned robot policies. In simulation, I track how close a robot comes to violating a task requirement.</p>
         <div class="actions"><a class="btn" href="/cv.pdf">CV (PDF)</a><a href={scholar}>Google Scholar</a><a href="https://github.com/ampomah-i">GitHub</a><a href="mailto:ia324@cornell.edu">Email</a></div>
         <!-- Availability slot remains off until copy is approved. -->
       </div>
-      <p class="figcap" id="figcap"><b>Fig. 0.</b> How the work links together. Dot size is the number of links.<span class="long"> Drag to rotate, select a dot to open it, or point at a row to find it here.</span></p>
+      <p class="figcap" id="figcap">Rings mark research projects. Larger dots have more connections. <span class="drag-hint">Drag to rotate.</span></p>
       <Sphere graph={Astro.props.sphereGraph ?? graph} featured={threads.map(p => p.id)} />
     </section>
     <main class="scroll" id="main">
@@ -36,28 +36,23 @@ const selected = ['hri2027-vla-interventions', 'thri-vla-failures', 'npj-robotic
         <div class="threads">{threads.slice(0, 4).map((p, i) => <ResearchRow project={p} graph={graph} lead={threads.length <= 2 || i === 0} />)}</div>
       </section>
       <section id="other">
-        <div class="head"><h2>Other projects</h2><span class="sub">Class and teaching projects</span></div>
+        <div class="head"><h2>Other projects</h2></div>
         <div class="other">{other.map(p => <ProjectCard project={p} graph={graph} />)}</div>
       </section>
       <section id="publications">
-        <div class="head"><h2>Selected publications</h2><a class="more" href={scholar}>Google Scholar ↗</a></div>
+        <div class="head"><h2>Selected publications</h2><a class="more" href="/publications/">All {countWord(publications.length)} publications</a></div>
         <ol class="pubs">{selected.map(p => <PublicationRow publication={p} graph={graph} />)}</ol>
-        <p class="more"><a href="/publications/">All {countWord(publications.length)} publications</a></p>
       </section>
       <section id="about">
         <div class="head"><h2>About</h2></div>
         <div class="about">
           <img class="portrait" src="/images/avatar.jpg" alt="Illustrated portrait of Immanuel Ampomah Mensah" width="96" height="96" />
           <div class="bio">
-            <p>I am a Ph.D. student in Robotics at Cornell University, advised by Prof. Hadas Kress-Gazit in the <a href="https://www.verifiablerobotics.com/">Verifiable Robotics Group</a>. Before Cornell I worked on origami-inspired soft robots at Northeastern University, and on simulation-based testing of autonomous vehicles at Motional.</p>
-            <div class="links"><a href="mailto:ia324@cornell.edu">ia324@cornell.edu</a><a href="https://github.com/ampomah-i">GitHub ↗</a><a href="https://www.linkedin.com/in/immanuelampomah/">LinkedIn ↗</a><a href="https://x.com/immanuel_io">X ↗</a></div>
+            <p>I joined Cornell’s <a href="https://www.verifiablerobotics.com/">Verifiable Robotics Group</a> in 2025. My adviser is Prof. Hadas Kress-Gazit. I’m pursuing minors in Operations Research and Information Engineering and in Computer Science.</p>
+            <p>At Northeastern University, I studied mechanical engineering (B.S. and M.S.) and worked on soft robots inspired by origami. From 2020 to 2022, I tested autonomous vehicles in simulation at Motional.</p>
+            <p>I also teach <a href="/teaching/">Autonomous Air Vehicle Racing</a> at MIT Beaver Works Summer Institute.</p>
+            <div class="links"><a href="mailto:ia324@cornell.edu">ia324@cornell.edu</a><a href="https://github.com/ampomah-i">GitHub</a><a href="https://www.linkedin.com/in/immanuelampomah/">LinkedIn</a><a href="https://x.com/immanuel_io">X</a></div>
           </div>
-          <ul class="facts">
-            <li><span class="meta">Now</span><span>Ph.D. Robotics, Cornell University, since 2025. Minors in Operations Research and Information Engineering, and Computer Science.</span></li>
-            <li><span class="meta">Before</span><span>M.S. Mechanical Engineering (Mechatronics) and B.S. Mechanical Engineering, Northeastern University.</span></li>
-            <li><span class="meta">Industry</span><span>Autonomous vehicles engineer, Motional, 2020 to 2022.</span></li>
-            <li><span class="meta">Teaching</span><span>Lead instructor, MIT Beaver Works Summer Institute, Autonomous Air Vehicle Racing.</span></li>
-          </ul>
         </div>
       </section>
       <Footer />
